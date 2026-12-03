@@ -241,6 +241,11 @@
       "en": "one line written in the bottom margin, not given",
       "judgement": "Printed below the last line in the text block; located at loc='bottom'."
     },
+    "not-written": {
+      "de": ["Das Ende von Zeile … nicht beschrieben"],
+      "en": "the scribe left the rest of the line unwritten",
+      "judgement": "First met at 124.2 (footnote '2': 'Das Ende von Zeile 2 nicht beschrieben'). The edition prints the line short with no 'leer'; the footnote says the manuscript is blank there, which is what 'leer' says in the line. Encoded as `vac.` at the line end (a blank that is seen, like 'leer') and one apparatus row of this type on the line, no lemma and no reading; the text is otherwise unchanged."
+    },
     "margin-addition": {
       "de": ["Am Rande klein nachgetragen ein Satz in kleinerer Schrift, aber nicht lesbar", "Am Rande noch zu lesen …"],
       "en": "words added in the side margin beside a line, in smaller script, not read",
