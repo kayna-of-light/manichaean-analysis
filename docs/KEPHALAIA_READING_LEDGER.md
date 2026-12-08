@@ -150,10 +150,15 @@ re-checked).
 | 133 | 54 → 55 | 31 | read | 2e32fde | kephalaion 54 ends l. 3 (no "leer", no sign); 55 opens l. 4, title ll. 5–6 with "leer" inside; margin numerals' bars first taken for dashes (§3.51); ⲝ̀ l. 10; bar over [ⲛ]ϥ in the interline l. 27; no footnotes; no dotted ϣ |
 | 134 | 55 | 30 | read | 34a3fcf | "Lies ⲁϫⲱⲟⲩ" l. 1 (text as printed); «ⲛ̄ⲥⲓ̈» sic l. 29; enlarged Ⲙ̄ in ekthesis l. 12; pale Ε read as ⲉ l. 8 (127.14); dotted running title ⲛ̣̄ⲕ̣ⲉ̣ⲫ̣ⲁ̣ⲗ̣ⲁ̣ⲓ̣[ⲟⲛ]; no dotted ϣ |
 | 135 | 55 | 31 | read | 15a0a5c | "Lies ϩⲛ ⲟⲩⲟⲩⲱⲛϩ" l. 16 (⟨ⲟⲩ⟩); "ϫⲉ zu streichen" l. 19 (new variant, `a896365`); [Ⲙ̄ⲙ̄]ⲉ under one bar l. 27; unmarked blanks ll. 21, 24, 29; dotted ϣ l. 26 |
+| 136 | 55 | 32 | read | a132e76 | ll. 23, 27 numbered list Ⲡⲟⲩⲉ / Ⲡⲙⲁϩⲥⲛⲉⲩ ⲙ̄ⲡⲗⲁⲥⲙⲁ; enlarged Ⲙ̄ after "leer" l. 20; \ϩ/ l. 15; pale speck at mid-height l. 18 not encoded (§4); no dotted ϣ |
+| 137 | 55 → 56 | 32 | read | dfe3e1c | kephalaion 55 ends l. 11 (no "leer", no sign); 56 opens l. 12, title l. 13 (margin [ⲛ̄ⲋ̄] / ⲛ̄ⲋ̄); bar over ⲃ l. 2; ⟨ⲡ⟩ l. 25; "Lies ⲡⲗⲁⲥⲙⲁ" l. 5 (text as printed); no dotted ϣ |
+| 138 | 56 | 32 | read | 885e93b | ⲙ̄ⲡⲛⲁⲃⲉ l. 18 and ⲙ̄ⲡⲉⲧⲁⲩϫⲓⲧϥ l. 28 first drafted with ⲡⲡ (§3.52); footnote block "▪ in ⲉⲛⲑⲩⲙⲏⲥⲓⲥ über der Zeile" l. 30 (§4); restored enlarged [Ⲥⲁⲡ] at the line end l. 26; dotted ϣ l. 29 |
+| 139 | 56 | 31 | read | 4787bdf | no footnotes; lone ϯ at the line start l. 14; enlarged Ⲥ in mid-line ll. 16, 28; two bars over ⲛⲛ (ⲙ bare) ll. 1, 19; l. 9 run of 5 first counted 4 (§3.23); dotted ϣ l. 24 |
+| 140 | 56 | 32 | read | 4d38dcf | ll. 30–32 braced "unlesbar"; "Zu … vgl. Till, Achmim. Gram." l. 21 (`grammar`, `71c7001`); \ϭ/ l. 8 (footnote "7"), \ⲣⲉ/ l. 22, \ⲟⲩ/ l. 25; curved stroke over ⲥ l. 8; no dotted ϣ |
 | 159 | 65 | 33 | needs audit | 1e28143 | pilot page |
 | 183 | 75 → 76 | 33 | needs audit | 1e28143 | pilot page |
 
-Next unread page: **136**.
+Next unread page: **141**.
 
 ---
 
@@ -346,6 +351,10 @@ Strict method:
    showed that they are the strokes over the marginal numerals ⲛ̄ⲉ̄, which stand below them between the two title lines (reverted before the page was
    committed; the commit and its revert were dropped from the branch). Decided: before a new sign type is added, the mark is located on a 2–6× zoom of
    the whole chapter opening and checked against the margin numerals, ornaments and strokes of the same opening (as §4 2026-11-25 for the numerals).
+52. **A double letter written from the common spelling (2026-12-08, 138).** ⲙ̄ⲡⲛⲁⲃⲉ (138.18) and ⲙ̄ⲡⲉⲧⲁⲩϫⲓⲧϥ (138.28) were drafted as ⲙ̄ⲡⲡⲛⲁⲃⲉ
+   and ⲙ̄ⲡⲡⲉⲧⲁⲩϫⲓⲧϥ, the forms the same page prints elsewhere (ⲙⲡⲡⲉⲧϫⲁⲥⲉ ll. 4, 19); the 4× strip was clear and an 8× zoom with the pixel rows showed one
+   ⲡ (two legs). Decided: every ⲙ̄ⲡ / ⲙ̄ⲡⲡ before a noun is counted against the glyph columns of that word on the same line before it is written (extends §3.47
+   to the doubled ⲡ of the article).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -703,6 +712,20 @@ Strict method:
     lines under their own bars go on the upper line (30.14), the bars are their strokes (§3.51).
   - A thick bar 12–14 rows above a line-start restoration and the extant letter after it, with only dots under it on the line above (133.27 [ⲛ̄]ϥ̄) → a stroke on
     both (§3.45, 113.30).
+- Decided 2026-12-08 (pages 136–140):
+  - A footnote that prints the added letter as a grey block ("30 ▪ in ⲉⲛⲑⲩⲙⲏⲥⲓⲥ über der Zeile", 138.30): the place inside the word is not legible, so the
+    text stays as printed; `app.added-above` with the printed word as lemma and ▪ as reading, the probable letter in the note (75.9).
+  - "Zu x vgl. Till, Achmim. Gram. § n" (140.21) refers a construction to a grammar, not to another passage: `app.grammar` (not `parallel`), lemma the printed
+    words, no reading; vocabulary variant `71c7001`.
+  - A footnote numbered by the previous line for a word that stands on the next one (140.8 "7 In ϣⲁⲥϭⲁⲣϭⲥ̀ …") → the row on the line of the word with `printed=N`
+    (§3.11, 129.19).
+  - A curved (arched) stroke over a final ⲥ (140.8 ϣⲁⲥϭⲁⲣϭⲥ̀, 750–767) is the oblique stroke of ⲥ (`ⲥ'`), like the arched stroke over ϥ (66.8).
+  - A small spot at mid-height right after a letter, not in a word space (136.18: 2 × 2 px, darkest grey 171, 4 px after ⲥ of ⲙ̄ⲙⲁⲥ), is not a middle dot: §3.48
+    covers points standing alone in a word space; a spot paler than 165 that is not in a word space is not encoded, position and greyness in the note (§3.43).
+  - A lone ϯ at a line start set off by an ordinary space (139.14 ϯ ⲛ̄ⲥⲣ̣ⲧϩⲉ, 15 px wide) is the letter ϯ, as between two words (101.21).
+  - An enlarged initial that the editors restore at a line end after an ordinary word space (138.26 [Ⲥⲁⲡ]) → `[^ⲥⲁⲡ]`, no `%` (93.10, 75.13); an enlarged
+    letter with its own bar after "leer" in mid-line (136.20 Ⲙ̄ⲡⲗⲁⲥⲙⲁ) → `^ⲙ-` (134.12).
+  - Two separate bars over the two ⲛ of ⲙⲛⲛ with ⲙ bare (139.19), or over ⲛⲛ alone (139.1) → each ⲛ its own stroke, `ⲙⲛ-ⲛ-` / `ⲛ-ⲛ-` (54.20).
 ---
 
 ## 5. Environment notes
@@ -780,6 +803,9 @@ Strict method:
   The vocabulary JSON is edited line by line (sed), never re-dumped with `json.dump`, which reformats the whole file. Scratch helpers (not in the repository): 4×
   three-strip sheets with page-x ticks plus per-line glyph columns / low blobs / bars, bar coverage on the densest row (`cov`), ASCII pixel maps, x-height band
   centres, and a word-against-ink-columns check.
+- 2026-12-08: `python` is 3.13; `lxml`, `numpy`, `scipy`, `pillow` and `playwright==1.63.0` installed with pip (scipy was missing). Images 136–140 downloaded from
+  Drive (1553×2258; saved by the connector to tool-results files and copied into place). No restart. Scratch helpers (not in the repository): 4× three-strip sheets
+  with page-x ticks plus per-line glyph columns / low blobs / bar coverage, ASCII pixel maps, crop sheets, a ⲃ-top check and a word-against-ink-columns check.
 ---
 
 ## 6. Session log
@@ -996,6 +1022,13 @@ Strict method:
   flagged only ϥ and ⲫ split into two ink columns (133.18/19/30). Dotted ϣ accepted after 8× comparison: 131.12, 132.1, 135.26; none on 133, 134.
   Kephalaion 53 ends 131.9 ("leer"), 54 opens 131.10 and ends 133.3 (ⲁⲡⲛⲟⲩⲛ̣, no "leer", no sign), 55 opens 133.4 and runs to the end of 135. Method §3 item 51;
   decisions §4 (2026-12-07). No new sign types (one more block, 132.15). No pages skipped.
+- **2026-12-08** — Routine run: read 136–140 on `reading/2026-12-08`. All five validate "ok"; all 133 pages re-validated after the vocabulary change (`71c7001`: "Zu …
+  vgl. Till, Achmim. Gram." → `grammar`, id unchanged). Reconcile flags explained: a detached tail of ⲁ (136.1), pieces of "leer" (136.20, 137.22), a dot of area 4
+  (138.2), dot rows at the zone centre (137.16, 137.32, 139.30, 139.31), a dotted letter inside a restoration (137.31), the braced "unlesbar" lines (140.30, 32).
+  Caught before commit: 138.18 ⲙ̄ⲡⲛⲁⲃⲉ and 138.28 ⲙ̄ⲡⲉⲧⲁⲩϫⲓⲧϥ drafted with two ⲡ (§3.52), 139.9 a run of five first counted as four at the strip join (§3.23),
+  139.31 a dot row of 29 first drafted 30 (counted from the positions, §3.26). Dotted ϣ accepted after 8× comparison: 138.29, 139.24; none on 136, 137, 140.
+  Kephalaion 55 ends 137.11 (ⲡⲕⲟⲥⲙⲟⲥ, no "leer", no sign); 56 opens 137.12 and runs to the end of 140. Method §3 item 52; decisions §4 (2026-12-08). No new sign
+  types and no new sign occurrences. No pages skipped.
 ---
 
 ## 7. Signs and patterns to study
@@ -1094,6 +1127,12 @@ title lines under their own bars, 133.5) and an ekthesis line with a restored en
 enlarged letter (131.12, 132.6, 133.7, 133.21, 134.12, 135.27), after "leer" with an ordinary letter (131.27, 133.29, 135.7, 135.14), after an unmarked blank with an
 enlarged letter (134.13 Ⲉⲣⲉ, 135.21 Ϩⲟⲧⲁⲛ, 135.24 Ⲉⲓⲥⲧⲉ) or with an ordinary ⲧ (135.29); one break carries a block (132.15, at the start of a line inside a sentence),
 the rest none.
+
+Kephalaion 55 ends on 137.11 with ⲡⲕⲟⲥⲙⲟⲥ (no "leer", no end sign); kephalaion 56 (Saklas and his powers) opens 137.12 with a centred numeral under a bar, a one-line
+title without ornaments, the numerals in both margins of the title line (left in brackets) and an ekthesis line with a restored [Ⲡ]ⲁⲗ[ⲓⲛ]. Sections in 136–140 open in
+ekthesis with an enlarged or restored enlarged letter (137.5, 137.23, 138.6, 138.20, 138.30, 139.25, 140.10, 140.16, 140.22, 140.27), after "leer" with an enlarged letter
+(136.20 Ⲙ̄, 136.27 Ⲡ) or an ordinary one (137.8 Ⲕⲁⲧⲁ, 138.16 ⲉⲓⲥⲧⲉ), after an unmarked blank with an enlarged Ⲡ (136.23) and in mid-line after an ordinary
+space with an enlarged Ⲥ (138.26, 139.16, 139.28). No break in 136–140 carries a sign.
 
 Open questions: Are colon and point two forms of one chapter-end sign? Does the cross recur at section breaks? Are the
 blocks the printer's or the editors'? Do the middle dots separate units of sense?
