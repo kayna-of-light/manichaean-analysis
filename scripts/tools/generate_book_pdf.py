@@ -74,8 +74,8 @@ STRUCTURE_FILE = KEPH_DIR / "book_structure.json"
 LEXICON_FILE = KEPH_DIR / "correspondence_lexicon.json"
 CORE_DIR = KEPH_DIR / "core" / "chapters"
 RESTORED_DIR = KEPH_DIR / "restored" / "chapters"
-OUTPUT = PROJECT_ROOT / "output" / "pdfs" / "The_Ancient_Word.pdf"
-OUTPUT_TMP = PROJECT_ROOT / "output" / "pdfs" / "The_Ancient_Word_tmp.pdf"
+OUTPUT = PROJECT_ROOT / "output" / "pdfs" / "The_Ancient_Word_v1.0.pdf"
+OUTPUT_TMP = PROJECT_ROOT / "output" / "pdfs" / "The_Ancient_Word_v1.0_tmp.pdf"
 
 PAGE_W, PAGE_H = A4
 

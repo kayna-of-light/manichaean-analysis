@@ -6,11 +6,26 @@ dependencies:
   - python=3.12
   - pip
   - pip:
+    # Core — page reading tools (scripts/projects/kephalaia_reading), v1.0/v1.1 PDF builds,
+    # gnosis.org scraper, stage_0 and stage_3 of the v1 pipeline
     - requests>=2.31
     - beautifulsoup4>=4.12
     - lxml>=5.0
-    - tqdm>=4.66
     - numpy>=1.26
     - scipy>=1.11
     - pillow>=10.0
-    - playwright>=1.40
+    - playwright>=1.40      # then: playwright install chromium
+    - reportlab>=4.0        # v1.0 / v1.1 PDF generators
+    - pyyaml>=6.0
+    - pymupdf>=1.24         # scripts/tools/compare_pdf_text.py
+    - tqdm>=4.66
+    # LLM stages of the v1 pipeline (stage_1/2/4-8) and the archived v2 pipeline — not needed to
+    # rebuild the PDFs from the tracked data
+    - anthropic>=0.40
+    - openai>=1.50
+    - httpx>=0.27
+    - python-dotenv>=1.0
+    - pydantic>=2.0
+    # Google Drive mirror (scripts/sync_artifacts_to_drive.py)
+    - google-api-python-client>=2.0
+    - google-auth-oauthlib>=1.0

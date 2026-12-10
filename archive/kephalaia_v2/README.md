@@ -43,7 +43,7 @@ written to `data/kephalaia/scans/`.
 
 - `scripts/generate_book_v2_pdf.py` rebuilds the PDF offline (needs `reportlab`; about 25 s). The text of the
   rebuilt PDF is identical to a rebuild from the commit before the restructure. It differs from the tracked
-  `The_Ancient_Word_v2.pdf` on pages 31–38 (footnote markers and restored text in the lacuna rendering): the tracked
+  `The_Ancient_Word_v2.pdf` on pages 31–38 (footnote numbering and line breaks of the Coptic apparatus): the tracked
   PDF was built from slightly different data. Neither is "the right one".
 - `build_chapter_index.py` and `stage_3a_chapters.py` run offline and reproduce the tracked `chapter_index.json` and
   `chapters/` byte for byte.
