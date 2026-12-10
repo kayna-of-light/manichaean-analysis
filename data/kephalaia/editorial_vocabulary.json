@@ -2,128 +2,178 @@
   "about": "Controlled vocabulary for the editors' (Polotsky/Böhlig) German statements in the printed Kephalaia edition, and for the transcriber's own commentary. Each German formula is mapped to one id; the id is what the EpiDoc pages carry (@ana=\"#ed.ID\" on gaps, #app.ID on apparatus entries, #tr.ID on commentary paragraphs). The German is kept here as the key to the printed formula; it is never transcribed into the pages. 'reason' is the EpiDoc gap reason the statement implies when it stands outside printed brackets; inside printed brackets the reason is always 'lost'. 'judgement' records how an ambiguous or inconsistent formula was decided, so that every page is encoded alike.",
   "ed": {
     "destroyed": {
-      "de": ["zerstört", "vollständig zerstört", "Rest zerstört"],
+      "de": [
+        "zerstört",
+        "vollständig zerstört",
+        "Rest zerstört"
+      ],
       "en": "destroyed",
       "reason": "lost",
       "judgement": "Physical loss of the writing surface. 'vollständig zerstört' (28.24) is the same statement, intensified; one id. 'Rest zerstört' (44.5) is the same statement after surviving letters, as 'Rest abgerieben'."
     },
     "destroyed-almost": {
-      "de": ["fast ganz zerstört", "fast völlig zerstört"],
+      "de": [
+        "fast ganz zerstört",
+        "fast völlig zerstört"
+      ],
       "en": "almost completely destroyed",
       "reason": "lost",
       "judgement": "The editors use both wordings (13.14–15 'völlig', 22.4–8 'ganz') for the same statement; one id. Encoded as a loss: the editors give no letters."
     },
     "destroyed-traces": {
-      "de": ["bis auf geringe Spuren zerstört"],
+      "de": [
+        "bis auf geringe Spuren zerstört"
+      ],
       "en": "destroyed except for slight traces",
       "reason": "lost",
       "judgement": "First met at 45.20–24 under a brace. The editors name destruction and say that only traces remain, without giving letters: a loss (destruction named). Kept apart from 'destroyed-almost' because the editors name the traces, as 'traces' is kept apart from 'illegible'."
     },
     "destroyed-traces-faint": {
-      "de": ["bis auf ganz geringe Spuren zerstört"],
+      "de": [
+        "bis auf ganz geringe Spuren zerstört"
+      ],
       "en": "destroyed except for very slight traces",
       "reason": "lost",
       "judgement": "First met at 46.21–24 under a brace. As 'destroyed-traces', lower degree of the traces; kept apart on the model of 'traces' / 'traces-faint'."
     },
     "destroyed-abraded": {
-      "de": ["zerstört und abgerieben"],
+      "de": [
+        "zerstört und abgerieben"
+      ],
       "en": "destroyed and rubbed off",
       "reason": "lost",
       "judgement": "Combination of destruction and abrasion: a loss."
     },
     "abraded": {
-      "de": ["abgerieben", "Rest abgerieben"],
+      "de": [
+        "abgerieben",
+        "Rest abgerieben"
+      ],
       "en": "rubbed off",
       "reason": "lost",
       "judgement": "Abrasion removes the ink, so the writing is gone rather than merely unreadable: encoded as lost. 'Rest abgerieben' (19.6, 19.13) is the same statement placed after surviving letters; the position in the line carries the 'rest'."
     },
     "abraded-heavily": {
-      "de": ["stark abgerieben"],
+      "de": [
+        "stark abgerieben"
+      ],
       "en": "badly rubbed off",
       "reason": "lost",
       "judgement": "Degree of abrasion; a loss, as 'abgerieben'."
     },
     "smeared": {
-      "de": ["verwischt"],
+      "de": [
+        "verwischt"
+      ],
       "en": "smeared",
       "reason": "illegible",
       "judgement": "Ink is present but blurred: illegible, not lost."
     },
     "smeared-wholly": {
-      "de": ["ganz verwischt", "Überschrift ganz verwischt"],
+      "de": [
+        "ganz verwischt",
+        "Überschrift ganz verwischt"
+      ],
       "en": "wholly smeared",
       "reason": "illegible",
       "judgement": "As 'verwischt', higher degree (kept apart like 'geringe' / 'ganz geringe Spuren'). 'Überschrift ganz verwischt' (76.16–17) stands centred in the two title lines of a kephalaion: one statement per title line, the whole line illegible."
     },
     "smeared-abraded": {
-      "de": ["verwischt und abgerieben"],
+      "de": [
+        "verwischt und abgerieben"
+      ],
       "en": "smeared and rubbed off",
       "reason": "lost",
       "judgement": "Where abrasion is named the writing counts as lost (rule shared with 'zerstört und abgerieben')."
     },
     "illegible": {
-      "de": ["unlesbar"],
+      "de": [
+        "unlesbar"
+      ],
       "en": "illegible",
       "reason": "illegible",
       "judgement": "Writing present, not read."
     },
     "illegible-abraded": {
-      "de": ["unlesbar (abgerieben)"],
+      "de": [
+        "unlesbar (abgerieben)"
+      ],
       "en": "illegible (rubbed off)",
       "reason": "lost",
       "judgement": "First met at 44.31, a whole line. The parenthesis names the cause, abrasion; by the rule shared with 'verwischt und abgerieben' a named abrasion makes the writing lost, not merely illegible. Kept apart from 'abraded' because the editors' word is 'unlesbar'."
     },
     "illegible-provisional": {
-      "de": ["einstweilen unlesbar"],
+      "de": [
+        "einstweilen unlesbar"
+      ],
       "en": "illegible for now",
       "reason": "illegible",
       "judgement": "As 'unlesbar'; the editors expected a later reading. Kept apart because it marks passages they meant to revisit."
     },
     "not-read": {
-      "de": ["nicht gelesen", "Nicht gelesen"],
+      "de": [
+        "nicht gelesen",
+        "Nicht gelesen"
+      ],
       "en": "not read by the editors",
       "reason": "illegible",
       "judgement": "A statement about the editors' work, not about the manuscript: the writing may be legible. Encoded as illegible (nothing given), with the id preserving the difference from 'unlesbar'."
     },
     "traces": {
-      "de": ["geringe Spuren", "nur geringe Spuren"],
+      "de": [
+        "geringe Spuren",
+        "nur geringe Spuren"
+      ],
       "en": "slight traces",
       "reason": "illegible",
       "judgement": "Ink traces visible but no letters identifiable. 'nur geringe Spuren' (47.6, a whole line) is the same statement."
     },
     "traces-faint": {
-      "de": ["ganz geringe Spuren"],
+      "de": [
+        "ganz geringe Spuren"
+      ],
       "en": "very slight traces",
       "reason": "illegible",
       "judgement": "As 'geringe Spuren', lower degree. Inside printed brackets (21.4) the brackets decide: lost."
     },
     "uncounted": {
-      "de": ["[ ]"],
+      "de": [
+        "[ ]"
+      ],
       "en": "lost, extent not counted",
       "reason": "lost",
       "judgement": "The editors print brackets with blank space and no dots: a loss of unknown extent. The width of the blank is typographic and is not converted into a letter count."
     },
     "open-bracket": {
-      "de": ["["],
+      "de": [
+        "["
+      ],
       "en": "lost, extent not counted (opening bracket only)",
       "reason": "lost",
       "judgement": "An opening bracket that is never closed and has nothing restored after it marks a loss of unknown extent: at the line end it runs to the end of the line; at the line start (21.6–11) it marks the lost beginning, and a braced statement beside it describes the rest of the line, which is encoded as a second statement."
     },
     "open-bracket-query": {
-      "de": ["[?"],
+      "de": [
+        "[?"
+      ],
       "en": "lost, extent not counted, doubtful",
       "reason": "lost",
       "cert": "low",
       "judgement": "Opening bracket followed by a question mark (14.15): a loss to the line end whose existence or extent the editors doubt; encoded with cert=low."
     },
     "blank-probable": {
-      "de": ["wohl leer", "leer (inside a restoration)"],
+      "de": [
+        "wohl leer",
+        "leer (inside a restoration)"
+      ],
       "en": "lost; probably left blank",
       "reason": "lost",
       "judgement": "First met at 64.32, printed inside brackets after the last word of a section ('[ wohl leer ]'). The surface is lost (the brackets win, as for 'traces' at 21.4); the editors judge that it was probably blank, as at a section end before a new enlarged initial. Encoded inside the brackets as a statement with reason lost; not as vac., because the blank is not seen. Kept apart from 'uncounted' because the editors say what they think stood there. A plain 'leer' printed inside one restoration between restored words (102.36 'ⲛ̣[ϣⲏⲣⲉ leer ⲡϣⲁⲣⲡ ⲙ̄ⲙⲟⲩ]') is the same judgement: the stretch is lost and the editors restore a blank (a section end) in it; encoded with this id inside the restoration, not as vac."
     },
     "blank-query": {
-      "de": ["leer?"],
+      "de": [
+        "leer?"
+      ],
       "en": "apparently blank, doubtful",
       "reason": "illegible",
       "cert": "low",
@@ -132,141 +182,340 @@
   },
   "app": {
     "conjecture": {
-      "de": ["viell.", "vielleicht", "wohl", "man erwartet", "etwa … o. ä.", "… oder …", "kaum", "Kaum", "korrigiert; gemeint ist", "lies …?", "Erg. vorher", "Auch … möglich", "Oder", "Lies vielleicht", "Lies wohl", "… von …, vielleicht …", "… fraglich", "Lies … oder …", "Es müßte lauten: …", "… ist wahrscheinlich Rest von …", "Steht x für y?", "Besser"],
+      "de": [
+        "viell.",
+        "vielleicht",
+        "wohl",
+        "man erwartet",
+        "etwa … o. ä.",
+        "… oder …",
+        "kaum",
+        "Kaum",
+        "korrigiert; gemeint ist",
+        "lies …?",
+        "Erg. vorher",
+        "Auch … möglich",
+        "Oder",
+        "Lies vielleicht",
+        "Lies wohl",
+        "… von …, vielleicht …",
+        "… fraglich",
+        "Lies … oder …",
+        "Es müßte lauten: …",
+        "… ist wahrscheinlich Rest von …",
+        "Steht x für y?",
+        "Besser",
+        "Polotsky …",
+        "Vielleicht einzufügen in Zeile … hinter …",
+        "Lies entweder … oder …"
+      ],
       "en": "editors' conjecture (not printed in the text, or an alternative to it)",
-      "judgement": "All forms of proposal are one type; the strength ('man erwartet' vs 'viell.') is kept in the English note. 'Kaum …' (29.13) is a restoration the editors mention and doubt; 'korrigiert; gemeint ist …' (34.8) reports a correction in the manuscript and gives the intended form. Both are proposals not printed in the text: the wording and its strength go in the English note. 'lies …?' with a question mark (39.24, there with '… oder …?') is a queried correction: it is not encoded in the text; every proposed form is an apparatus reading. 'Erg. vorher [x]' (51.1) proposes words lost before the line (at the foot of the previous page); 'Auch x möglich' (51.1) offers an alternative restoration; a bare 'Oder [x]' (52.33) an alternative to the printed restoration; 'Lies vielleicht' (54.23) and 'Lies wohl' (76.33) are queried corrections like 'lies …?'; 'x von y, vielleicht z' (53.21) explains a word and proposes a restoration; 'x [y]z fraglich' (58.23, footnote printed '22') gives a restoration for a dotted gap and calls it questionable. 'Lies x oder y' without a question mark (81.24: ⲙⲛϫⲙⲏⲛ oder ⲙⲛⲧϣⲙⲏⲛ for ⲙⲛⲧϫⲙⲏⲛ) offers two corrections and chooses neither: encoded like 'lies …? oder …?' (39.24), every form a reading. 'Es müßte lauten: x' (97.2: ⲡⲙⲁⲕⲙⲉⲕ ⲁⲛ ⲉⲧⲉ ⲧⲥⲟⲫⲓⲁ ⲡⲉ … for the printed ⲧⲥⲟⲫⲓⲁ ⲁⲛ ⲉⲧⲉ ⲡϥⲙⲁⲕⲙⲉⲕ ⲡⲉ …) states the wording the sense requires over several lines, as strongly as 'man erwartet': a proposal, the whole wording one reading. None of them changes the text. '… ist wahrscheinlich Rest von …' (107.4: ϣ after ⲟⲩⲁⲓ̈ is probably what remains of ϣⲁ) explains a printed letter as the remnant of a longer form: same id; the text stays as printed and the longer form is the reading. 'Besser x' (122.11: 'Besser ϩⲛ̄ ⟨ⲛ⟩ⲟⲩⲗⲓϩⲙⲉ') recommends a better form without saying 'Lies': a proposal; the text stays as printed and the proposed form, with the footnote's ⟨⟩, is the reading."
+      "judgement": "All forms of proposal are one type; the strength ('man erwartet' vs 'viell.') is kept in the English note. 'Kaum …' (29.13) is a restoration the editors mention and doubt; 'korrigiert; gemeint ist …' (34.8) reports a correction in the manuscript and gives the intended form. Both are proposals not printed in the text: the wording and its strength go in the English note. 'lies …?' with a question mark (39.24, there with '… oder …?') is a queried correction: it is not encoded in the text; every proposed form is an apparatus reading. 'Erg. vorher [x]' (51.1) proposes words lost before the line (at the foot of the previous page); 'Auch x möglich' (51.1) offers an alternative restoration; a bare 'Oder [x]' (52.33) an alternative to the printed restoration; 'Lies vielleicht' (54.23) and 'Lies wohl' (76.33) are queried corrections like 'lies …?'; 'x von y, vielleicht z' (53.21) explains a word and proposes a restoration; 'x [y]z fraglich' (58.23, footnote printed '22') gives a restoration for a dotted gap and calls it questionable. 'Lies x oder y' without a question mark (81.24: ⲙⲛϫⲙⲏⲛ oder ⲙⲛⲧϣⲙⲏⲛ for ⲙⲛⲧϫⲙⲏⲛ) offers two corrections and chooses neither: encoded like 'lies …? oder …?' (39.24), every form a reading. 'Es müßte lauten: x' (97.2: ⲡⲙⲁⲕⲙⲉⲕ ⲁⲛ ⲉⲧⲉ ⲧⲥⲟⲫⲓⲁ ⲡⲉ … for the printed ⲧⲥⲟⲫⲓⲁ ⲁⲛ ⲉⲧⲉ ⲡϥⲙⲁⲕⲙⲉⲕ ⲡⲉ …) states the wording the sense requires over several lines, as strongly as 'man erwartet': a proposal, the whole wording one reading. None of them changes the text. '… ist wahrscheinlich Rest von …' (107.4: ϣ after ⲟⲩⲁⲓ̈ is probably what remains of ϣⲁ) explains a printed letter as the remnant of a longer form: same id; the text stays as printed and the longer form is the reading. 'Besser x' (122.11: 'Besser ϩⲛ̄ ⟨ⲛ⟩ⲟⲩⲗⲓϩⲙⲉ') recommends a better form without saying 'Lies': a proposal; the text stays as printed and the proposed form, with the footnote's ⟨⟩, is the reading. 'Polotsky x' (145.10: 'Polotsky ⲟⲩⲛⲧⲉⲩ ⟨ϯⲟⲩ⟩ ⲛⲣⲉⲛ „Sie haben <fünf> Namen“') reports a supplement proposed by one named scholar: a proposal; the text stays as printed and the supplemented form, with the footnote's ⟨⟩, is the reading; the name and the German gloss go in the English note. 'Vielleicht einzufügen in Zeile N hinter x' (163.31: the line below the text after ⲛ̄ⲧⲱⲧⲛⲉ) proposes where words given elsewhere on the page belong: a row at line N, lemma x, the words to insert as the reading; the text unchanged."
     },
     "correction": {
-      "de": ["Lies", "lies", "Desgleichen", "sic, lies", "zu streichen"],
+      "de": [
+        "Lies",
+        "lies",
+        "Desgleichen",
+        "sic, lies",
+        "zu streichen",
+        "Lies …, x durch Haplographie ausgefallen",
+        "Am Ende lies"
+      ],
       "en": "editors' correction ('read')",
-      "judgement": "The correction itself is encoded in the text (⟨⟩ supplied-omitted, or the corrected spelling); the apparatus entry records the editors' reading. 'x sic, lies y' (39.7) confirms the manuscript form and then corrects it: encoded as a correction; the 'sic' is kept in the note. A correction that only adds letters is encoded with ⟨⟩ (51.26, 54.25). 'Lies x statt y' where x removes something the edition prints (51.31: ⲙⲉⲛ for ⲙⲉⲛ̄, a stroke) leaves the text as printed; the corrected form is the apparatus reading. 'x zu streichen' (135.19, a printed word the editors would delete) removes printed letters only: the text stays as printed; the apparatus row has x as lemma and no reading (73.29)."
+      "judgement": "The correction itself is encoded in the text (⟨⟩ supplied-omitted, or the corrected spelling); the apparatus entry records the editors' reading. 'x sic, lies y' (39.7) confirms the manuscript form and then corrects it: encoded as a correction; the 'sic' is kept in the note. A correction that only adds letters is encoded with ⟨⟩ (51.26, 54.25). 'Lies x statt y' where x removes something the edition prints (51.31: ⲙⲉⲛ for ⲙⲉⲛ̄, a stroke) leaves the text as printed; the corrected form is the apparatus reading. 'x zu streichen' (135.19, a printed word the editors would delete) removes printed letters only: the text stays as printed; the apparatus row has x as lemma and no reading (73.29). 'Lies x, y durch Haplographie ausgefallen' (157.28: ⲛⲉⲩⲥⲱⲕ after ⲙⲉⲛ) adds the letter and names the cause: ⟨y⟩ in the text like any added letter, the cause in the note."
     },
     "confirmation": {
-      "de": ["so", "scheint sicher", "anscheinend so"],
+      "de": [
+        "so",
+        "scheint sicher",
+        "anscheinend so"
+      ],
       "en": "the printed reading is the manuscript's (editors confirm)",
       "judgement": "Covers the plain 'so' and the softer 'scheint sicher' / 'anscheinend so'; the degree is kept in the note."
     },
     "uncertain": {
-      "de": ["unsicher", "… nur unsichere Spuren"],
+      "de": [
+        "unsicher",
+        "… nur unsichere Spuren"
+      ],
       "en": "reading uncertain",
       "judgement": "Applies to the lemma words; their letters keep whatever sublinear dots the edition prints. '(Anfang) x nur unsichere Spuren' (90.19) says the printed letters rest on uncertain traces: same id, text as printed."
     },
     "uncertain-strongly": {
-      "de": ["ganz unsicher", "sehr unsicher", "ganz zweifelhaft", "Von … nur ganz unsichere Spuren"],
+      "de": [
+        "ganz unsicher",
+        "sehr unsicher",
+        "ganz zweifelhaft",
+        "Von … nur ganz unsichere Spuren"
+      ],
       "en": "reading very uncertain",
       "judgement": "The three wordings are used interchangeably; one id. 'Von x nur ganz unsichere Spuren' (90.15) is the same judgement on letters read from very uncertain traces: text as printed."
     },
     "rejected": {
-      "de": ["Nicht", "nicht", "für … ist der Raum zu knapp", "Die Spuren passen nicht zu", "die Spuren scheinen nicht recht zu … zu passen"],
+      "de": [
+        "Nicht",
+        "nicht",
+        "für … ist der Raum zu knapp",
+        "Die Spuren passen nicht zu",
+        "die Spuren scheinen nicht recht zu … zu passen"
+      ],
       "en": "a reading the editors exclude",
       "judgement": "'für x ist der Raum zu knapp' (41.18) excludes the restoration x because the gap is too short: x is the apparatus reading, the reason goes in the note; the text keeps the printed gap. 'Die Spuren passen nicht zu x' (43.5) excludes x on the evidence of the traces: x is the apparatus reading; the text keeps what is printed. 'die Spuren scheinen nicht recht zu x zu passen' (45.28) is the same exclusion, softened; the softening goes in the note."
     },
     "traces-report": {
-      "de": ["Spuren von"],
+      "de": [
+        "Spuren von"
+      ],
       "en": "editors report traces of particular letters",
       "judgement": "The possible readings derived from the traces are given as readings."
     },
     "restoration-source": {
-      "de": ["erg. nach", "s. z. St."],
+      "de": [
+        "erg. nach",
+        "s. z. St.",
+        "x s. S. p, l"
+      ],
       "en": "restoration taken from another passage",
-      "judgement": ""
+      "judgement": "'x s. S. p, l' after a word whose restoration is completed by the next line (167.16: 'ⲕⲁⲧϥⲟⲩ s. S. 119, 5', ⲁϥⲕⲁⲧ̣ϥ | [ⲟⲩ] at 167.16–17) names the full form and the passage it is taken from: lemma the printed word, reading x, the passage in the note; the text keeps the printed brackets (14.29)."
     },
     "parallel": {
-      "de": ["siehe auch", "=", "wie im Boh.", "„…“ (Unveröff. … Fragm. nach Mitteil. v. …)", "vgl."],
+      "de": [
+        "siehe auch",
+        "=",
+        "wie im Boh.",
+        "„…“ (Unveröff. … Fragm. nach Mitteil. v. …)",
+        "vgl.",
+        "x entspricht y gleich z",
+        "s. p, l x"
+      ],
       "en": "parallel or equivalent form elsewhere",
-      "judgement": "'x wie im Boh.' (64.22: ϣⲓ ⲙⲛ̄ ⲙⲉⲧⲣⲟⲛ) points to the same expression in Bohairic: a parallel; the lemma is the printed words, no reading, the language named in the note. The text is unchanged. A footnote that quotes a passage of another text in German translation with its source (117.5–9: an unpublished Sogdian fragment communicated by Henning, on the same events) is a parallel too: one row on the first line of the range, no lemma and no reading, the translation rendered in English and the source named in the note; the text is unchanged. 'vgl. p, l' after a correction (119.13: 'Lies ⲧⲉ statt ⲇⲉ, vgl. 109, 11') points to another passage of the edition: a second row on the same line (72.29), lemma the printed words, no reading, the passage in the note."
+      "judgement": "'x wie im Boh.' (64.22: ϣⲓ ⲙⲛ̄ ⲙⲉⲧⲣⲟⲛ) points to the same expression in Bohairic: a parallel; the lemma is the printed words, no reading, the language named in the note. The text is unchanged. A footnote that quotes a passage of another text in German translation with its source (117.5–9: an unpublished Sogdian fragment communicated by Henning, on the same events) is a parallel too: one row on the first line of the range, no lemma and no reading, the translation rendered in English and the source named in the note; the text is unchanged. 'vgl. p, l' after a correction (119.13: 'Lies ⲧⲉ statt ⲇⲉ, vgl. 109, 11') points to another passage of the edition: a second row on the same line (72.29), lemma the printed words, no reading, the passage in the note. 'x entspricht y gleich z' (166.29: ⲥⲕⲁⲓⲟⲥ, ⲥⲕⲉⲟⲥ, ⲥⲕⲉⲩⲟⲥ) names the usual spelling a printed word stands for, without doubting or correcting it: an equivalent form (22.28); lemma the printed word, reading the standard form z, the intermediate y in the note; the text is unchanged."
     },
     "grammar": {
-      "de": ["Qual. zu", "Qual. von", "Ableitung von …?", "plur. von", "… ist durch … in die beiden Bestandteile … und … zerlegt worden", "Zu … vgl. Till, Achmim. Gram. § …"],
+      "de": [
+        "Qual. zu",
+        "Qual. von",
+        "Ableitung von …?",
+        "plur. von",
+        "… ist durch … in die beiden Bestandteile … und … zerlegt worden",
+        "Zu … vgl. Till, Achmim. Gram. § …"
+      ],
       "en": "grammatical explanation of a printed form",
       "judgement": "First met at 68.25 ('ϭⲁⲓ̈ⲧ Qual. zu ϭⲁⲓ̈ⲉ'): the editors explain a form (here the qualitative of a verb) without doubting or changing the reading. The text is unchanged; the lemma is the printed word, the reading the form it is referred to, the grammatical relation in the note. 'x, Ableitung von y?' (112.8: ⲛⲉ̣ⲓ̈ⲁϩ, Ableitung von ⲉⲓⲱⲣϩ?) explains how a printed word is formed, with a question mark: the same type; the text is unchanged, the lemma is the printed word, the reading y, and the query goes in the note. 'x plur. von y' (121.4: ⲛⲁⲛⲟⲩ plur. von ⲛⲟⲩⲛⲉ) names the singular of a printed plural: the same type; lemma the printed word, reading y. 'Das … begegnende x ist durch y in die beiden Bestandteile z und w zerlegt worden' (121.33: ⲉⲕⲓⲁ split by ⲛⲧⲁϥ) explains a form split by an inserted word: the same type; lemma the printed words, reading x; a 'vgl.' to another passage in the same footnote is a second row, `parallel` (119.13). 'Zu x vgl. Till, Achmim. Gram. § n' (140.21: ϯ ⲛⲉⲩ ϩⲱⲃ ⲛⲓⲙ) refers a printed construction to a section of a grammar, not to another passage of a text: the same type, not `parallel`; lemma the printed words, no reading, the grammar and section in the note; the text is unchanged."
     },
     "stroke-absent": {
-      "de": ["kein übergesetzter Strich zu sehen"],
+      "de": [
+        "kein übergesetzter Strich zu sehen"
+      ],
       "en": "expected supralinear stroke not visible",
       "judgement": "The text is encoded without the stroke."
     },
     "added-above": {
-      "de": ["über der Zeile", "über der Zeile nachgetragen", "Über der Zeile ist etwas nachgetragen", "klein über der Zeile", "anscheinend über der Zeile", "oberhalb der Zeile", "üb. d. Zeile", "Über dem … noch ein …", "Über … zwischen den Zeilen: …", "Hinter … klein über der Zeile: …", "In … steht … über der Linie", "x in y übergeschrieben", "Über … etwas übergeschrieben", "x scheint über der Zeile nachgetragen zu sein", "x im 1. y über der Zeile", "x in y über der Zeile", "x, oberhalb von y wahrscheinlich z", "Das zweite x in y über der Zeile"],
+      "de": [
+        "über der Zeile",
+        "über der Zeile nachgetragen",
+        "Über der Zeile ist etwas nachgetragen",
+        "klein über der Zeile",
+        "anscheinend über der Zeile",
+        "oberhalb der Zeile",
+        "üb. d. Zeile",
+        "Über dem … noch ein …",
+        "Über … zwischen den Zeilen: …",
+        "Hinter … klein über der Zeile: …",
+        "In … steht … über der Linie",
+        "x in y übergeschrieben",
+        "Über … etwas übergeschrieben",
+        "x scheint über der Zeile nachgetragen zu sein",
+        "x im 1. y über der Zeile",
+        "x in y über der Zeile",
+        "x, oberhalb von y wahrscheinlich z",
+        "Das zweite x in y über der Zeile",
+        "In y das erste x über der Zeile",
+        "Über Zeile n geschrieben: …",
+        "Zwischen Zeile n und m …",
+        "x über der Linie",
+        "über dem Ende von Zeile …: …"
+      ],
       "en": "written above the line",
-      "judgement": "Where the editors give the letters, the text carries \\x/ (add place=above); 20.25 gives none. 'x klein über der Zeile' (41.19: the second ⲛ of ⲛⲟⲩⲛ written small above the line) is the same case. 'anscheinend über der Zeile' (42.11) is encoded the same way; the doubt goes in the note. 'x oberhalb der Zeile' (52.16, 53.5) is the same statement in other words. 'üb. d. Zeile' (71.30) is the abbreviated form. 'Über dem x noch ein y' (75.9: an ⲛ above an ⲉ) names the letter written above but not which x of the line is meant when the line has several: the text is then left unchanged and the apparatus row carries x as lemma and y as reading, the ambiguity in the note. 'Über x zwischen den Zeilen: y' (82.25: ⲉⲧⲥⲙⲁⲛⲧ written between the lines above ϩⲛ ⲛⲁⲓⲱⲛ) names words added between the lines but not where they enter the line: the text is left unchanged and the apparatus row carries x as lemma and y as reading (as 75.9). 'Hinter x klein über der Zeile: y' (90.17) gives words written small above the line after x that the edition does not print in the line: text unchanged, apparatus row with x as lemma and y as reading (82.25). 'In x steht y über der Linie' (90.3) names the place inside one word: \\y/ in the text (84.4, 85.8). 'x in y übergeschrieben' (92.2: ⲛ in ⲁⲛ) names the letter and the word: encoded y with \\x/ at its place (48.20). 'Über x etwas übergeschrieben' (98.8: over ⲁⲃⲁⲗ) says something is written above x without giving it (as 20.25): text unchanged, apparatus row with x as lemma and no reading. 'y scheint über der Zeile nachgetragen zu sein' after a correction (117.22: 'Statt ϩⲉ lies ϩⲛ; ⲛ scheint über der Zeile nachgetragen zu sein') says the corrected letter seems to stand above the line, which the edition does not print in the line: text unchanged, apparatus row with the printed word as lemma and y as reading (75.9), the doubt in the note. 'x im 1. y über der Zeile' and 'x in y über der Zeile' (118.30: ⲛ in the first ⲙⲛ, ⲉ in ⲉⲗ) name the letter and the word it stands in: \\x/ at its place (48.20, 90.3). 'x, oberhalb von y wahrscheinlich z' (127.7: ⲙ̄ⲡϥⲧⲁⲓ̣ⲉ̣, above ϥ probably ⲩ) names a letter probably written above y that the edition does not print in the line: text unchanged, apparatus row with y as lemma and z as reading (75.9), the 'probably' in the note. 'Das zweite x in y über der Zeile' (129.27: the second ⲧ of ⲧⲛⲧⲁⲛⲧ) names the letter and its place in the word: \\x/ on that letter (48.20, 118.30)."
+      "judgement": "Where the editors give the letters, the text carries \\x/ (add place=above); 20.25 gives none. 'x klein über der Zeile' (41.19: the second ⲛ of ⲛⲟⲩⲛ written small above the line) is the same case. 'anscheinend über der Zeile' (42.11) is encoded the same way; the doubt goes in the note. 'x oberhalb der Zeile' (52.16, 53.5) is the same statement in other words. 'üb. d. Zeile' (71.30) is the abbreviated form. 'Über dem x noch ein y' (75.9: an ⲛ above an ⲉ) names the letter written above but not which x of the line is meant when the line has several: the text is then left unchanged and the apparatus row carries x as lemma and y as reading, the ambiguity in the note. 'Über x zwischen den Zeilen: y' (82.25: ⲉⲧⲥⲙⲁⲛⲧ written between the lines above ϩⲛ ⲛⲁⲓⲱⲛ) names words added between the lines but not where they enter the line: the text is left unchanged and the apparatus row carries x as lemma and y as reading (as 75.9). 'Hinter x klein über der Zeile: y' (90.17) gives words written small above the line after x that the edition does not print in the line: text unchanged, apparatus row with x as lemma and y as reading (82.25). 'In x steht y über der Linie' (90.3) names the place inside one word: \\y/ in the text (84.4, 85.8). 'x in y übergeschrieben' (92.2: ⲛ in ⲁⲛ) names the letter and the word: encoded y with \\x/ at its place (48.20). 'Über x etwas übergeschrieben' (98.8: over ⲁⲃⲁⲗ) says something is written above x without giving it (as 20.25): text unchanged, apparatus row with x as lemma and no reading. 'y scheint über der Zeile nachgetragen zu sein' after a correction (117.22: 'Statt ϩⲉ lies ϩⲛ; ⲛ scheint über der Zeile nachgetragen zu sein') says the corrected letter seems to stand above the line, which the edition does not print in the line: text unchanged, apparatus row with the printed word as lemma and y as reading (75.9), the doubt in the note. 'x im 1. y über der Zeile' and 'x in y über der Zeile' (118.30: ⲛ in the first ⲙⲛ, ⲉ in ⲉⲗ) name the letter and the word it stands in: \\x/ at its place (48.20, 90.3). 'x, oberhalb von y wahrscheinlich z' (127.7: ⲙ̄ⲡϥⲧⲁⲓ̣ⲉ̣, above ϥ probably ⲩ) names a letter probably written above y that the edition does not print in the line: text unchanged, apparatus row with y as lemma and z as reading (75.9), the 'probably' in the note. 'Das zweite x in y über der Zeile' (129.27: the second ⲧ of ⲧⲛⲧⲁⲛⲧ) names the letter and its place in the word: \\x/ on that letter (48.20, 118.30). 'In y das erste x über der Zeile' (167.3: the first ⲩ of ⲛ̄ⲕⲧⲟⲩⲛⲟⲩⲓ̈ⲉⲧⲛ̄) is the same statement in another order: \\x/ on that letter (129.27). 'Über Zeile n geschrieben: …' (167.15) gives a line of text written above line n that the edition does not print in the line and does not place: text unchanged, apparatus row with no lemma and the words as reading (82.25, 90.17). 'Zwischen Zeile n und m …' (168.10) gives words written between two lines that the edition prints in neither: the same encoding, the row at line n with no lemma and the words (with the footnote's restoration) as reading. 'x über der Zeile' where the line holds x more than once and none is printed raised (168.2: ⲟⲩ in ⲁⲛⲕⲟⲩ and ⲡⲥⲓⲟⲩ) does not say which: text unchanged, the ambiguity in the note (75.9). 'x über der Linie' (172.5: ⲛ̄ϥⲑⲃⲓⲟ) is 'x über der Zeile' in other words: \\x/ (48.20). 'über dem Ende von Zeile n ] x … [' (172.31: ⲛ̣ⲟ̣ⲩ̣ⲉ̣ and three dots above the end of the line, framed by reversed brackets) gives traces written above the line end without saying where they enter the line: text unchanged, apparatus row with the end of the line as lemma (172.31: the closing restoration [ⲙ̄ⲡϥⲧⲁⲩ ⲛ̄]) and the traces as reading (82.25, 90.17), the reversed brackets described in the note."
     },
     "erasure": {
-      "de": ["auf Rasur"],
+      "de": [
+        "auf Rasur"
+      ],
       "en": "written over an erasure",
       "judgement": "The letters stand in the manuscript over an erased earlier writing (51.10). The text carries them as printed; apparatus entry only."
     },
     "written-small": {
-      "de": ["klein", "kleiner geschrieben, wohl nachgetragen"],
+      "de": [
+        "klein",
+        "kleiner geschrieben, wohl nachgetragen",
+        "… in kleinerer Schrift nachgetragen",
+        "N—M kleiner geschrieben",
+        "x klein nachgetragen"
+      ],
       "en": "written small in the line",
-      "judgement": "'x klein' with no 'über der Zeile' (51.14 ⲁⲛ) reports letters written smaller than the rest of the line, in the line itself. The text carries them as printed; apparatus entry only. 'klein über der Zeile' stays added-above. 'x kleiner geschrieben, wohl nachgetragen' (104.3 ⲛ̄ϥ) says the same of letters in the line and adds that they were probably added later: still written-small, the 'wohl nachgetragen' in the English note; the text keeps the letters as printed."
+      "judgement": "'x klein' with no 'über der Zeile' (51.14 ⲁⲛ) reports letters written smaller than the rest of the line, in the line itself. The text carries them as printed; apparatus entry only. 'klein über der Zeile' stays added-above. 'x kleiner geschrieben, wohl nachgetragen' (104.3 ⲛ̄ϥ) says the same of letters in the line and adds that they were probably added later: still written-small, the 'wohl nachgetragen' in the English note; the text keeps the letters as printed. 'a–b in kleinerer Schrift nachgetragen' (153.33–35) says it of whole lines added later in smaller script: still written-small, one row on each line of the range with no lemma (the whole line; as the braced 'abgerieben' of 128.28–31 is entered on each line), 'nachgetragen' in the English note; the print sets these lines at the ordinary size and the text keeps them as printed. 'N—M kleiner geschrieben' (164.6–8) says it of whole lines: one row per line of the range, no lemma (the whole line), no reading; the text as printed (as one statement over a line range, 128.28–31). 'x klein nachgetragen' (166.6: the line-end ⲁϩ̣[ⲟⲩ̄]) says the letters were written small and added later, in the line: the same type as 104.3; lemma the printed letters, no reading, the later addition in the note; the text as printed."
+    },
+    "added-later": {
+      "de": [
+        "x nachgetragen"
+      ],
+      "en": "letters added later in the manuscript, place not named",
+      "judgement": "First met at 158.20 ('20 ⲉⲣⲉ ⲛⲁⲧⲡⲉ ⲛⲁ nachgetragen'): the editors report that the words were added later without saying where. The edition prints them in the line: the text keeps them as printed; apparatus row with the words as lemma and no reading. 'über der Zeile nachgetragen' stays added-above, 'Am Rande … nachgetragen' margin-addition, 'kleiner geschrieben, wohl nachgetragen' written-small."
     },
     "ligature": {
-      "de": ["in Ligatur"],
+      "de": [
+        "in Ligatur"
+      ],
       "en": "letters written as a ligature in the manuscript",
       "judgement": "First met at 105.4 ('ⲥⲧⲁⲩⲣⲉ in Ligatur', the word running over the line end ⲥⲧⲁⲩ|ⲣⲉ): the editors report that letters of the word are joined in a ligature in the manuscript. A statement about the script, not a doubt or a correction: the text stays as printed; apparatus entry with the word as lemma and no reading."
     },
     "page-condition": {
-      "de": ["Die linke Hälfte der Seite stark abgerieben", "Rechte Hälfte der Seite stark abgerieben"],
+      "de": [
+        "Die linke Hälfte der Seite stark abgerieben",
+        "Rechte Hälfte der Seite stark abgerieben",
+        "x und y Papyrus schadhaft",
+        "x, y, z Papyrus beschädigt"
+      ],
       "en": "state of a part of the page (e.g. its left half heavily abraded)",
-      "judgement": "First met at 62.1 (footnote '1'): a statement about the state of a region of the page, not about one reading. The text keeps what the edition prints (brackets, dots and letters already encode the losses line by line); the statement is an apparatus entry at the line the footnote is attached to, with no lemma and no reading, the region and the degree in the note. It is not turned into gaps, because the editors still print letters in the region. 'Rechte Hälfte der Seite stark abgerieben' (91, unnumbered footnote) is the same statement for the right half, attached to l. 1 like 62.1."
+      "judgement": "First met at 62.1 (footnote '1'): a statement about the state of a region of the page, not about one reading. The text keeps what the edition prints (brackets, dots and letters already encode the losses line by line); the statement is an apparatus entry at the line the footnote is attached to, with no lemma and no reading, the region and the degree in the note. It is not turned into gaps, because the editors still print letters in the region. 'Rechte Hälfte der Seite stark abgerieben' (91, unnumbered footnote) is the same statement for the right half, attached to l. 1 like 62.1. 'x und y Papyrus schadhaft' (157.7–8) reports damage to the papyrus in two lines, where the edition prints oblique hatching inside a word (the hatching sign ▨): the same type, one row on the first line of the range (117.5), no lemma, no reading; the text keeps the letters and the sign as printed. 'x, y, z Papyrus beschädigt' (158.5, 6, 8) is the same statement for three lines that need not be consecutive, where the edition prints hatching inside words: one row on the first named line, the other lines in the note."
     },
     "added-above-later-hand": {
-      "de": ["von spät. Hd. ü. d. Z."],
+      "de": [
+        "von spät. Hd. ü. d. Z."
+      ],
       "en": "written above the line by a later hand",
       "judgement": "As 'added-above', with the hand distinguished."
     },
     "dittography": {
-      "de": ["Dittographie"],
+      "de": [
+        "Dittographie"
+      ],
       "en": "dittography",
       "judgement": "The text carries {x} (surplus, reason repeated)."
     },
     "expunged": {
-      "de": ["auspunktiert", "Tilgungspunkt", "anscheinend getilgt", "… durch Punkt oben getilgt"],
+      "de": [
+        "auspunktiert",
+        "Tilgungspunkt",
+        "anscheinend getilgt",
+        "… durch Punkt oben getilgt",
+        "x am Ende durch übergesetzten Punkt getilgt"
+      ],
       "en": "expunged by the scribe with dots",
-      "judgement": "The scribe's own deletion: the edition prints double brackets [[ ]]; encoded ⟦x⟧ (del rend=expunction), not as an editorial surplus. 15.16 adds the cause (dittography from l. 18 by homoioteleuton) in the note. A footnote naming a deletion point ('Tilgungspunkt', 33.12) without printed double brackets is encoded the same way (⟦x⟧). When the editors only think a letter is deleted ('anscheinend getilgt', 33.22) the letter stays in the text as printed and only the apparatus entry records it. 'x, lies y, z durch Punkt oben getilgt' (92.5: ⲕⲱⲛ, lies ⲕⲱ, the ⲛ deleted by a point above) names the deletion point like 'Tilgungspunkt': the deleted letter is encoded ⟦x⟧ where the edition prints it, although neither the point nor double brackets are printed."
+      "judgement": "The scribe's own deletion: the edition prints double brackets [[ ]]; encoded ⟦x⟧ (del rend=expunction), not as an editorial surplus. 15.16 adds the cause (dittography from l. 18 by homoioteleuton) in the note. A footnote naming a deletion point ('Tilgungspunkt', 33.12) without printed double brackets is encoded the same way (⟦x⟧). When the editors only think a letter is deleted ('anscheinend getilgt', 33.22) the letter stays in the text as printed and only the apparatus entry records it. 'x, lies y, z durch Punkt oben getilgt' (92.5: ⲕⲱⲛ, lies ⲕⲱ, the ⲛ deleted by a point above) names the deletion point like 'Tilgungspunkt': the deleted letter is encoded ⟦x⟧ where the edition prints it, although neither the point nor double brackets are printed. 'x am Ende durch übergesetzten Punkt getilgt' (157.17: the last ⲡ of the line) is the same statement: ⟦x⟧ on the printed letter, no point printed. 'Das erste x in y … auspunktiert' (163.25: the first ⲡ of ⲡⲡⲙⲩ at the line end) names the expunged letter by its position: encoded ⟦x⟧ on that letter, no marks printed (33.12)."
     },
     "sic": {
-      "de": ["sic (unverständlich)", "sinnlos", "wohl Schreibfehler", "sic für", "sic mit …", "scheint so dazustehen (unverständlich)", "unbekannt", "Bedeutung von … unbekannt", "x statt y"],
+      "de": [
+        "sic (unverständlich)",
+        "sinnlos",
+        "wohl Schreibfehler",
+        "sic für",
+        "sic mit …",
+        "scheint so dazustehen (unverständlich)",
+        "unbekannt",
+        "Bedeutung von … unbekannt",
+        "x statt y",
+        "x unklar",
+        "Bedeutung unbekannt, vielleicht „…“"
+      ],
       "en": "kept as transmitted, not understood or a scribal error",
-      "judgement": "The text carries «x» (sic). 'x sic für y' (39.5) names the intended form without telling the reader to change the text: «x» in the text, y as the apparatus reading. 'x sic mit …' (42.4: 'sic mit Artikel ⲙ') confirms a form as transmitted and names what is odd about it: «x» in the text, the remark in the note. 'x scheint so dazustehen (unverständlich)' (44.21) confirms the printed letters and calls them unintelligible: «x» in the text, as 'sic (unverständlich)'. 'x unbekannt' (31.7) and 'Bedeutung von x unbekannt' (76.9) keep an unknown word as transmitted: «x» in the text, no reading. 'x statt y' without 'Lies' (94.12: ⲛ̄ⲛ̣ⲉⲩ statt ⲁⲛⲉⲩ) states that the manuscript writes x where y is expected, without correcting it: the same judgement as 'x sic für y' (39.5): «x» in the text, y as the apparatus reading."
+      "judgement": "The text carries «x» (sic). 'x sic für y' (39.5) names the intended form without telling the reader to change the text: «x» in the text, y as the apparatus reading. 'x sic mit …' (42.4: 'sic mit Artikel ⲙ') confirms a form as transmitted and names what is odd about it: «x» in the text, the remark in the note. 'x scheint so dazustehen (unverständlich)' (44.21) confirms the printed letters and calls them unintelligible: «x» in the text, as 'sic (unverständlich)'. 'x unbekannt' (31.7) and 'Bedeutung von x unbekannt' (76.9) keep an unknown word as transmitted: «x» in the text, no reading. 'x statt y' without 'Lies' (94.12: ⲛ̄ⲛ̣ⲉⲩ statt ⲁⲛⲉⲩ) states that the manuscript writes x where y is expected, without correcting it: the same judgement as 'x sic für y' (39.5): «x» in the text, y as the apparatus reading. 'x unklar' (168.30: ⲁⲙⲉⲓ̈, printed clearly without dots) says the word is not understood, not that the letters are uncertain: «x» in the text, no reading, as 'unbekannt' (31.7)."
     },
     "running-title": {
-      "de": ["Überschrift … statt …"],
+      "de": [
+        "Überschrift … statt …"
+      ],
       "en": "the running title differs from the usual one",
       "judgement": "Located at loc='header'."
     },
     "margin-line": {
-      "de": ["Am unteren Rande eine Zeile"],
-      "en": "one line written in the bottom margin, not given",
-      "judgement": "Printed below the last line in the text block; located at loc='bottom'."
+      "de": [
+        "Am unteren Rande eine Zeile",
+        "Unter der Seite: …, was hinter Z. … folgt",
+        "Unter dem Text: …",
+        "Unter der Seite: …",
+        "Unter dem Text folgen N … nachgetragene Zeilen, die sich an Zeile N anschließen: …"
+      ],
+      "en": "one line written in the bottom margin (its text given or not)",
+      "judgement": "Printed below the last line in the text block; located at loc='bottom'. 'Unter der Seite: x, was hinter Z. y folgt' (158, bottom: ϯⲥⲟ ⲁⲣⲁϥ ⲉⲧⲃⲉ ⲡⲟⲩⲧⲁⲃⲉϥ ⲙ̄ⲛ̄ [ⲧ]ⲟⲩⲙⲟⲣⲫ[ⲏ] after l. 20) gives the words written below the page and the line they belong after: the same type at loc='bottom', no lemma, x (with its brackets and strokes) as the reading, the place in the note; the line text is unchanged. 'Unter dem Text: x' (163, footnote after l. 25: ']ϭ̣ⲱⲥ̣ ⲁⲃⲁⲗ ⲙⲡⲥⲙⲁⲧ ⲙⲡⲕⲉⲕⲉ') reports a line below the text and gives its words: the same type at loc='bottom', no lemma, the given words (with their bracket and dots) as the reading (as margin-addition 113.32); a proposal where to insert it ('Vielleicht einzufügen in Zeile N hinter x') is a separate conjecture row at line N. 'Unter der Seite: x' (164, footnote after 6—8: 'ϣⲁⲉⲟⲩⲉⲛ ⲛⲛⲣⲱⲟⲩ') is the same statement in other words: loc='bottom', no lemma, the given words as the reading. 'Unter dem Text folgen N stark zerstörte, in kleinerer Schrift nachgetragene Zeilen, die sich an Zeile M anschließen: x / y / z' (165, footnote after 27: three lines continuing l. 24) gives several lines below the text: one row per given line at loc='bottom', in their order, no lemma, each line's words (with brackets, dot runs and 'leer' as vac.) as the reading; the line they continue goes in the note, the text is unchanged."
     },
     "not-written": {
-      "de": ["Das Ende von Zeile … nicht beschrieben"],
+      "de": [
+        "Das Ende von Zeile … nicht beschrieben"
+      ],
       "en": "the scribe left the rest of the line unwritten",
       "judgement": "First met at 124.2 (footnote '2': 'Das Ende von Zeile 2 nicht beschrieben'). The edition prints the line short with no 'leer'; the footnote says the manuscript is blank there, which is what 'leer' says in the line. Encoded as `vac.` at the line end (a blank that is seen, like 'leer') and one apparatus row of this type on the line, no lemma and no reading; the text is otherwise unchanged."
     },
     "margin-addition": {
-      "de": ["Am Rande klein nachgetragen ein Satz in kleinerer Schrift, aber nicht lesbar", "Am Rande noch zu lesen …"],
+      "de": [
+        "Am Rande klein nachgetragen ein Satz in kleinerer Schrift, aber nicht lesbar",
+        "Am Rande noch zu lesen …",
+        "Über der Seite ist eine Zeile nachgetragen und gekennzeichnet durch einen Obolos in Form eines Pfeiles. Sie ist einzufügen hinter Zeile …",
+        "x am Ende außerhalb der Zeile",
+        "Vor der Zeile …",
+        "x vor der Zeile"
+      ],
       "en": "words added in the side margin beside a line, in smaller script, not read",
-      "judgement": "First met at 87.4 (footnote '4'). The editors report an addition in the margin next to the line but give no text, because it cannot be read. The line keeps what the edition prints; the statement is an apparatus entry at that line with no lemma and no reading. It differs from margin-line, which is a line in the bottom margin (loc='bottom'). 'Am Rande noch zu lesen x' (113.32: ⲡⲧⲣⲟⲭⲟⲥ ⲙⲡⲧⲏⲩ . . . . .) reports words in the margin beside the line and gives what can still be read: the same type; the line keeps what the edition prints, no lemma, the legible words (with their dots) as the reading."
+      "judgement": "First met at 87.4 (footnote '4'). The editors report an addition in the margin next to the line but give no text, because it cannot be read. The line keeps what the edition prints; the statement is an apparatus entry at that line with no lemma and no reading. It differs from margin-line, which is a line in the bottom margin (loc='bottom'). 'Am Rande noch zu lesen x' (113.32: ⲡⲧⲣⲟⲭⲟⲥ ⲙⲡⲧⲏⲩ . . . . .) reports words in the margin beside the line and gives what can still be read: the same type; the line keeps what the edition prints, no lemma, the legible words (with their dots) as the reading. 'Über der Seite ist eine Zeile nachgetragen … Sie ist einzufügen hinter Zeile 3: x' (152.3) reports a whole line written above the page (top margin) and marked by an arrow-shaped obolos for insertion after the named line: the same type, entered at the line after which it belongs; that line keeps what the edition prints, no lemma, the footnote's text (with its dots and brackets) as the reading. 'x am Ende außerhalb der Zeile' (153.32 ⲓ̈ⲉⲩⲉ) reports letters at the end of the line written outside the line, into the side margin, which the edition prints in the line (they overhang the column's right edge): the same type; the text keeps them as printed, the printed letters as lemma, no reading. 'Vor der Zeile x' (156.26: ⲧⲥⲁ) reports letters written in the margin before the line's first word: the same type, no lemma, x as the reading, the line unchanged. 'x vor der Zeile' (168.11: ⲧⲉ of ⲧⲉⲭⲛⲏ) says the first letters of the line stand before the line, in the left margin, while the edition prints them in the line at the column edge: the same type; the text stays as printed, the apparatus row carries the word as lemma and x as reading."
+    },
+    "added-at-line-edge": {
+      "de": [
+        "Am Ende der Zeile nachgetragen …",
+        "Am Anfang der Zeile nachgetragen …"
+      ],
+      "en": "words added afterwards at the end or at the beginning of the manuscript line",
+      "judgement": "First met at 148.3 and 148.4: '3 Am Ende der Zeile nachgetragen ⲣⲓⲙⲉ ⲙ̣ⲛ̣' and '4 Am Anfang der Zeile nachgetragen ⲁϣϭⲏⲗ ⲉⲩ'. The editors report words added afterwards at the end or at the beginning of a manuscript line and give them. The printed line does not set the added words apart (148.3 ends with ⲙⲡⲟⲩ and does not print ⲣⲓⲙⲉ ⲙⲛ after it; 148.4 prints ⲣⲓⲙⲉ ⲉⲩⲁϣϭⲏⲗ without marking which letters are the addition), so their place cannot be marked in the text: the line keeps what the edition prints; the statement is an apparatus entry at that line with no lemma and the added words (with the footnote's dots) as the reading, as margin-addition 113.32. It differs from margin-addition (words in the side margin in smaller script) and from added-above (letters written above the line)."
+    },
+    "line-added": {
+      "de": [
+        "N ist nachgetragen"
+      ],
+      "en": "the whole line was added later in the manuscript",
+      "judgement": "First met at 165.24 ('24 ist nachgetragen'): the editors report that the line was written in afterwards. A statement about the manuscript, not a doubt about the reading: the text stays as printed; apparatus entry at that line with no lemma and no reading. Letters written small inside a line stay written-small (104.3), letters above the line added-above."
     },
     "number-position": {
-      "de": ["Die Zahl steht über …"],
+      "de": [
+        "Die Zahl steht über …"
+      ],
       "en": "the chapter numeral stands (in the manuscript) above the named words",
       "judgement": "First met at 89.1 (footnote 1): the editors say where the kephalaion numeral stands, here above the running title ⲙ̄ⲡⲥⲁϩ at the page top. A statement about layout, not about a reading: the numeral is encoded as printed on its own line; apparatus entry at that line with the numeral as lemma, the named words as reading, no change to the text."
     },
     "original-reading": {
-      "de": ["Ende ursprünglich …", "ursprünglich …"],
+      "de": [
+        "Ende ursprünglich …",
+        "ursprünglich …"
+      ],
       "en": "the manuscript first had another form (corrected by the scribe)",
       "judgement": "First met at 94.10 ('Ende ursprünglich ⲁⲡϥ̄': the line end first read ⲁⲡϥ̄, now ⲁⲡⲉϥ). The editors report the scribe's earlier form under the printed one; they do not doubt the printed text. Text as printed; apparatus entry with the printed words as lemma and the original form as reading."
+    },
+    "papyrus-hole": {
+      "de": [
+        "In x zwischen y und z Loch im Papyrus",
+        "dsgl. … zwischen … und …",
+        "x und y"
+      ],
+      "en": "a hole in the papyrus between two letters, which the scribe wrote around",
+      "judgement": "First met at 176.26 ('In ϯϣⲓⲛⲉ zwischen ⲓ und ⲛ Loch im Papyrus'), continued by 'dsgl.' for 176.28 (between ϩⲛ̄ and ϩⲛ̄), 176.29 (ⲙⲁⲑⲏ and ⲧⲏⲥ) and 176.30 (ⲥⲟⲫⲓ and ⲁ). The editors report a hole in the writing surface that the scribe avoided: no letter is missing and the edition prints the words continuously, without brackets or dots. A statement about the physical page, not about a reading: text as printed; apparatus entry at that line with the word(s) on either side of the hole as lemma and no reading; the place of the hole in the note."
     }
   },
   "tr": {
-    "bracket": {"en": "how an unbalanced or cross-line bracket of the edition is encoded"},
-    "print": {"en": "a printing observation: stroke shape or extent (measured), blur, specks, rules"},
-    "layout": {"en": "layout: ekthesis, enlarged letters, unmarked blanks, marginal numerals, turnover, chapter opening"},
-    "reading": {"en": "a letter-identification decision taken on the zoom"},
-    "source": {"en": "about the source images or the page's context"}
+    "bracket": {
+      "en": "how an unbalanced or cross-line bracket of the edition is encoded"
+    },
+    "print": {
+      "en": "a printing observation: stroke shape or extent (measured), blur, specks, rules"
+    },
+    "layout": {
+      "en": "layout: ekthesis, enlarged letters, unmarked blanks, marginal numerals, turnover, chapter opening"
+    },
+    "reading": {
+      "en": "a letter-identification decision taken on the zoom"
+    },
+    "source": {
+      "en": "about the source images or the page's context"
+    }
   }
 }
