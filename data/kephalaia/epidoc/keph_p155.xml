@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kephalaia of the Teacher, edition page 155: diplomatic and Leiden transcription</title>
+      </titleStmt>
+      <publicationStmt><p>manichaean-analysis working transcription.</p></publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">Kephalaia (Manichäische Handschriften der Staatlichen Museen Berlin), ed. H. J. Polotsky and
+          A. Böhlig, Stuttgart: Kohlhammer, <biblScope unit="page">155</biblScope>. Restorations, sublinear dots,
+          gap counts and corrections are the editors'.</bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>EpiDoc. Read by eye from the page image; gap counts, sublinear dots and supralinear stroke extents verified by
+        measurement on the image. A supralinear stroke is marked on every letter it covers by at least half its width.
+        Spaces are the edition's word division. Facsimile zones are measured line centres. The editors' German
+        statements are not transcribed: each is mapped to an id of the controlled vocabulary
+        data/kephalaia/editorial_vocabulary.json and carried as @ana (ed: statements in the text, app: apparatus
+        footnotes, tr: categories of the transcriber's commentary).</p>
+      <tagsDecl>
+        <rendition xml:id="oblique">supralinear stroke printed obliquely (over ⲥ and ϩ)</rendition>
+      </tagsDecl>
+      <classDecl>
+        <taxonomy xml:id="tr"><category xml:id="tr.layout"><catDesc>layout: ekthesis, enlarged letters, unmarked blanks, marginal numerals, turnover, chapter opening</catDesc></category><category xml:id="tr.print"><catDesc>a printing observation: stroke shape or extent (measured), blur, specks, rules</catDesc></category><category xml:id="tr.reading"><catDesc>a letter-identification decision taken on the zoom</catDesc></category></taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-12-10">Compiled from reading draft.</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="surface" ulx="0" uly="0" lrx="1553" lry="2258">
+      <graphic url="output/projects/kephalaia_v2/coptic/images/keph_p155.jpg"/>
+      <zone xml:id="z-pagenum" ulx="1150" uly="172" lrx="1430" lry="214"/>
+      <zone xml:id="z-header" ulx="700" uly="216" lrx="1150" lry="258"/>
+      <zone xml:id="z1" ulx="440" uly="265" lrx="1430" lry="307"/>
+      <zone xml:id="z2" ulx="440" uly="308" lrx="1430" lry="350"/>
+      <zone xml:id="z3" ulx="440" uly="348" lrx="1430" lry="390"/>
+      <zone xml:id="z4" ulx="440" uly="389" lrx="1430" lry="431"/>
+      <zone xml:id="z5" ulx="440" uly="430" lrx="1430" lry="472"/>
+      <zone xml:id="z6" ulx="440" uly="476" lrx="1430" lry="518"/>
+      <zone xml:id="z7" ulx="440" uly="518" lrx="1430" lry="560"/>
+      <zone xml:id="z7-left" ulx="300" uly="518" lrx="480" lry="560"/>
+      <zone xml:id="z7-right" ulx="1100" uly="518" lrx="1300" lry="560"/>
+      <zone xml:id="z8" ulx="440" uly="561" lrx="1430" lry="603"/>
+      <zone xml:id="z9" ulx="440" uly="603" lrx="1430" lry="645"/>
+      <zone xml:id="z10" ulx="440" uly="643" lrx="1430" lry="685"/>
+      <zone xml:id="z11" ulx="440" uly="684" lrx="1430" lry="726"/>
+      <zone xml:id="z12" ulx="440" uly="726" lrx="1430" lry="768"/>
+      <zone xml:id="z13" ulx="440" uly="768" lrx="1430" lry="810"/>
+      <zone xml:id="z14" ulx="440" uly="809" lrx="1430" lry="851"/>
+      <zone xml:id="z15" ulx="440" uly="850" lrx="1430" lry="892"/>
+      <zone xml:id="z16" ulx="440" uly="890" lrx="1430" lry="932"/>
+      <zone xml:id="z17" ulx="440" uly="932" lrx="1430" lry="974"/>
+      <zone xml:id="z18" ulx="440" uly="973" lrx="1430" lry="1015"/>
+      <zone xml:id="z19" ulx="440" uly="1012" lrx="1430" lry="1054"/>
+      <zone xml:id="z20" ulx="440" uly="1055" lrx="1430" lry="1097"/>
+      <zone xml:id="z21" ulx="440" uly="1097" lrx="1430" lry="1139"/>
+      <zone xml:id="z22" ulx="440" uly="1137" lrx="1430" lry="1179"/>
+      <zone xml:id="z23" ulx="440" uly="1184" lrx="1430" lry="1226"/>
+      <zone xml:id="z24" ulx="440" uly="1225" lrx="1430" lry="1267"/>
+      <zone xml:id="z25" ulx="440" uly="1266" lrx="1430" lry="1308"/>
+      <zone xml:id="z26" ulx="440" uly="1306" lrx="1430" lry="1348"/>
+      <zone xml:id="z27" ulx="440" uly="1347" lrx="1430" lry="1389"/>
+      <zone xml:id="z28" ulx="440" uly="1389" lrx="1430" lry="1431"/>
+      <zone xml:id="z29" ulx="440" uly="1430" lrx="1430" lry="1472"/>
+      <zone xml:id="z30" ulx="440" uly="1478" lrx="1430" lry="1520"/>
+      <zone xml:id="z31" ulx="440" uly="1517" lrx="1430" lry="1559"/>
+      <zone xml:id="z31-left" ulx="300" uly="1517" lrx="480" lry="1559"/>
+      <zone xml:id="z31-right" ulx="1100" uly="1517" lrx="1300" lry="1559"/>
+      <zone xml:id="z32" ulx="440" uly="1559" lrx="1430" lry="1601"/>
+      <zone xml:id="z33" ulx="440" uly="1600" lrx="1430" lry="1642"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition" xml:lang="cop" xml:space="preserve">
+      <ab>
+        <pb n="155" facs="#surface"/>
+        <milestone unit="kephalaion" n="61" type="continued"/>
+        <fw type="pageNum" rend="framed" facs="#z-pagenum"><num value="155"><unclear>ⲣ</unclear>ⲛⲉ</num></fw>
+        <fw type="header" facs="#z-header"><g type="diple">&gt;</g> <g type="middot">·</g> ⲙⲡⲥⲁϩ <g type="middot">·</g> <g type="diple-reversed">&lt;</g></fw>
+        <lb n="1" facs="#z1"/>ϯϩⲃⲥⲱ <hi rend="supraline">ⲛ</hi>ϯϭⲁⲧ ⲛⲥⲉⲉⲓⲣⲉ <hi rend="supraline">ⲛ</hi>ⲟⲩⲏⲣ ⲡⲉ <space type="unmarked" extent="unknown" unit="character"/> <hi rend="large">ⲧ</hi>ⲟⲧⲉ ⲡ<unclear>ⲁ</unclear>ϫⲉ
+        <lb n="2" facs="#z2"/>ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ⲁⲣⲁϥ ⲧ<hi rend="supraline">ⲛ</hi>ⲟⲩⲱϣⲧ ⲛⲉⲕ ⲡ<hi rend="supraline">ⲛ</hi>ϫⲁ<hi rend="diaeresis">ⲓ</hi>ⲥ ⲧ<hi rend="supraline"><supplied reason="lost">ⲛ</supplied></hi><hi rend="supraline">ⲣ</hi>
+        <lb n="3" facs="#z3"/>ⲉⲩⲭⲁⲣⲓⲥⲧⲉⲩⲉ ⲛⲉⲕ ϫⲉ ⲁⲕⲧⲟⲩⲛⲟⲩ<hi rend="diaeresis">ⲓ</hi>ⲉⲧ<hi rend="supraline">ⲛ</hi> ⲁⲃⲁⲗ ⲉⲧⲓ <unclear>ⲁ</unclear><supplied reason="lost">ⲙⲙ</supplied><hi rend="supraline"><unclear>ⲛ</unclear></hi>
+        <lb n="4" facs="#z4"/>ⲧⲛⲁϭ ⲧⲏⲣⲟⲩ ⲛⲉⲧϩⲏⲡ ⲁⲃⲁⲗ <hi rend="supraline">ⲛ</hi>ⲣⲱⲙⲉ ⲛⲓⲙ ⲁⲛⲁⲛ <unclear>ⲇ</unclear>ⲉ <unclear>ⲁ</unclear>ⲕ
+        <lb n="5" facs="#z5"/>ϭⲁⲗⲡⲟⲩ ⲛⲉⲛ ⲁⲃⲁⲗ<g type="dicolon-dash">:—</g>
+        <milestone unit="kephalaion" n="62"/>
+        <lb n="6" facs="#z6"/><seg type="kephalaion-number"><num value="62"><hi rend="supraline">ⲝⲃ</hi></num></seg>
+        <lb n="7" facs="#z7"/><note type="kephalaion-number" place="margin-left" facs="#z7-left"><num value="62"><hi rend="supraline">ⲝⲃ</hi></num></note><note type="kephalaion-number" place="margin-right" facs="#z7-right"><num value="62"><hi rend="supraline">ⲝⲃ</hi></num></note><seg type="kephalaion-title"><g type="diple">&gt;</g> <g type="middot">·</g> ⲉⲧⲃⲉ ⲧϣⲁⲙⲧⲉ <hi rend="supraline">ⲙ</hi>ⲡⲉⲧⲣⲁ <g type="middot">·</g> <g type="diple-reversed">&lt;</g></seg>
+        <lb n="8" facs="#z8" rend="ekthesis"/><hi rend="large">ⲡ</hi>ⲁⲗⲓⲛ ⲁⲛ ⲡⲁϫⲉϥ ⲁⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ϫⲉ ϣⲁⲙⲧⲉ <hi rend="supraline">ⲛ</hi>ⲛⲁϭ ⲙ
+        <lb n="9" facs="#z9"/>ⲡⲉⲧⲣⲁ ⲛⲉⲧϣⲟⲟⲡ ⲉⲁⲩⲧⲁϣⲟⲩ ϩⲓⲧ<hi rend="supraline">ⲛ</hi> ⲧⲙ<hi rend="supraline">ⲛ</hi>ⲧⲛⲁϭ ⲁⲩⲕⲁⲁ<unclear>ⲩ</unclear> <unclear>ϩ</unclear>ⲛ
+        <lb n="10" facs="#z10"/>ⲛ<unclear>ⲓⲕ</unclear><supplied reason="lost">ⲟⲥ</supplied>ⲙⲟⲥ ⲉⲧϩⲓⲃⲁⲗ <space type="unmarked" extent="unknown" unit="character"/> <hi rend="large">ⲧ</hi>ϣⲁⲣⲡ ⲙⲉⲛ <hi rend="supraline">ⲙ</hi>ⲡⲉⲧⲣⲁ ⲡⲉ ⲡ
+        <lb n="11" facs="#z11"/><supplied reason="lost">ⲥⲧⲩⲗⲟⲥ</supplied> <hi rend="supraline"><unclear>ⲙ</unclear></hi>ⲡⲉⲁⲩ ⲡⲣⲱⲙⲉ ⲉⲧϫⲏⲕ ⲁⲃⲁⲗ ⲡⲉⲧⲁⲩⲧⲁϩ<unclear>ⲙ</unclear><supplied reason="lost">ⲉ</supplied><unclear>ϥ</unclear>
+        <lb n="12" facs="#z12"/><supplied reason="lost">ϩⲓⲧⲙ ⲡ</supplied><unclear>ⲡ</unclear>ⲣⲉⲥⲃⲉⲩⲧⲏⲥ ⲉⲧⲟ<hi rend="diaeresis">ⲓ</hi> <hi rend="supraline">ⲛ</hi>ⲉⲁⲩ ⲁϥⲕⲁⲁϥ <hi rend="supraline">ϩⲛ</hi> ϯⲍⲱⲛⲏ
+        <lb n="13" facs="#z13"/><gap reason="lost" quantity="2" unit="character"/><supplied reason="lost"> ⲁϥ</supplied>ϫⲡⲟ ⲣⲉⲧϥ ϫⲛ <hi rend="supraline">ⲙ</hi>ⲡⲓⲧ<hi rend="supraline">ⲛ</hi> ⲁⲧⲡⲉ ⲁϥⲃⲓ ⲁϩⲣⲏ<hi rend="diaeresis">ⲓ</hi> ϩⲁ ⲡⲕⲟⲥ
+        <lb n="14" facs="#z14"/><supplied reason="lost">ⲙⲟⲥ ⲧ</supplied><unclear>ⲏ</unclear>ⲣ<hi rend="supraline">ϥ</hi> ⲁϥϣⲱⲡⲉ ⲛϩⲟⲩⲓⲧ <hi rend="supraline">ⲛ</hi><hi rend="supraline">ⲛ</hi>ⲃⲁ<hi rend="diaeresis">ⲓ</hi>ⲉⲧⲡⲱ ⲧⲏⲣⲟⲩ <unclear>ϩⲛ</unclear>
+        <lb n="15" facs="#z15"/><supplied reason="lost">ⲛⲉ</supplied>ϥϭⲁⲙ ϩⲙ ⲡⲉϥⲧⲁϫⲣⲟ ⲁϥⲥⲉϩⲟ ⲁϩⲣⲏ<hi rend="diaeresis">ⲓ</hi> ⲁϥⲧⲁϫⲣⲟ <hi rend="supraline">ⲛⲛ</hi>
+        <lb n="16" facs="#z16"/><supplied reason="lost">ϩ</supplied>ⲃⲏⲩⲉ ⲧⲏⲣⲟⲩ ⲛⲁⲧⲡⲉ ⲙⲛ ⲛⲁⲡⲓⲧⲛⲉ <space extent="unknown" unit="character"/>
+        <lb n="17" facs="#z17" rend="ekthesis"/><supplied reason="lost"><hi rend="large">ⲧ</hi></supplied>ⲙⲁϩⲥ<hi rend="supraline">ⲛ</hi>ⲧⲉ <hi rend="supraline">ⲛ</hi>ⲛⲁϭ <hi rend="supraline">ⲙ</hi>ⲡⲉⲧⲣⲁ ⲉⲧⲟ<hi rend="diaeresis">ⲓ</hi> <hi rend="supraline">ⲛ</hi>ⲉⲁⲩ ⲡⲉ ⲡⲕⲁϩ <hi rend="supraline">ⲛ</hi>ⲃⲣⲣⲉ <unclear>ⲙ</unclear>
+        <lb n="18" facs="#z18"/><unclear>ⲡ</unclear>ⲟⲩⲁ<hi rend="diaeresis">ⲓ</hi>ⲛⲉ ⲡⲉⲧⲁⲩⲕⲁⲁϥ ⲁϫ<hi rend="supraline">ⲙ</hi> ⲡⲕⲁϩ <hi rend="supraline">ⲙ</hi>ⲡⲕⲉⲕⲉ ⲁϥⲑ<hi rend="supraline">ⲃ</hi><unclear><hi rend="diaeresis">ⲓ</hi></unclear>ⲟ
+        <lb n="19" facs="#z19"/>ⲛ<hi rend="supraline">ⲛ</hi>ⲧⲱϭⲥ ⲙⲡϯⲟⲩ <hi rend="supraline">ⲛ</hi>ⲧⲁⲙⲉⲓⲟⲛ <hi rend="supraline">ⲛ</hi>ⲧⲉ ⲡⲙⲟⲩ ⲁϥⲥⲙⲓⲛⲉ ⲙⲡ
+        <lb n="20" facs="#z20"/>ⲧⲁϫⲣⲟ ϩ<hi rend="supraline">ⲛ</hi> ⲟⲩⲛⲁϭ <hi rend="supraline">ⲛ</hi>ⲧⲁϫⲣⲟ <hi rend="supraline">ⲙ</hi>ⲡⲥⲁⲛⲃⲁⲗ <unclear>ϩ</unclear>ⲓϫ<hi rend="supraline">ⲙ</hi> ⲡⲕⲁϩ ⲙⲡⲕⲉⲕⲉ
+        <lb n="21" facs="#z21"/>ⲁϥϩⲱⲙ ⲁϥⲗⲱⲱⲥ ⲁϥⲧⲱϭⲥ <hi rend="supraline">ⲛ</hi>ⲧⲛⲟⲩⲛⲉ <hi rend="supraline">ⲛ</hi>ⲧⲉ ⲡⲙⲟⲩ <space extent="unknown" unit="character"/>
+        <lb n="22" facs="#z22" rend="ekthesis"/><supplied reason="lost"><hi rend="large">ⲧ</hi></supplied>ⲙⲁϩϣⲁⲙⲧⲉ <hi rend="supraline">ⲙ</hi>ⲡⲉⲧⲣⲁ ⲡⲉ ⲡⲛⲁϭ <hi rend="supraline">ⲙ</hi>ⲙⲉⲩⲉ ⲡⲉⲧⲁⲩⲧⲁϩⲙⲉ<unclear>ϥ</unclear>
+        <lb n="23" facs="#z23"/>ⲁⲃⲁⲗ ⲛⲓ<hi rend="supraline">ⲏⲥ</hi> ⲡⲡⲁⲡⲉⲁⲩ ⲁϥⲕⲁⲁϥ ϩ<hi rend="supraline">ⲛ</hi> ⲧⲉⲕⲕⲗⲏⲥⲓⲁ ⲉⲧⲟⲩⲁ
+        <lb n="24" facs="#z24"/>ⲃⲉ <hi rend="supraline">ⲛ</hi>ⲧⲁ ⲧⲉⲕⲕⲗⲏⲥⲓⲁ ⲥⲱⲩϩ ⲁϩⲟⲩⲛ ⲁϫⲱⲱϥ ⲁⲥⲱⲛ<hi rend="supraline" rendition="#oblique">ϩ</hi> ⲛϩ<unclear>ⲏ</unclear>
+        <lb n="25" facs="#z25"/><supplied reason="lost">ⲧϥ</supplied> ⲁⲥⲧⲱⲕ ⲁⲣⲉⲧⲥ ϩ<hi rend="supraline">ⲛ</hi> ⲟⲩⲧⲱⲕ ⲁⲣⲉⲧϥ ⲙⲙⲏⲛⲉ ϣⲁ ⲁⲛⲏϩⲉ
+        <lb n="26" facs="#z26" rend="ekthesis"/><supplied reason="lost"><hi rend="large">ⲛ</hi>ⲉ<hi rend="diaeresis">ⲓ</hi></supplied> ⲛⲉ ⲧϣⲁⲙⲧⲉ <hi rend="supraline">ⲛ</hi>ⲛⲁϭ <hi rend="supraline">ⲙ</hi>ⲡⲉⲧⲣⲁ ⲛⲉⲧⲁⲩⲉⲓ ⲁⲃⲁⲗ ϩ<hi rend="supraline">ⲛ</hi> ⲟⲩⲛ<unclear>ⲁϭ</unclear>
+        <lb n="27" facs="#z27"/><supplied reason="lost">ⲛ</supplied>ⲕⲁϩⲧⲏϥ ϩ<hi rend="supraline">ⲛ</hi> ϣⲁⲙⲧ <hi rend="supraline">ⲛ</hi>ⲛⲁϭ ⲙⲙⲁ ⲉⲩⲧⲁ<hi rend="diaeresis">ⲓ</hi>ⲁ<hi rend="diaeresis">ⲓ</hi>ⲧ ⲁⲩⲧⲁϣⲟⲩ
+        <lb n="28" facs="#z28"/>ⲁ<unclear>ⲩ</unclear>ⲥⲁⲣⲟⲩ ⲁⲃⲁⲗ ϩⲛ ϣⲁⲙⲧ <hi rend="supraline">ⲛ</hi>ⲛⲁϭ ⲙⲙⲁ ⲛⲧⲉ ⲛⲓⲕⲟⲥⲙⲟⲥ <supplied reason="lost">ⲟⲩ</supplied>
+        <lb n="29" facs="#z29"/><supplied reason="lost">ⲁⲉ</supplied>ⲉⲧⲟⲩ ⲁⲩⲧⲁϫⲣⲁⲩ ⲕⲁⲧⲁ ⲡⲱⲕ ⲛϩⲏⲧ ⲛⲧⲙ<hi rend="supraline">ⲛ</hi>ⲧⲛⲁϭ <space extent="unknown" unit="character"/>
+        <milestone unit="kephalaion" n="63"/>
+        <lb n="30" facs="#z30"/><seg type="kephalaion-number"><num value="63"><hi rend="supraline">ⲝⲅ</hi></num></seg>
+        <lb n="31" facs="#z31"/><note type="kephalaion-number" place="margin-left" facs="#z31-left"><num value="63"><hi rend="supraline">ⲝⲅ</hi></num></note><note type="kephalaion-number" place="margin-right" facs="#z31-right"><num value="63"><hi rend="supraline">ⲝⲅ</hi></num></note><seg type="kephalaion-title"><g type="diple">&gt;</g> ⲉⲧⲃⲉ ⲧⲁⲅⲁⲡⲏ <g type="diple-reversed">&lt;</g></seg>
+        <lb n="32" facs="#z32" rend="ekthesis"/><supplied reason="lost"><hi rend="large">ⲡ</hi>ⲁⲗⲓⲛ</supplied> <unclear>ⲁⲛ</unclear> ⲡⲁϫⲉϥ <supplied reason="lost">ⲁ</supplied>ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ ϫⲉ ⲟⲩⲉⲩ ⲧⲉ ⲧⲁⲅⲁⲡⲏ
+        <lb n="33" facs="#z33"/><gap reason="lost" quantity="5" unit="character"/><unclear>ⲉ</unclear><gap reason="lost" quantity="6" unit="character"/> ⲛⲓⲙ ⲉⲩⲙⲟⲩⲧⲉ ⲁⲣⲁⲥ ϫⲉ ⲁⲅⲁⲡⲏ
+      </ab>
+      </div>
+      <div type="commentary">
+        <p n="1" ana="#tr.print">Header: page number ⲣ̣ⲛⲉ (1309–1350) framed by rules above (rows 171–173) and below (rows 212–214); a dot 1315–1317 rows 207–210 stands right of the foot of ⲣ's descender (1309–1312), two blank columns apart → dot under ⲣ (as 151.10). Running title &gt; · ⲙⲡⲥⲁϩ · &lt; with no stroke over ⲙ (pixel map rows 212–241, 3×); points 864/234 and 1000/235. Line 1: strokes ⲛ̄ϯϭⲁⲧ 681–691 rows 274–276 over ⲛ 679–693 (73 %); ⲛ̄ⲟⲩⲏⲣ 899–910 rows 274–276 over ⲛ 897–911 (80 %). Unmarked blank after ⲡⲉ: 72 px in the x-height band (1023–1096), 55 px to the cross-bar of the following letter → % (§3.16); then an enlarged Ⲧ (1078–1120, rows 271–317, against 14–20 px for ordinary letters) opening Ⲧⲟⲧⲉ in mid-line (122.31, 144.22, 154.5). Sublinear dot under ⲁ of ⲡⲁ̣ϫⲉ 1210–1212 rows 297–299. The finder's bars 609–617 and 722–729 are the tops of ⲃ and ϭ.</p>
+        <p n="2" ana="#tr.print">Strokes: ⲧⲛ̄ⲟⲩⲱϣⲧ 867–878 rows 315–317 over ⲛ 865–879 (80 %); ⲡⲛ̄ϫⲁⲓ̈ⲥ 1082–1093 over ⲛ 1081–1094 (85 %); inside the brackets ⲧ[ⲛ̄] 1210–1222 rows 314–316 over ⲛ 1209–1223 (86 %); ⲣ̄ 1236–1246 rows 313–316 over ⲣ 1236–1247 (91 %). Diaeresis over ⲓ of ⲡⲛ̄ϫⲁⲓ̈ⲥ: two points 1138–1140 and 1144–1145, rows 313–315, over ⲓ 1140–1143. Brackets 1201–1202 and 1230–1231. Blobs at rows 299–305 (593–602, 853–856, 962–964) are descenders of l. 1 (ϩ, ⲣ, ⲣ). The ⲑ cross-bar runs through the letter (795–809).</p>
+        <p n="2" ana="#tr.reading">ϣ of ⲧⲛ̄ⲟⲩⲱϣⲧ (about 937–956) undotted at 8×, tail down to row about 345.</p>
+        <p n="3" ana="#tr.print">Diaeresis over ⲓ of ⲁⲕⲧⲟⲩⲛⲟⲩⲓ̈ⲉⲧⲛ̄: points 1014–1016 and 1020–1021, rows 355–357, over ⲓ 1016–1019. Strokes: ⲉⲧⲛ̄ 1056–1067 rows 356–358 over ⲛ 1055–1068 (85 %); final ⲛ̄ 1327–1338 rows 354–357 over ⲛ 1326–1340 (80 %). Sublinear dots under ⲁ 1250–1253 rows 379–382 (ⲁ 1244–1259) and under ⲛ 1331–1334 rows 378–381 (ⲛ 1326–1340). Brackets 1265–1266 and 1319–1321 enclose ⲙⲙ. The finder's bar 1110–1118 is the top of ⲃ; blobs at rows 339–346 are descenders of l. 2.</p>
+        <p n="4" ana="#tr.print">Stroke ⲛ̄ⲣⲱⲙⲉ 983–994 rows 398–400 over ⲛ 981–995 (80 %). Sublinear dots under ⲇ 1253–1256 rows 421–423 (ⲇ 1242–1267) and under ⲁ 1305–1308 rows 420–423 (ⲁ 1300–1314). The finder's bars 634–641 and 905–913 are the hook of ϭ and the top of ⲃ; 826–846 row 376 and the blobs at rows 380–387 are descenders of l. 3.</p>
+        <p n="5" ana="#tr.print">End mark :— after ⲁⲃⲁⲗ at the end of kephalaion 61: colon 852–855 (points rows 448–451 and 456–460) 13 px after ⲗ (824–839), dash 876–934 → § written without a space (120.20, 129.4). The rest of the line is blank. The finder's bars 579–586 and 788–796 are the hook of ϭ and the top of ⲃ; blobs at rows 417–428 are descenders and dots of l. 4.</p>
+        <p n="6" ana="#tr.layout">Kephalaion number ⲝⲃ (62), centred (916–949), under one bar over both letters (915–949, rows 478–481, 100 % / 100 %); no bar below. The finder's bar 935–943 row 487 is the top of ⲃ. Nothing else on the line apart from the printed line number 6.</p>
+        <p n="7" ana="#tr.layout">Title of kephalaion 62, one line with ornaments (as 126.31, 144.14): &gt; · ⲉⲧⲃⲉ ⲧϣⲁⲙⲧⲉ ⲙ̄ⲡⲉⲧⲣⲁ · &lt;. The diples are printed in a light grey (&gt; about 722–739, &lt; about 1138–1150); points 753–754 (rows 540–541, grey 111) and 1110–1113 (rows 539–541, grey 105). The numeral ⲝ̄ⲃ̄ is repeated left (652–685, one bar 652–686, rows 519–521, 100 % / 100 %) and right (1180–1213, one bar 1180–1214, rows 518–520, 100 % / 100 %) on the title line.</p>
+        <p n="7" ana="#tr.print">ⲧϣⲁⲙⲧⲉ with ⲧ (853–870, flat top with no right leg; 8×), not ⲡ; ϣ (873–890) undotted at 8×. Stroke over ⲙ of ⲙ̄ⲡⲉⲧⲣⲁ 990–1001 on row 527 over ⲙ 986–1006 (57 %). The finder's bars at row 527 (671–679, 808–816, 1199–1206) are the tops of ⲃ; 934–945 row 505 is the foot of ⲃ in l. 6.</p>
+        <p n="8" ana="#tr.layout">Opening line of kephalaion 62 in ekthesis: enlarged Ⲡ (about 520–575, rows 566–593, legs 530–534 and 556–560) standing out left of the column (as 144.15).</p>
+        <p n="8" ana="#tr.print">Stroke ⲛ̄ⲛⲁϭ 1190–1202 rows 567–569 over the first ⲛ 1189–1203 (86 %). ϣ of ϣⲁⲙⲧⲉ (1028–1047) undotted at 8×. The finder's bars at rows 548–552 (652–667, 1180–1195) are the feet of the ⲝ numerals of l. 7.</p>
+        <p n="9" ana="#tr.print">Strokes: ϩⲓⲧⲛ̄ 1009–1021 rows 609–611 over ⲛ 1008–1022 (86 %); ⲧⲙ̄ⲛ̄ⲧⲛⲁϭ only over ⲛ, 1085–1096 rows 609–611 over ⲛ 1084–1097 (85 %), ⲙ 1061–1081 not reached. Sublinear dots under ⲩ of ⲁⲩⲕⲁⲁⲩ̣ 1295–1297 rows 631–634 (ⲩ 1289–1305) and under ϩ 1327–1329 rows 635–638 (ϩ 1320–1336); the finder's bar 1323–1331 row 615 is the head of ϩ, no stroke over ϩⲛ. Both ϣ (721–738, 893–909) undotted. Blobs at rows 594–599 are descenders of l. 8.</p>
+        <p n="10" ana="#tr.print">Sublinear dots under ⲓ 589–592 rows 677–679 (ⲓ 590–592 ends at row 674, two blank rows between) and under ⲕ 601–604 rows 675–678 (ⲕ 598–610). Brackets 618–620 and 655–657 enclose ⲟⲥ. Unmarked blank after ⲉⲧϩⲓⲃⲁⲗ: 55 px (842–897) → % (§3.16); then an enlarged Ⲧ (897–931, cross-bar rows 649–655, against 14–20 px for ordinary letters) opening Ⲧϣⲁⲣⲡ in mid-line (as l. 1). ϣ 936–957 undotted (pixel map). Stroke ⲙ̄ⲡⲉⲧⲣⲁ 1103–1116 row 651 over ⲙ 1100–1119 (70 %). Blobs at rows 630–640 are descenders and dots of l. 9.</p>
+        <p n="11" ana="#tr.print">Brackets 572–573 and 682–684 enclose ⲥⲧⲩⲗⲟⲥ; 1295–1296 and 1318–1320 enclose ⲉ. Stroke over ⲙ of ⲙ̣̄ⲡⲉⲁⲩ 709–721 rows 691–693 over ⲙ 706–725 (65 %), with a sublinear dot 713–716 rows 716–718. Sublinear dot under ⲙ of ⲡⲉⲧⲁⲩⲧⲁϩⲙ̣ 1279–1282 rows 714–716 (ⲙ 1271–1291). Dot 1328–1331 rows 718–721 at the foot of ϥ, two blank columns left of its descender (1334–1336, pixel map) → under ϥ (as for ⲣ, §3.18). The finder's bar 1050–1058 is the top of ⲃ; blobs at rows 671–688 are descenders and dots of l. 10.</p>
+        <p n="12" ana="#tr.print">Brackets 571–574 and 689–691 enclose ϩⲓⲧⲙ ⲡ. One ⲡ after the bracket (695–713, 8×) with a sublinear dot 702–704 rows 757–759; then ⲣ. Diaeresis over ⲓ of ⲉⲧⲟⲓ̈: points 912–914 and 918–920, rows 732–735, over ⲓ 914–918. Stroke ⲛ̄ⲉⲁⲩ 941–952 rows 733–735 over ⲛ 940–953 (85 %). ϩⲛ̄: one bar 1158–1177 (20 px), densest row 733, over ϩ 1150–1165 (8 of 16 columns, 50 %) and ⲛ 1169–1183 (9 of 15, 60 %) → group bar over both (§3.10 ≥ 50 %; as 154.31). Blobs at rows 713–723 are descenders and dots of l. 11.</p>
+        <p n="13" ana="#tr.print">Brackets 572–573 and 669–671; inside, two printed dots 581–584 rows 791–794 and 606–609 rows 792–794 (pitch 25), then ⲁϥ. Strokes: ⲙ̄ⲡⲓⲧⲛ̄ over ⲙ 886–897 on row 774 over ⲙ 882–902 (57 %) and over ⲛ 954–966 rows 774–777 over ⲛ 953–967 (86 %). Diaeresis over ⲓ of ⲁϩⲣⲏⲓ̈: points 1224–1226 and 1229–1231, rows 773–775, over ⲓ 1226–1229. No stroke over ϫⲛ (826–862, pixel map). The finder's bar 1316–1326 row 780 is the top of ⲡ; blobs at rows 755–764 are descenders and the ϩⲛ̄ bar of l. 12.</p>
+        <p n="14" ana="#tr.print">Brackets 571–573 and 666–668 enclose ⲙⲟⲥ ⲧ. Sublinear dots under ⲏ 678–680 rows 838–840 (ⲏ 672–686), under ϩ 1253–1255 rows 843–845 (ϩ 1246–1261) and under ⲛ 1271–1273 rows 839–841 (ⲛ 1265–1279). Strokes: ⲣϥ̄ 705–715 rows 815–816 over ϥ 704–715 (91 %); ⲛ̄ⲛ̄ two separate strokes, 978–989 (rows 816–817, pale grey 91) and 996–1007 (rows 815–817), each over its own ⲛ (977–991, 994–1008; 80 % / 80 %), gap 990–995 (pixel map). Diaeresis over ⲓ of ⲃⲁⲓ̈: points 1048–1050 and 1053–1055 rows 814–817, over ⲓ 1050–1053. ϣ of ⲁϥϣⲱⲡⲉ (772–788) undotted (pixel map). No stroke over ⲛϩⲟⲩⲓⲧ. The finder's bars at rows 796–801 are descenders of l. 13.</p>
+        <p n="15" ana="#tr.print">Brackets 572–574 and 613–615 enclose ⲛⲉ. Diaeresis over ⲓ of ⲁϩⲣⲏⲓ̈: points 1100–1102 and 1105–1107 rows 855–857, over ⲓ 1102–1105. Line-end ⲛⲛ: one bar 1273–1291 (19 px, rows 855–856; densest row 856) over the first ⲛ 1266–1280 (8 of 15 columns, 53 %) and the second ⲛ 1284–1297 (8 of 14, 57 %) → group bar over both (§3.10; as 153.29). No stroke over ϩⲙ (713–750). The finder's bar 645–651 row 858 is the hook of ϭ; 886–895 row 840 and the blobs at rows 841–846 are descenders and dots of l. 14.</p>
+        <p n="16" ana="#tr.print">Brackets 570–573 and 601–603 enclose ϩ. No strokes on the line (ⲙⲛ 893–928 clear); no sublinear dots. After ⲛⲁⲡⲓⲧⲛⲉ the edition prints the German note 'leer' (1100–1144) → vac.; the rest of the line is blank. The finder's bars at rows 877–883 and the blobs at rows 881–887 are descenders and the ⲛⲛ bar of l. 15.</p>
+        <p n="17" ana="#tr.layout">Section opening in ekthesis with a restored enlarged initial: brackets 512–514 and 566–568 left of the text column (570) enclose an enlarged Ⲧ (about 520–561, rows 936–968) → [^ⲧ] (as 153.23, 45.26, 74.7).</p>
+        <p n="17" ana="#tr.print">Strokes: ⲙⲁϩⲥⲛ̄ⲧⲉ 647–658 rows 938–940 over ⲛ 645–659 (80 %); ⲛ̄ⲛⲁϭ 712–724 over ⲛ 711–725 (86 %); ⲙ̄ⲡⲉⲧⲣⲁ pale (grey 100–129) 805–817 on row 939 over ⲙ 802–822 (62 %, pixel map); ⲛ̄ⲉⲁⲩ 997–1008 over ⲛ 996–1009 (85 %); ⲛ̄ⲃⲣⲣⲉ 1228–1239 over ⲛ 1227–1241 (80 %). Diaeresis over ⲓ of ⲉⲧⲟⲓ̈: points 968–970 and 974–975, rows 938–940, over ⲓ 970–973. Sublinear dot under the line-final ⲙ 1327–1330 rows 961–964 (ⲙ 1319–1339). The finder's bar 773–779 row 941 is the hook of ϭ.</p>
+        <p n="18" ana="#tr.print">Sublinear dot under ⲡ of ⲡ̣ⲟⲩⲁⲓ̈ⲛⲉ 576–578 rows 1004–1006 (ⲡ 569–587). Diaeresis over ⲓ of ⲟⲩⲁⲓ̈ⲛⲉ: points 640–641 and 645–646 rows 979–981, over ⲓ 641–644. Strokes (pixel maps): ⲁϫⲙ̄ 919–931 on row 980 over ⲙ 916–935 (65 %; ϫ joined to its left); ⲙ̄ⲡⲕⲉⲕⲉ 1055–1066 on row 980 over ⲙ 1051–1071 (57 %); ⲑⲃ̄ 1233–1243 on row 978 over ⲃ 1232–1247 (69 %), separate from the top of ⲃ (rows 981–982) by two blank rows (bar over ⲃ as 120.28). ⲓ of ⲁϥⲑⲃ̄ⲓ̣̈ⲟ (1251–1254, rows 983–1003) carries both a diaeresis (points 1249–1251 and 1254–1256, rows 979–981) and a sublinear dot 1251–1254 rows 1006–1009, divided from the stem by two blank rows → ⲓ_* (as 152.31). The ⲑ cross-bar runs through the letter.</p>
+        <p n="19" ana="#tr.print">Line-initial ⲛⲛ: one bar 579–596 (rows 1020–1022; densest row 1021, pixel map) over the join; first ⲛ 571–585 covered 579–585 (7 of 15 columns, 47 %), second ⲛ 588–603 covered 588–596 (9 of 16, 56 %) → second ⲛ only (§4 096 rule: one below 50 % → the other only; cf. 31.28 47 %). Strokes: ⲛ̄ⲧⲁⲙⲉⲓⲟⲛ 808–819 rows 1021–1023 over ⲛ 807–820 (85 %); ⲛ̄ⲧⲉ 953–965 over ⲛ 952–966 (86 %). ⲙⲡϯⲟⲩ and the line-end ⲙⲡ bare. No sublinear dots. The finder's bar 653–662 row 1023 is the hook of ϭ; bars and blobs at rows 999–1011 are descenders, dots and strokes of l. 18 (1057–1069 is the bar over ⲃ).</p>
+        <p n="20" ana="#tr.print">Strokes on rows 1061–1064: ϩⲛ̄ 698–709 over ⲛ 697–710 (85 %); ⲛ̄ⲧⲁϫⲣⲟ 847–857 over ⲛ 845–859 (73 %); ⲙ̄ⲡⲥⲁⲛⲃⲁⲗ 969–982 over ⲙ 966–985 (70 %); ϩⲓϫⲙ̄ 1189–1201 over ⲙ 1185–1205 (61 %). Sublinear dot under ϩ of ϩ̣ⲓϫⲙ̄ 1143–1146 rows 1091–1093 (ϩ 1136–1149). ⲙⲡⲕⲉⲕⲉ bare. The line runs to 1424, beyond the usual right edge. The finder's bar 814–820 row 1064 is the hook of ϭ.</p>
+        <p n="21" ana="#tr.print">ⲁϥⲗⲱⲱⲥ: ⲗ 718–736, two ⲱ 741–759 and 763–781, ⲥ 785–794. Strokes: ⲛ̄ⲧⲛⲟⲩⲛⲉ 944–954 rows 1103–1105 over ⲛ 942–956 (73 %); ⲛ̄ⲧⲉ 1075–1087 over ⲛ 1074–1087 (92 %). No sublinear dots. After ⲡⲙⲟⲩ the edition prints 'leer' (1246–1300) → vac.; the rest of the line is blank. The finder's bars 899–906 and 719–724 are the hook of ϭ and the apex of ⲗ; those at rows 1084–1093 are strokes and dots of l. 20.</p>
+        <p n="22" ana="#tr.layout">Section opening in ekthesis with a restored enlarged initial: brackets 512–514 and 566–568 left of the text column enclose an enlarged Ⲧ (about 520–560) → [^ⲧ] (as l. 17).</p>
+        <p n="22" ana="#tr.print">Strokes: ⲙ̄ⲡⲉⲧⲣⲁ 743–755 rows 1143–1145 over ⲙ 740–760 (61 %); ⲙ̄ⲙⲉⲩⲉ 1012–1025 over the first ⲙ 1009–1028 (70 %). ϣ of ⲙⲁϩϣⲁⲙⲧⲉ (632–649) undotted (pixel map). Dot 1295–1297 rows 1172–1174 at the foot of the line-final ϥ, two blank columns left of its descender (1301–1303, pixel map) → under ϥ (as l. 11). The finder's bar 979–986 row 1147 is the hook of ϭ; 608–618 row 1127 and the blobs at rows 1128–1134 are descenders of l. 21.</p>
+        <p n="23" ana="#tr.print">Nomen-sacrum bar 687–720 rows 1183–1185 (pixel map): it starts at the right edge of ⲓ (684–687, 1 of 4 columns, 25 %) and covers ⲏ 692–705 and ⲥ 709–720 fully → on ⲏⲥ only (61.17, §4). ⲡⲡⲁⲡⲉⲁⲩ as printed: two ⲡ (739–758, 760–778; top bars and legs on the pixel map, 10×), then ⲁ, ⲡ, ⲉ, ⲁ, ⲩ. ϩⲛ̄: bar 1022–1041 on row 1192 over ϩ 1014–1026 (38 %) and ⲛ 1033–1047 (60 %) → ⲛ only (§3.10). No sublinear dots. The finder's bar 635–641 row 1172 is the tail of ϣ in l. 22.</p>
+        <p n="24" ana="#tr.print">Stroke ⲛ̄ⲧⲁ 620–632 rows 1232–1234 over ⲛ 619–633 (86 %). Oblique stroke over ϩ of ⲁⲥⲱⲛϩ̀: a pale descending line 1228–1239 from row 1231 to row 1236 (pixel map, grey 92–129), over ϩ 1226–1239 → ϩ' (as 154.27). Sublinear dot under ⲏ of ⲛϩⲏ̣ 1304–1307 rows 1255–1258 (ⲏ 1298–1313). No stroke over ⲛϩⲏ. The finder's bar 1017–1028 row 1215 and the blobs at rows 1216–1222 are descenders of l. 23.</p>
+        <p n="25" ana="#tr.print">Restored ⲧϥ between printed brackets 570–572 and 616–618. Stroke ϩⲛ̄ 866–877 rows 1273–1275 over ⲛ 864–878 (80 %); none over ϩ. No stroke over ⲙⲙⲏⲛⲉ and no dot under ϣ (6× zoom). No sublinear dots; the blobs at rows 1257–1263 are descenders of l. 24.</p>
+        <p n="26" ana="#tr.layout">Ekthesis: bracket 530–531, enlarged Ⲛ 539–565 (rows 1312–1340) inside the printed brackets, restored with ⲉⲓ̈ → [^ⲛⲉⲓ*] (as 153.23, 155.17). Diaeresis over ⲓ 580–587 rows 1312–1315.</p>
+        <p n="26" ana="#tr.print">Strokes: ⲛ̄ⲛⲁϭ 793–804 row 1315 over the first ⲛ 791–805 (80 %), the second ⲛ 809–822 bare; ⲙ̄ⲡⲉⲧⲣⲁ 886–898 over ⲙ 882–902 (61 %); ϩⲛ̄ 1247–1258 over ⲛ 1246–1260 (80 %). Sublinear dots under ⲁ 1335–1338 rows 1338–1341 (ⲁ 1330–1343) and ϭ 1353–1355 rows 1336–1339 (ϭ 1348–1362) of ⲟⲩⲛⲁ̣ϭ̣. No dot under ϣ of ⲧϣⲁⲙⲧⲉ (6× zoom). The finder's bars 541–548 (Ⲛ apex), 1151–1159 (ⲃ top) and 1357–1365 (ϭ hook) are letter parts.</p>
+        <p n="27" ana="#tr.print">Restored ⲛ between brackets 571–573 and 600–603. Strokes ϩⲛ̄ 753–764 rows 1355–1357 over ⲛ 752–765 (85 %); ⲛ̄ⲛⲁϭ 885–897 over the first ⲛ 884–898 (86 %), second ⲛ bare. No stroke over ⲙⲙⲁ. Diaeresis over both ⲓ of ⲉⲩⲧⲁⲓ̈ⲁⲓ̈ⲧ (1122–1129, 1150–1157 rows 1355–1357). No dot under either ϣ (6× zooms). No sublinear dots; blobs at rows 1334–1345 are descenders and dots of l. 26.</p>
+        <p n="28" ana="#tr.print">Sublinear dot under ⲩ of ⲁⲩ̣ⲥⲁⲣⲟⲩ 594–597 rows 1419–1422 (ⲩ 589–605). Stroke ⲛ̄ⲛⲁϭ 952–964 row 1398 over the first ⲛ 951–964 (92 %), the second ⲛ bare. No stroke over ϩⲛ, ⲛⲧⲉ or ⲙⲙⲁ. Brackets 1326–1329 and 1368–1371 enclose ⲟⲩ at the line end. The finder's bar 1014–1022 is the hook of ϭ; bars and blobs at rows 1376–1385 are descenders and dots of l. 27.</p>
+        <p n="28" ana="#tr.reading">ϣ of ϣⲁⲙⲧ (about 854–872) undotted at 8×, tail ending 857–867 rows 1421–1425 (the small blob listed under l. 29).</p>
+        <p n="29" ana="#tr.print">Brackets 571–573 and 614–615 enclose ⲁⲉ. ϫ of ⲁⲩⲧⲁϫⲣⲁⲩ (774–793) has a base stroke under the crossing strokes (8×) → ϫ, not ⲭ (116.18). Stroke ⲛⲧⲙ̄ⲛ̄ⲧⲛⲁϭ only over ⲛ: bar 1188–1198 row 1438 over ⲛ 1186–1200 (73 %), ⲙ 1164–1183 not reached (as 9). No other strokes, no sublinear dots. After ⲛⲧⲙⲛ̄ⲧⲛⲁϭ the edition prints 'leer' (1314–1359) → vac.; the rest of the line is blank (end of kephalaion 62, no end sign). The finder's bar 803–813 row 1420 and the blobs at rows 1421–1426 are descenders and dots of l. 28.</p>
+        <p n="30" ana="#tr.layout">Kephalaion number ⲝⲅ (63), centred (916–947), under one bar over both letters (915–948, rows 1476–1478, 100 % / 100 %); no bar below. The finder's bar 916–930 row 1489 is the top of ⲝ. Nothing else on the line apart from the printed line number 30; the bars at the lower edge of the sheet (about 740–775 and 1090–1165, row about 1520) are the strokes over the margin numerals of l. 31.</p>
+        <p n="31" ana="#tr.layout">Title of kephalaion 63, one line: &gt; ⲉⲧⲃⲉ ⲧⲁⲅⲁⲡⲏ &lt;. Diples in light grey (&gt; 808–822, &lt; 1040–1055, rows 1534–1543); unlike 155.7 no points beside the diples (blob search 800–1060 finds only the two diples). The numeral ⲝ̄ⲅ̄ is repeated left (740–770, one bar 739–773, rows 1517–1519, 100 % / 100 %) and right (1093–1124, one bar 1090–1124, rows 1517–1520, 100 % / 100 %) on the title line.</p>
+        <p n="31" ana="#tr.print">No strokes over the title text: the finder's bar 873–879 row 1525 is the raised top of ⲃ (872–886); 916–931 row 1508 is the foot of ⲝ in l. 30.</p>
+        <p n="32" ana="#tr.layout">Opening line of kephalaion 63 in ekthesis: the restored Ⲡ is enlarged (531–561, legs 531–535 and 558–561, as tall as the brackets) and stands out left of the column (brackets 514–515 and 643–645; the column of l. 29 starts at 571) → [^ⲡⲁⲗⲓⲛ] (as 155.26 [^ⲛⲉⲓ*]; opening formula as 155.8).</p>
+        <p n="32" ana="#tr.print">Dots under ⲁ (667–681; dot 672–675, rows 1590–1593) and ⲛ (686–700; dot 692–694, rows 1590–1592) of ⲁⲛ. Brackets 829–831 and 860–862 enclose ⲁ of [ⲁ]ⲛⲉϥⲙⲁⲑⲏⲧⲏⲥ. No strokes: the finder's bars at rows 1546–1551 (739–755, 1093–1108) and the small blobs at rows 1550–1551 are the feet of the ⲝ numerals of l. 31.</p>
+        <p n="33" ana="#tr.print">Dot runs counted from positions (dots list): five inside the first brackets (570–572 … 697–698) at 580, 607, 633, 659, 686; six inside the second brackets (728–729 … 880–882) at 737, 763, 790, 816, 843, 869. Between them ⲉ (709–716) with a dot under it (712–714, rows 1631–1633). ⲛⲓⲙ: ⲛ 904–918, ⲓ 923–926 (thick upright, not a bracket), ⲙ 930–949. No strokes: the finder's bar 1056–1074 row 1587 is a descender of l. 32. Last line of the page; no footnotes.</p>
+      </div>
+    </body>
+  </text>
+</TEI>
