@@ -179,7 +179,7 @@ re-checked).
 | 162 | 65 | 33 | read | 99b13787 | "Lies" l. 16 (⟨ⲛ⟩); dotted page number ⲣⲝ̣ⲃ; join bars below 50 % on one letter ll. 11, 21; group bars ll. 4, 10, 12, 15, 22, 27, 30; no dotted ϣ |
 | 163 | 65 | 32 | read | 2bd4565b | "Lies" ll. 1 (removes ⲛ) and 4 (⟨ⲛ⟩); `⟦ⲡ⟧` l. 25; bottom line (`margin-line`) plus insertion proposal (`conjecture`) for l. 31; enlarged Ⲉ after mid-line "leer" l. 20; no dotted ϣ |
 | 164 | 65 → 66 | 34 | read | 0fa6d42f | kephalaion 66 opens; `written-small` lines 6–8; bottom line (`margin-line`); title between its numerals, no numeral line; dotted ϣ ll. 18, 20 |
-| 165 | 66 → 67 | 33 | read | 08b3d8b6 | kephalaion 67 opens; new `line-added` id at l. 24; three bottom lines (`margin-line`); middot l. 11; title between line numbers; dotted ϣ ll. 19, 24 |
+| 165 | 66 → 67 | 33 | read | ad5ec3c7 | kephalaion 67 opens; new `line-added` id at l. 24; three bottom lines (`margin-line`); l. 26 retained empty without `vac.`; middot l. 11; title between line numbers; dotted ϣ ll. 19, 24 |
 | 166 | 67 → 68 → 69 | 34 | read | f92e25a4 | three kephalaion openings; `written-small` l. 6; `parallel` l. 29; apostrophe l. 4; two-line title with numerals between the lines; no dotted ϣ |
 | 167 | 69 | 33 | read | 37464932 | three above-line apparatus cases; restoration-source reference l. 16 continues into l. 17; correction and parallel entries |
 | 168 | 69 | 32 | read | a07cc45d | two above-line cases; side-margin addition l. 11; dittography; `sic` for a clearly printed but unintelligible word l. 30 |
@@ -201,7 +201,7 @@ Next unread page: **177**.
 
 - **Pages 141–158 and 160–176** are integrated on `reading/2026-12-10`; p. 159 remains the existing "needs audit" page and was not re-read. Adjacent checks confirm kephalaion 57 continues across 145–147, kephalaion 59 continues across 150–151 and ends at 151.4, and kephalaion 65 continues through p. 161; the ekthesis at 161.31 is not a new chapter, and kephalaion 66 opens at 164.9. Kephalaion 69 ends at 169.22; kephalaion 70 opens at 169.23 and continues through 174; 71 opens at 175 and 72 at 176.
 - **Coordinator review before merge:** p. 171.12's bare-form footnote is provisionally encoded as an implied "Lies" adding ⟨ⲡ⟩; the source could instead report the manuscript form. Keep this residual risk explicit unless the scan and editorial conventions resolve it. Cross-hatching on pp. 157–158 is now encoded as `▨` (`hatching`); page-condition notes state its extents.
-- The new vocabulary variants/ids and tool change are listed in §4 and §5. All 168 TEI pages validate; all 35 integrated review images match their source-worktree copies, and the original scans are present at 1553×2258. Final diff review and the ledger/vocabulary commit are complete; PR review is pending.
+- The new vocabulary variants/ids and tool changes are listed in §4 and §5. All 168 TEI pages validate; 34 integrated review images match their source-worktree copies, and p. 165's review image was regenerated after review. The original scans are present at 1553×2258. Final diff review and the ledger/vocabulary commit are complete; PR review is pending.
 
 - **Audits** with the strict method (§3): 010–017, the pilot pages 049, 159, 183, and 025–048, 050–120 (status "read").
   033 first: 33.20 had two letters the page does not print (ⲉⲧϩⲁⲥϫⲏϥ for ⲉⲧϫⲏϥ, found 2026-11-15). Every audit now
@@ -830,6 +830,8 @@ Strict method:
     between two lines (168.10) is an apparatus row with no lemma and the quoted words as reading. When "x über der Zeile" does not identify which repeated x is raised
     (168.2), keep the printed text and state the ambiguity in the note. A `margin-addition` before the line (168.11) keeps the printed text, with the line word as
     lemma and the margin form as reading. "x unklar" for a clearly printed word (168.30) is `sic`, not an uncertain-letter reading.
+  - On p. 165, numbered line 26 is retained as an empty line, not `vac.`: the title belongs to l. 25 and the edition does not print "leer" at l. 26. The special
+    p. 70.8–9 rule for a centred numeral with no text on either numbered line does not apply.
   - "x über der Linie" (172.5) is the same whole-word `added-above` case as "x über der Zeile". Traces written above the line end inside reversed brackets, with no
     insertion point specified (172.31), are an apparatus row with the line end as lemma, the traces as reading, and the bracket direction in the note. "Am Ende lies"
     (174.12) is a `correction` variant; four `Papyrusloch` entries (176.26/28/29/30) use new id `app.papyrus-hole`.
@@ -927,6 +929,8 @@ Strict method:
   tool): per-line glyph columns (`cols`), 4× strip sheets with page-x ticks (`sheet`), ASCII pixel maps (`pix`) and 8× crop grids (`grid`).
 - 2026-12-10 (integration): same Windows Python environment; no packages or browser settings changed. `model.py` and `decompile.py` now round-trip the printed
   cross-hatching glyph `▨` as `hatching`, required on pp. 157–158.
+- 2026-12-10 (p. 165 follow-up): `model.lines_of` now preserves explicitly numbered `<lb>` markers with no line content, so empty numbered lines remain in the
+  print and review layers without being encoded as `vac.`.
 ---
 
 ## 6. Session log
@@ -1169,6 +1173,9 @@ Strict method:
   TEI pages in the integration worktree validate "ok"; decompiling pp. 157–158 and validating their drafts preserves all five hatching glyphs. Adjacent chapter
   checks resolve 161.31 → 65 continues and 66 opens at 164.9. The p. 171.12 bare-form footnote remains an explicit editorial uncertainty (§2, §4). Sign addenda and
   page rows are recorded above. No skill or environment changes.
+- **2026-12-10 (p. 165 follow-up)** — User review flagged `vac.` at l. 26: the printed line number is empty, but the edition does not print "leer." Removed the
+  `vac.` encoding while retaining line 26; updated `model.lines_of` to preserve an explicitly empty numbered line. Regenerated the p. 165 review image and revalidated
+  all 168 TEI pages. The three smaller-script lines below the footnotes remain transcribed as bottom apparatus and continue l. 24.
 ---
 
 ## 7. Signs and patterns to study
