@@ -31,6 +31,8 @@ import re
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # scripts/
+
 from project_config import load_project, list_projects
 
 # ---------------------------------------------------------------------------
@@ -231,7 +233,7 @@ def detect_editorial_seams(
                 break
 
         # Check for institutional vocabulary
-        for term in institutional_terms:
+        for term in sorted(institutional_terms):
             if term in text_lower:
                 seam["institutional_terms_found"].append(term)
 

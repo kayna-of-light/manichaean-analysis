@@ -31,6 +31,8 @@ import httpx
 from anthropic import AnthropicFoundry
 from dotenv import dotenv_values
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # scripts/
+
 from project_config import load_project, list_projects, SECRETS_PATH
 
 # ---------------------------------------------------------------------------

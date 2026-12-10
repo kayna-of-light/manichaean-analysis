@@ -53,12 +53,14 @@ import httpx
 from anthropic import AnthropicFoundry
 from dotenv import dotenv_values
 
-from scripts.projects.kephalaia.stage_3_score import (
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # scripts/
+
+from project_config import load_project, list_projects, SECRETS_PATH
+from stage_3_score import (
     load_corpus_metadata,
     split_paragraphs,
     load_analysis,
 )
-from project_config import load_project, list_projects, SECRETS_PATH
 
 # ---------------------------------------------------------------------------
 # Paths — set by configure_paths() at startup

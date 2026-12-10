@@ -31,8 +31,11 @@ from __future__ import annotations
 import argparse
 import json
 import re
+import sys
 import time
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))  # scripts/
 
 from project_config import load_project
 from tools.corpus_base import create_claude_client, stream_tool_call
