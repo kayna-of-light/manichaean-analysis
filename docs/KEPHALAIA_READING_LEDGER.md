@@ -191,17 +191,20 @@ re-checked).
 | 174 | 70 | 30 | read | 8de426d5 | correction at l. 12 ("Am Ende lies"); further correction apparatus |
 | 175 | 70 → 71 | 31 | read | 6efdb4ad | kephalaion 71 opens; two correction entries |
 | 176 | 71 → 72 | 33 | read | 31374bf1 | kephalaion 72 opens; four `papyrus-hole` entries at ll. 26, 28–30 |
+| 177 | 72 | 32 | read | ba38121 | "ⲉⲧ am Ende Dittographie" l. 6 → {ⲉⲧ̣}; "zwischen ⲟⲩ und ⲁⲩ Lücke" l. 16 → `papyrus-hole` (variant); \ϥ̄/ l. 25; ⲝ̀ l. 18; ⲡⲡ̄ⲛ̄ⲁ̄ bar from the second ⲡ l. 22; [ϩⲛ̄] bar inside the bracket l. 29; no dotted ϣ |
+| 178 | 72 → 73 | 31 | read | 579d8cf | kephalaion 73 opens l. 24 (ⲟ̄ⲅ̄), title l. 25 with ⟨ⲡ⟩ⲫⲑⲟⲛⲟⲥ ("Lies"); "ⲛⲉⲩ ⲛⲉⲩ Dittographie" over ll. 4/5 → {[ⲛ]ⲉⲩ} l. 5; ⲯ in ⲧⲯⲩⲭⲏ l. 5 and ϯⲯⲩⲭⲏ l. 11 (8×); ϯ̣ with a dot under a pale neck l. 1; bar over ⲃ l. 30 (§3.50); no dotted ϣ |
+| 179 | 73 | 31 | read | 88bfec3 | apostrophe at a line start before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ l. 1 (new position); ⲝ̀ ll. 4, 5; nomen-sacrum bar over ⲭⲥ only l. 10; ⲛⲣⲙ̄ⲙ̄ⲙⲏⲉ with three ⲙ l. 22 (as printed); no footnotes; l. 31 missing from the first draft, found on the preview (§3.34); no dotted ϣ |
+| 180 | 73 → 74 | 33 | read | 59b02aa | kephalaion 74 opens l. 27 (ⲟ̄ⲇ̄), title ll. 28–29 (numerals between the title lines → l. 28); new sign comma `‚` l. 31; "ϣⲟⲟⲡ ϩⲛ scheint Dittographie" l. 31 and "Lies ⲡⲫⲑⲟⲛⲟⲥ. Desgl. 22" ll. 16, 22 (variants); \ⲓ/ l. 15 (footnote ⲓ̈); "vgl." l. 7; ⲛ̄ϥ̄ join bars measured ll. 20–24; no dotted ϣ |
+| 181 | 74 → 75 | 33 | read | f3ed151 | the eight places of the living fire (Ⲡⲙⲁϩⲥⲛⲉⲩ … [Ⲡⲙⲁϩ]ϣⲙⲟⲩⲛ); kephalaion 75 numeral ⲟ̄ⲉ̄ printed on l. 31 beside the last words of 74 (margin note, new decision), title [ⲉⲧⲃⲉ ⲧⲉⲡⲓⲥⲧⲟⲗⲏ (?)] l. 32 wholly restored; ⟨ϩ⟩ l. 29; dotted ϣ ll. 14, 20 |
 | 183 | 75 → 76 | 33 | needs audit | 1e28143 | pilot page |
 
-Next unread page: **177**.
+Next unread page: **182**.
 
 ---
 
 ## 2. Open items
 
-- **Pages 141–158 and 160–176** are integrated on `reading/2026-12-10`; p. 159 remains the existing "needs audit" page and was not re-read. Adjacent checks confirm kephalaion 57 continues across 145–147, kephalaion 59 continues across 150–151 and ends at 151.4, and kephalaion 65 continues through p. 161; the ekthesis at 161.31 is not a new chapter, and kephalaion 66 opens at 164.9. Kephalaion 69 ends at 169.22; kephalaion 70 opens at 169.23 and continues through 174; 71 opens at 175 and 72 at 176.
 - **Coordinator review before merge:** p. 171.12's bare-form footnote is provisionally encoded as an implied "Lies" adding ⟨ⲡ⟩; the source could instead report the manuscript form. Keep this residual risk explicit unless the scan and editorial conventions resolve it. Cross-hatching on pp. 157–158 is now encoded as `▨` (`hatching`); page-condition notes state its extents.
-- The new vocabulary variants/ids and tool changes are listed in §4 and §5. All 168 TEI pages validate; 34 integrated review images match their source-worktree copies, and p. 165's review image was regenerated after review. The original scans are present at 1553×2258. Final diff review and the ledger/vocabulary commit are complete; PR review is pending.
 
 - **Audits** with the strict method (§3): 010–017, the pilot pages 049, 159, 183, and 025–048, 050–120 (status "read").
   033 first: 33.20 had two letters the page does not print (ⲉⲧϩⲁⲥϫⲏϥ for ⲉⲧϫⲏϥ, found 2026-11-15). Every audit now
@@ -400,6 +403,10 @@ Strict method:
 54. **A word written from the expected spelling (2026-12-10, 150.15).** ⲥⲉⲛⲁⲕⲁⲣⲱⲩ was drafted ⲥⲉⲛⲁⲕⲁⲣⲱⲟⲩ, the usual spelling; the line-for-line comparison
    with the print preview showed one letter fewer in the scan, and a 5× zoom showed ⲱ followed directly by ⲩ. Decided: in the preview comparison each word's
    letters are counted against the scan, not read for sense, and a mismatch is settled on a zoom before the page goes on (extends §3.52).
+55. **A whole line missing from the draft, again (2026-12-10, 179.31).** The draft of 179 stopped at l. 30; the print preview showed the scan's l. 31 with
+   no row beside it. §3.34 asks for the count of draft rows against the last margin numeral before compiling; it was skipped because the last sheet (lines 29–30)
+   ended the pair of strips. Decided: the last sheet of every page is made for the last margin numeral, and the draft's last row number is compared with it
+   before the first compile (`grep -c` of the numbered rows = the last numeral).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -843,6 +850,30 @@ Strict method:
     note; no vocabulary variant (there is no German phrase). Residual risk: a bare form could also report the manuscript; coordinator to confirm.
   - Applied, not new: "(?)" after one word inside a longer printed restoration (171.29 [ⲙⲣ̄ⲣⲉ (?) ⲛⲧⲉ ϯϯ]ⲉ) → `[ⲙⲣ-ⲣⲉ(?)] [ⲛⲧⲉ ϯϯ]ⲉ` (27.12, 79.1); a dot joined to the
     foot of ⲓ by a 1–2 px neck (171.28) → `ⲓ_`, reconcile flag explained (cf. 104.10, a dot joined to the tail of ϩ); a curved stroke from the top of ϭ arching over ⲥ (171.10, 171.26) → `ⲥ'` (140.8).
+- Decided 2026-12-10 (pages 177–181, `reading/2026-12-10`):
+  - "In x zwischen y und z Lücke" (177.16) is the same physical gap as "Loch im Papyrus" (176.26): `app.papyrus-hole`, lemma the word, no reading, text as
+    printed (vocabulary variant, `880e7ce`).
+  - "x am Ende Dittographie" for letters at a line end that repeat the start of the next line (177.6 ⲉⲧ̣ | ⲉⲧⲧⲣ̄ⲟⲩⲁⲓ̈ⲛⲉ) → `{x}` at the line end where the footnote
+    puts it; "N/M x x Dittographie" over a line end (178.4/5 ⲛⲉ[ⲩ] | [ⲛ]ⲉⲩ) → the second occurrence is the surplus (118.9), app row on the second line.
+  - "x scheint Dittographie" (180.31) → `dittography` as usual, the hedge in the note; the surplus goes on the occurrence the lemma quotes (116.27). A printed
+    restoration that runs over the end of the surplus is split at it (`ϩ[ⲛ]} [ⲉⲥ]`, 51.31). "Lies x. Desgl. N" (180.16, 22) → the same `correction` on both
+    lines (vocabulary variants, `f3d6e1c`).
+  - "ⲓ̈ in ⲡⲉⲓ̈ über der Zeile" where the line prints ⲓ without the diaeresis (180.15) → `\ⲓ/` as printed, the footnote's ⲓ̈ as the app reading (43.24).
+  - A short oblique stroke on the baseline rising to the right, after a closing bracket and before a word (180.31 [ⲟⲩⲁⲃⲉ]‚ ϣⲟⲟⲡ; darkest grey 93, 11 × 7 px) is
+    neither an apostrophe (raised) nor a point (round) → new sign type `comma` (`‚`) in `model.SIGNS`, `decompile.SIGNS` and the skill table (`27713e1`); a
+    similar mark paler than grey 150 (180.31 after ⲙⲙⲁ, grey 158) is not encoded (§3.43).
+  - A raised comma-shaped mark at the very start of a line, before the first word (179.1 ʼⲁⲥⲣ̄ⲫⲑⲟⲛⲉ, darkest grey 99) → apostrophe sign where it stands (27.1);
+    residual risk that it is a speck of the plate.
+  - The centred numeral of a new kephalaion printed on the same line as the last words of the previous one (181.31 [ϣⲙⲟⲩⲛ ⲙⲙⲁ] … ⲟ̄ⲉ̄) → the line keeps its text
+    in the old kephalaion; the numeral is encoded as a kephalaion-number note on that line (`margin N … right`), and the new milestone goes on the title line.
+  - A title wholly restored with a printed "(?)" after it inside the bracket (181.32 [ⲉⲧⲃⲉ ⲧⲉⲡⲓⲥⲧⲟⲗⲏ (?)]) → one restoration with cert=low (79.1); margin
+    numerals printed in restoration brackets with their bars inside → `[ⲟ+ⲉ+]` (104.22, 113.30).
+  - A bare `[` at a line end after a restoration that is already closed by dots (180.14 "[ⲙ . . . . . . . . [") → the restoration closed after the dots and the bare
+    bracket as `⁅=open-bracket⁆` inside it (84.17); a "Lies" whose added letter has no stroke while the printed neighbour has one is copied as printed (181.29 ⟨ϩ⟩ⲥ̀).
+  - Applied, not new: dotted ϣ only with a round dot in the lower bowl apart from the tail (181.14, 181.20; §3.28); ⲯ against ϯ at 8× (178.5, 178.11, 180.9);
+    ⲝ̀ with a separate short stroke (177.18, 179.4/5; 133.10), 178.9 ⲝ without one; join bars at 50–61 % on both letters → both (180.20–24, 181.18); a stroke
+    over ⲛ only when ⲙ is below 50 % (177.20, 178.10 at 47 %); bars printed inside restoration brackets (177.29, 178.20, 179.3/8/14, 180.14, 181.22); a dot
+    joined to the stem by a pale neck (178.1 ϯ̣; 171.28).
 ---
 
 ## 5. Environment notes
@@ -931,6 +962,11 @@ Strict method:
   cross-hatching glyph `▨` as `hatching`, required on pp. 157–158.
 - 2026-12-10 (p. 165 follow-up): `model.lines_of` now preserves explicitly numbered `<lb>` markers with no line content, so empty numbered lines remain in the
   print and review layers without being encoded as `vac.`.
+- 2026-12-10 (pp. 177–181, `reading/2026-12-10`): Linux container; `python` is 3.13 (`/usr/local/bin/python`), `scipy` installed with pip (`lxml`, `numpy`,
+  `pillow`, `playwright==1.63.0` present). Images 177–181 downloaded from Drive (1553×2258; saved to tool-results files and copied into place). The worker
+  restarted once (after the review image of 181, before its commit); files survived. Scratch helpers (not in the repository): 4× three-strip sheets with page-x
+  ticks (shifted right on even pages), per-line glyph columns / bars with per-column coverage / low blobs, ⲃ row profiles, ASCII pixel maps, 8× crop grids and a
+  word-against-ink-columns check.
 ---
 
 ## 6. Session log
@@ -1176,6 +1212,14 @@ Strict method:
 - **2026-12-10 (p. 165 follow-up)** — User review flagged `vac.` at l. 26: the printed line number is empty, but the edition does not print "leer." Removed the
   `vac.` encoding while retaining line 26; updated `model.lines_of` to preserve an explicitly empty numbered line. Regenerated the p. 165 review image and revalidated
   all 168 TEI pages. The three smaller-script lines below the footnotes remain transcribed as bottom apparatus and continue l. 24.
+- **2026-12-10** — Routine run: read 177–181 on `reading/2026-12-10`. All five validate "ok"; all 173 pages re-validated after each tool and vocabulary change
+  (`880e7ce` "Lücke" → `papyrus-hole`; `27713e1` new sign type `comma`; `f3d6e1c` "scheint Dittographie" → `dittography`, "Desgl." → `correction`). Reconcile flags
+  explained: margin numerals at 470–508 (all pages), the dot under a surplus letter (177.6), ϥ/ϩ/ⲣ dots cut by the lower edge of the window (177.24/25, 178.20),
+  a dot joined by a neck (178.1), a detached ⲥ terminal (178.10), a dot falling apart into pieces (180.33), a dotted letter in a restoration (181.14), a dot right
+  of the window (181.25). Caught before commit: 179.31 missing from the draft (preview, §3.55); 180.20–24 join bars first written on ϥ only (recomputed: both);
+  180 page number first given strokes (frame). Dotted ϣ accepted after 8× comparison: 181.14, 181.20; none on 177–180. Kephalaion 72 ends 178.23 ("leer", no
+  sign), 73 opens 178.24 and ends 180.26 ("leer", no sign), 74 opens 180.27 and ends 181.31 (no "leer", no sign), 75 opens 181.31/32. Method §3 item 55;
+  decisions §4 (2026-12-10, pp. 177–181). New sign type comma (180.31); one more apostrophe (179.1). No pages skipped.
 ---
 
 ## 7. Signs and patterns to study
@@ -1206,6 +1250,8 @@ shows, with the occurrences that support it.
 | block | 153.26, 154.20 | 153.26 starts a line before ⲛⲁⲧϣⲓ; 154.20 follows ⲛⲓⲁⲣⲭⲱⲛ at a line end, mid-kephalaion. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |
+| apostrophe | 179.1 | 179.1 at the start of the line before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ — the first apostrophe before, not after, a letter; small and raised. |
+| comma | 180.31 | New type: a low oblique stroke on the baseline rising to the right, right after the closing bracket of [ⲟⲩⲁⲃⲉ] and before the dittography ϣⲟⲟⲡ ϩⲛ — it marks the point where the repeated words begin; one occurrence. |
 | hatching | 157.7, 157.8, 158.5, 158.6, 158.8 | Printed cross-hatching inside words, encoded to preserve the damaged-page texture; not a punctuation sign. |
 
 Kephalaia 9, 10 and 11 end on 042.23, 043.21 and 044.18 with no printed end sign (two of the three end lines are
@@ -1305,6 +1351,13 @@ in mid-line with an ordinary letter (146.1, 146.8, 148.7 ⲡⲙⲁϩϣⲁⲙⲧ,
 with an enlarged Ⲉ/Ⲡ (146.22, 146.25, 147.4, 147.5) or an ordinary ⲧ (147.25), in ekthesis with an enlarged or restored enlarged Ⲡ (147.31, 148.29, 149.4, 149.14, 149.29;
 the numbered points of 58 and 59), and once at a line start after "leer" without an enlarged letter (150.17). No break in 146–150 carries a sign; the middle dots of
 146 and the colon 146.16 stand inside sections.
+
+Kephalaion 72 ends on 178.23 (ⲡϫⲁϫⲉ + "leer"), 73 on 180.26 (ϩⲓⲧⲉϥⲉϩⲏ + "leer") and 74 on 181.31 (ϣⲙⲟⲩⲛ ⲙⲙⲁ, with the next numeral on the same line) with no end
+sign. Kephalaia 73 and 74 open with a centred numeral under a bar, a title of one or two lines without ornaments (numerals on the title line, or between the two title
+lines) and an ekthesis line with an enlarged Ⲡⲁⲗⲓⲛ ⲁⲛ; 75 has a wholly restored, queried title. Sections in 177–181 open in ekthesis with an enlarged or restored
+enlarged letter (177.1, 177.20, 177.27; 179.6; 180.30, 180.32; 181.12, 14, 16, 26, 30, 33), after "leer" in mid-line with an enlarged Ⲡ (181.3, 181.8, 181.20) or an
+ordinary letter (177.30, 179.8), and after an unmarked blank with an enlarged Ⲧ (178.5); the only signs near a break are the comma at the start of a dittography
+(180.31) and the line-start apostrophe (179.1).
 
 Open questions: Are colon and point two forms of one chapter-end sign? Does the cross recur at section breaks? Are the
 blocks the printer's or the editors'? Do the middle dots separate units of sense?
