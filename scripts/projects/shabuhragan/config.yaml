@@ -19,7 +19,7 @@ metadata:
 
 chapter_pattern: "ch_{num:03d}.json"
 assembled_filename: "restored_shabuhragan.md"
-clean_script: "projects/shabuhragan/clean.py"
+clean_script: "projects/shabuhragan/stage_1_clean.py"
 
 pipeline:
   document_type: fragment_collection      # fragments ARE the teaching — passthrough to correspondential reading
