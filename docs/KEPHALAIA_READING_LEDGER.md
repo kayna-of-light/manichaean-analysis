@@ -201,7 +201,7 @@ Next unread page: **177**.
 
 - **Pages 141–158 and 160–176** are integrated on `reading/2026-12-10`; p. 159 remains the existing "needs audit" page and was not re-read. Adjacent checks confirm kephalaion 57 continues across 145–147, kephalaion 59 continues across 150–151 and ends at 151.4, and kephalaion 65 continues through p. 161; the ekthesis at 161.31 is not a new chapter, and kephalaion 66 opens at 164.9. Kephalaion 69 ends at 169.22; kephalaion 70 opens at 169.23 and continues through 174; 71 opens at 175 and 72 at 176.
 - **Coordinator review before merge:** p. 171.12's bare-form footnote is provisionally encoded as an implied "Lies" adding ⟨ⲡ⟩; the source could instead report the manuscript form. Keep this residual risk explicit unless the scan and editorial conventions resolve it. Cross-hatching on pp. 157–158 is now encoded as `▨` (`hatching`); page-condition notes state its extents.
-- The new vocabulary variants/ids and tool change are listed in §4 and §5. All 168 TEI pages validate; all 35 integrated review images match their source-worktree copies, and the original scans are present at 1553×2258. Final diff review and the ledger/vocabulary commit remain.
+- The new vocabulary variants/ids and tool change are listed in §4 and §5. All 168 TEI pages validate; all 35 integrated review images match their source-worktree copies, and the original scans are present at 1553×2258. Final diff review and the ledger/vocabulary commit are complete; PR review is pending.
 
 - **Audits** with the strict method (§3): 010–017, the pilot pages 049, 159, 183, and 025–048, 050–120 (status "read").
   033 first: 33.20 had two letters the page does not print (ⲉⲧϩⲁⲥϫⲏϥ for ⲉⲧϫⲏϥ, found 2026-11-15). Every audit now
