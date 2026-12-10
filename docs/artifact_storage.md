@@ -8,28 +8,19 @@ particular local file has already been backed up.
 
 ## What Git Keeps
 
-- Final Ancient Word publication PDFs in `output/pdfs/`, including
-	`The_Ancient_Word.pdf` and versioned `The_Ancient_Word_v*.pdf` editions. These are
-	published deliverables even though the PDF generators can rebuild them.
-	Temporary `*_tmp.pdf` builds remain ignored.
+- Final Ancient Word publication PDFs in `output/pdfs/` (`The_Ancient_Word_v1.0.pdf`,
+	`The_Ancient_Word_v1.1.pdf`). These are published deliverables even though the PDF
+	generators can rebuild them. Temporary `*_tmp.pdf` builds remain ignored.
 - Source OCR JSON and captured source text, including `data/*.pdf.json` and
 	`output/texts/`. A new OCR service call or a new download need not reproduce them.
-- Original Coptic model transcriptions, including both pass texts and two-pass JSON
-	under `output/projects/kephalaia_v2/coptic/transcriptions/`.
-- LLM-cleaned chapters, discovered corpus metadata, extractions, restorations,
-	readings, proposed terms, reviews, corrected text, and model checkpoints.
-- Manual and trusted corrections, editorial fingerprints, glyph overrides,
-	subcluster labels, and the saved cluster assignments those labels address.
-- Existing OCR geometry JSON, reviewer baseline snapshots, crop metadata, and
-	provenance summaries. These retain the coordinates and identifiers used by
-	reviewed decisions; do not replace them with a fresh clustering/segmentation run
-	merely because a producer script exists.
-
-The three `_assignments.json` cluster maps are currently about 66-71 MiB each.
-They exceed GitHub's 50 MiB warning threshold but not its 100 MiB rejection limit.
-They are retained deliberately: regenerating cluster IDs without migrating their
-reviewed labels could silently misapply the labels. The smaller projected maps,
-subassignments, and overrides are retained alongside them.
+- The LLM results of the v1 pipeline under `output/projects/kephalaia/` (cleaned
+	chapters, corpus metadata, core extractions, restorations, reviews, the
+	correspondence lexicon and the book structure). They cannot be regenerated
+	identically and are the source of v1.0 and v1.1.
+- The Coptic page reading: `data/kephalaia/epidoc/` (the TEI readings),
+	`data/kephalaia/review/` (review images) and `data/kephalaia/editorial_vocabulary.json`.
+- The whole `archive/` tree, including the archived v2 data. Its Coptic is unusable
+	as text, but the files are kept so v2 stays reproducible.
 
 ## What Git Excludes
 
@@ -37,41 +28,18 @@ The root `.gitignore` uses product-specific patterns, not a blanket `output/`,
 `*.json`, or image exclusion. New or unclassified output remains eligible for Git
 until its provenance is established.
 
-| Rebuildable product | Retained inputs / producer |
+| Excluded product | Where it comes from |
 |---|---|
-| Other `output/pdfs/*.pdf` and temporary `*_tmp.pdf` builds | Saved text and JSON; PDF generators in `scripts/tools/`; final Ancient Word editions are explicitly retained |
-| `kephalaia/analysis/chapters/*.json` | Cleaned chapters and corpus metadata; `scripts/projects/kephalaia/stage_3_score.py` |
-| `kephalaia_v2/scores/*.json` | Saved chapters and corpus metadata; `scripts/projects/kephalaia_v2/stage_3b_score.py` |
-| `kephalaia_v2/coptic/images/*.jpg` | Source PDFs restored from Drive; `scripts/projects/kephalaia_v2/stage_0_extract.py` |
-| OCR PNG previews, cluster/context montages, and body-crop JPGs | Saved source/geometry/cluster data; OCR pipeline and sheet builders in `scripts/projects/kephalaia_ocr/` |
-| Contextual-review streams and reports | Saved cluster mappings, overrides, split geometry; `build_contextual_review.py` |
-| LLM-witness streams, derived review JSON, recommendations, and reports | Saved original transcriptions and contextual-review data; `build_llm_witness.py` |
-| v2 deskewed JPGs | Saved Kraken geometry and source images; `deskew_and_crop.py` |
-| v2 line/body split JPGs and review images | Deskewed pages; `split_line_numbers_body.py` |
-| v2 body-geometry page JSON, masks, and review images | Body crops and retained settings; `polygonize_body_crops.py` |
+| `data/*.pdf` (the source PDFs) | Restored from the Drive mirror |
+| `data/kephalaia/scans/*.jpg` (page scans) | Restored from Drive, or re-rendered from the source PDFs with the two extractors in `archive/kephalaia_v2/scripts/` (see `data/kephalaia/README.md`) |
+| `output/projects/kephalaia/analysis/chapters/*.json` | `scripts/projects/kephalaia/stage_3_score.py` (offline, deterministic) |
+| Other `output/pdfs/*.pdf` and temporary `*_tmp.pdf` builds | The PDF generators in `scripts/tools/` |
+| `output/projects/kephalaia_reading/` (layers and line-aligned print) | `scripts/projects/kephalaia_reading/layers.py` and `render_print.py` from the TEI |
+| `output/projects/kephalaia_ocr*/`, `output/projects/kephalaia_manual_reviewer/`, `manual_reviewer/` | Removed work (OCR pipelines and the Manual Reviewer site); only local leftovers can exist. Recoverable from the git tag `pre-restructure-2026-12-10`, and the ignored bulk data from the Drive mirror |
 
-Project-relative names in the table live under `output/projects/`. The last three
-builders are in `scripts/projects/kephalaia_ocr_v2/`. Crop metadata and summaries
-remain tracked even where their neighboring images are ignored.
-
-Despite its name, `build_llm_witness.py` makes no model calls. It aligns the
-already-saved transcriptions to reviewed OCR data. Its large
-`composite_line_sequences.jsonl` and `review_llm_witness.json` can be rebuilt; the
-original model transcriptions must stay in Git.
-
-For example, rebuild a specific cluster's contextual and witness products from
-the repository root, after restoring any required source PDFs and rebuilding
-source/crop images:
-
-```powershell
-python scripts/projects/kephalaia_ocr/build_contextual_review.py --clusters-dir output/projects/kephalaia_ocr/clusters_shape_padded_k120
-python scripts/projects/kephalaia_ocr/build_llm_witness.py --context-dir output/projects/kephalaia_ocr/contextual_review/clusters_shape_padded_k120 --out-dir output/projects/kephalaia_ocr/llm_witness/clusters_shape_padded_k120
-```
-
-Use the matching saved cluster name and split geometry for other cluster families.
-Do not rerun LLM stages to rebuild these derivatives. Required Python dependencies,
-source PDFs, and (for fresh Kraken segmentation) the WSL Kraken runtime are still
-needed; a clean clone alone does not contain every source asset.
+For the rebuild commands of every edition and the verified results, see
+[reproducing_editions.md](reproducing_editions.md). Do not rerun LLM stages to rebuild
+deterministic derivatives.
 
 ## Before Pushing
 
@@ -96,13 +64,21 @@ published history or push recovery refs as part of routine artifact cleanup.
 
 ## Drive Mirror and Recovery
 
-The default repository sync mirrors `output/`, `data/`, and `manual_reviewer/data/` to:
+The default repository sync mirrors `output/` and `data/` to:
 
 ```text
 My Drive/.git-data/manichaean-analysis/output/
 My Drive/.git-data/manichaean-analysis/data/
-My Drive/.git-data/manichaean-analysis/manual_reviewer/data/
 ```
+
+`data/` includes the source PDFs and the page scans in `data/kephalaia/scans/`. The Kephalaia scans are also kept in the
+Drive folder `1OIO3H2-nzmgHsSnNAEXyrDRmsL7BaEwi` that the scheduled reading task downloads from.
+
+> **Removed work still on Drive.** The OCR pipelines and the Manual Reviewer site were removed from the repository on
+> 2026-12-10, but their ignored bulk data (`output/projects/kephalaia_ocr*/`, `manual_reviewer/data/`) is still in the
+> Drive mirror. If those folders are deleted locally and the mirror is then run *with confirmation of remote deletes*
+> (`DELETE_REMOTE` or `--yes`), the Drive copies are deleted too. Run with `--no-delete`, or take an `--archive` first,
+> unless the data is really meant to go.
 
 Run the mirror from the repository root:
 
@@ -110,7 +86,7 @@ Run the mirror from the repository root:
 conda run -n literary-compilation python scripts/sync_artifacts_to_drive.py
 ```
 
-The script reuses the working Google Drive OAuth client and token from the sibling `literary-compilation/secrets/` folder. Set `LITERARY_COMPILATION_SECRETS` or pass `--oauth-client` / `--oauth-token` if the secrets live elsewhere. It creates missing Drive folders, uploads missing or changed files, skips files that already match by checksum, and deletes remote files that no longer exist locally after confirmation. The default sync includes `output/`, `data/`, and `manual_reviewer/data/` when present; a clean checkout without generated local folders skips those missing default sources. Use `--source output`, `--source data`, or `--source manual_reviewer/data` for a targeted single-folder sync.
+The script reuses the working Google Drive OAuth client and token from the sibling `literary-compilation/secrets/` folder. Set `LITERARY_COMPILATION_SECRETS` or pass `--oauth-client` / `--oauth-token` if the secrets live elsewhere. It creates missing Drive folders, uploads missing or changed files, skips files that already match by checksum, and deletes remote files that no longer exist locally after confirmation. The default sync includes `output/` and `data/` when present; a clean checkout without generated local folders skips those missing default sources. Use `--source output` or `--source data` for a targeted single-folder sync.
 
 Normal sync is a true local-to-Drive mirror. If the script finds remote files that are not present locally, it prints a warning and requires typing `DELETE_REMOTE` before deleting them. Use `--yes` for an already-reviewed non-interactive run, or `--no-delete` for upload/update-only behavior.
 
@@ -165,7 +141,6 @@ conda run -n literary-compilation python scripts/sync_artifacts_to_drive.py --dr
 
 # Sync only one source folder
 conda run -n literary-compilation python scripts/sync_artifacts_to_drive.py --source data --retries 12
-conda run -n literary-compilation python scripts/sync_artifacts_to_drive.py --source manual_reviewer/data --retries 12
 
 # After reviewing the warning, confirm remote cleanup non-interactively
 conda run -n literary-compilation python scripts/sync_artifacts_to_drive.py --yes --retries 12
@@ -183,7 +158,7 @@ To restore the Drive mirror into a fresh clone:
 conda run -n literary-compilation python scripts/sync_artifacts_to_drive.py --restore --retries 12
 ```
 
-This restores the per-file mirrors (`output/`, `data/`, and `manual_reviewer/data/`). For complete generated `output/` recovery, prefer `--restore-archive` unless a verified full per-file mirror is known to exist.
+This restores the per-file mirrors (`output/` and `data/`). For complete generated `output/` recovery, prefer `--restore-archive` unless a verified full per-file mirror is known to exist.
 
 Restore creates or updates local files from Drive. It does not delete local extras unless explicitly requested:
 
@@ -196,6 +171,6 @@ When `--prune-local` finds local files missing from Drive, it requires typing `D
 Git keeps source code, scripts, findings, documentation, and the research data
 listed above. Rebuild excluded deterministic products from retained inputs or
 restore their saved copies from Drive when needed. Keep the complete Drive mirror
-for source PDFs and live reviewer state that are not in Git.
+for the source PDFs and page scans that are not in Git.
 
 Large source artifacts that exceed GitHub's warning threshold should also be stored in Drive rather than committed directly. Use `--archive` for one-off preservation when a source OCR dump is too large for normal Git history.

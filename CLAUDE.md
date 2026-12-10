@@ -86,22 +86,33 @@ The proprium is the sense of self as separate — self-love. It is **not evil in
 ```
 manichaean-analysis/
 ├── CLAUDE.md                        # This file
-├── data/                            # Source PDF/data files
+├── README.md                        # Overview of the sub-projects, setup, layout
+├── data/
+│   ├── kephalaia/                  # Coptic page reading: epidoc/ (TEI), review/, scans/ (git-ignored), vocabulary
+│   └── *.pdf.json                  # OCR of the source PDFs (the PDFs are git-ignored, mirrored to Drive)
 ├── output/
-│   ├── texts/                      # Scraped texts (markdown, one per text)
-│   ├── cleaned/                    # Cleaned/edited versions
-│   └── pdfs/                       # Generated PDFs
+│   ├── texts/                      # Raw markdown of the OCR'd source texts
+│   ├── pdfs/                       # The Ancient Word v1.0 and v1.1
+│   └── projects/                   # Tracked data of the v1 pipeline (kephalaia, shabuhragan)
 ├── findings/
 │   ├── schema.yaml                 # Schema definition & documentation
 │   └── texts/                      # Per-text findings (YAML)
 ├── scripts/
-│   ├── scrape_gnosis.py            # Scraper for gnosis.org Manichaean collection
-│   └── mirror_to_drive.py          # Sync to Google Drive (future)
-├── cache/                           # Build cache
+│   ├── projects/kephalaia/         # v1 pipeline (English edition), stages 0–8
+│   ├── projects/kephalaia_reading/ # Tools of the Coptic page reading
+│   └── tools/                      # PDF generators, scraper (scrape_gnosis.py), shared base class
+├── docs/                            # Reading ledger, edition reproduction, v1 pipeline, storage policy, research/
+├── archive/                         # Finished or superseded work, with an index (v2, early analysis, scrapes)
+├── cache/                           # Build cache (gitignored)
 ├── secrets/                         # Credentials (gitignored)
-├── temp/                            # Working files
+├── temp/                            # Working files (gitignored)
 └── environment.yml                  # Conda environment
 ```
+
+Three bodies of Kephalaia work live here: the **Coptic page reading** (active; `data/kephalaia/`, the ledger
+`docs/KEPHALAIA_READING_LEDGER.md`), the **English edition v1.0/v1.1** (`scripts/projects/kephalaia/`,
+`docs/reproducing_editions.md`) and the **archived v2** (`archive/kephalaia_v2/`, whose Coptic is not usable). The
+README has the details.
 
 ---
 
@@ -203,8 +214,10 @@ conda activate manichaean
 ### Scraping
 
 ```bash
-python scripts/scrape_gnosis.py
+python scripts/tools/scrape_gnosis.py
 ```
+
+The scrapes are written to `archive/gnosis_org_scrapes/`.
 
 ---
 
@@ -212,12 +225,10 @@ python scripts/scrape_gnosis.py
 
 | Skill | Purpose |
 |---|---|
-| [kephalaia-editorial-fingerprint-mapping](.claude/skills/kephalaia-editorial-fingerprint-mapping/SKILL.md) | Manual content-first mapping of German editorial sentences to cluster-array fingerprints in `temp/editorial_sentences.json`; use for Manual Reviewer editorial overlay work. |
 | [kephalaia-page-reading](.claude/skills/kephalaia-page-reading/SKILL.md) | Read a page image of the printed Kephalaia edition by eye, verify dots and strokes by measurement, and record it as EpiDoc TEI (`data/kephalaia/epidoc/`) with analysis layers and a line-aligned print. |
-| [kephalaia-ocr-correction](.claude/skills/kephalaia-ocr-correction/SKILL.md) | Manuscript-first OCR correction workflow for `output/projects/kephalaia_ocr`: review sheets, mixed shape clusters, subcluster labels, lacuna dots, connected Coptic blobs, rebuilds, and verification. |
-| [manual-reviewer-ui-component](.claude/skills/manual-reviewer-ui-component/SKILL.md) | Build UI components for the Manual Reviewer: MUI 9 + Tailwind 4 glass morphism theme, design tokens, dark mode, component composition. |
-| [manual-reviewer-api-route](.claude/skills/manual-reviewer-api-route/SKILL.md) | Add Next.js API route handlers: route patterns, Zod validation, SQLite repo access, dynamic params, error handling. |
-| [manual-reviewer-feature](.claude/skills/manual-reviewer-feature/SKILL.md) | Full vertical slice: SQLite migration → repo functions → Zod schema → API route → React Query hook → Zustand store → UI component. |
+| [manichaean-gdrive-management](.claude/skills/manichaean-gdrive-management/SKILL.md) | Mirror or restore the ignored and additional repo files with `scripts/sync_artifacts_to_drive.py` and the Google Drive folder `.git-data/manichaean-analysis`. |
+
+The OCR/Manual Reviewer skills were removed with that work; see [archive/README.md](archive/README.md).
 
 ---
 

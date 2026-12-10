@@ -16,7 +16,7 @@ from xml.sax.saxutils import escape, quoteattr
 from lxml import etree
 
 REPO = Path(__file__).resolve().parents[3]
-IMAGES = REPO / "output" / "projects" / "kephalaia_v2" / "coptic" / "images"
+IMAGES = REPO / "data" / "kephalaia" / "scans"
 TEI_DIR = REPO / "data" / "kephalaia" / "epidoc"
 OUT = REPO / "output" / "projects" / "kephalaia_reading"
 VOCAB_PATH = REPO / "data" / "kephalaia" / "editorial_vocabulary.json"
