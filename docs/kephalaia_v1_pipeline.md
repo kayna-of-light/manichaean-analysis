@@ -1,36 +1,19 @@
-# Manichaean Analysis — Correspondential Reading Project
+# The v1 pipeline — English edition of the Kephalaia (v1.0 and v1.1)
 
-Reading the Manichaean texts through the correspondential lens — the same methodology applied to the [Nag Hammadi Library](https://github.com/kayna-of-light/nag-hammadi-analysis).
+This document describes the LLM pipeline that produced **The Ancient Word v1.0** and **v1.1**, both built from Iain
+Gardner's English translation of the *Kephalaia of the Teacher*. The pipeline lives in
+[`scripts/projects/kephalaia/`](../scripts/projects/kephalaia/) and its tracked results in
+[`output/projects/kephalaia/`](../output/projects/kephalaia/). How to rebuild the two PDFs, and which stages can be
+re-run offline, is in [reproducing_editions.md](reproducing_editions.md).
 
-## Companion Repositories
+Run every stage from the repository root, for example
+`python scripts/projects/kephalaia/stage_3_score.py --project kephalaia`. Stages 1, 2 and 4–8 call an LLM and need the
+credentials described in the [README](../README.md#setup); their tracked outputs are the source of the published
+editions, so they are not meant to be re-run casually.
 
-This project is part of a multi-repository research framework:
-
-| Repository | Purpose |
-|---|---|
-| **[literary-compilation](https://github.com/kayna-of-light/literary-compilation)** | The Divine Bricolage — research collection and synthesis across multiple channels, documenting what the data shows and how it connects |
-| **[structured-data-analysis](https://github.com/kayna-of-light/structured-data-analysis)** | Empirical data analysis — NDE phenomenology, past-life memory, MallWorld dream data |
-| **[nag-hammadi-analysis](https://github.com/kayna-of-light/nag-hammadi-analysis)** | Correspondential reading of the complete Nag Hammadi Library |
-| **[proto-luke-reconstruction](https://github.com/kayna-of-light/proto-luke-reconstruction)** | Proto-Luke reconstruction — the Jamesian Protograph |
-
-## Artifact Storage
-
-Git retains hard-to-reproduce LLM results, manual corrections, and reviewed OCR
-inputs, including selected data under `output/`. Known rebuildable images,
-geometry, reports, and sequence streams are selectively ignored. The complete
-artifact tree is also mirrored to Google Drive under
-`.git-data/manichaean-analysis/`. See [the storage policy](docs/artifact_storage.md)
-for retention rules, rebuild sources, and recovery commands. Before pushing, run
-`python scripts/check_git_artifact_sizes.py` to check every unpublished commit
-against GitHub's file-size limit.
-
-## Why Manichaeism?
-
-Mani (216–274 CE) explicitly synthesized Zoroaster, Buddha, and Jesus — claiming to complete their "partial truths" in a universal religion. The Manichaean tradition is the **only historical religion to have been officially adopted by the Uyghur Khaganate** (762/763 CE), placing its scriptures physically in the cave libraries of "Great Tartary" — the Turfan/Turpan region that Swedenborg described as preserving the Ancient Word.
-
-The Manichaean Psalm Book — a liturgical collection including the Psalms of Thomas — converges with Swedenborg's *Spiritual Diary* Entry 6077, where spirits from "Lesser Tartary" possess a "Divine Book" identified as "the Psalms of David." The German Turfan expeditions (1902–1914) recovered thousands of Manichaean manuscript fragments from exactly these caves.
-
-This is not coincidence. This is the natural degree expressing the spiritual degree. The correspondential lens is applied because it organizes the data better than alternatives.
+The Coptic transcription pipeline that once sat next to this one (v2) is archived in
+[`archive/kephalaia_v2/`](../archive/kephalaia_v2/README.md); the Coptic text is now read page by page in the
+[reading project](KEPHALAIA_READING_LEDGER.md).
 
 ---
 
@@ -116,11 +99,18 @@ The pipeline has nine stages (0–8). Each stage is a separate script. The outpu
                     │   missed layers, etc.)         │
                     └───────────┬───────────────────┘
                                 │
-                         stage_7_correct.py
+                         stage_7_lexicon.py
                                 │
                     ┌───────────▼──────────────────────────────────────────────┐
-                    │  output/projects/<name>/corrected/chapters/ch_NNN.json   │
-                    │  (final corrected reconstructions + spiritual readings)   │
+                    │  output/projects/<name>/correspondence_lexicon.json      │
+                    │  (one harmonized natural↔spiritual lexicon, whole corpus)│
+                    └───────────┬──────────────────────────────────────────────┘
+                                │
+                         stage_8_compose.py
+                                │
+                    ┌───────────▼──────────────────────────────────────────────┐
+                    │  output/projects/<name>/book_structure.json              │
+                    │  (the book's structure; drives the PDF generators)        │
                     └──────────────────────────────────────────────────────────┘
 ```
 
@@ -133,12 +123,18 @@ output/
     └── kephalaia/
         ├── cleaned/chapters/           # Stage 1: LLM clean (per chapter JSON)
         ├── corpus_metadata.json        # Stage 2: corpus-wide metadata
+        ├── analysis/                   # Stage 3: text-critical analysis (git-ignored, rebuildable)
         ├── core/chapters/              # Stage 4: core extraction (per chapter JSON)
         ├── restored/chapters/          # Stage 5: restoration + spiritual reading
         ├── corpus_review.json          # Stage 6: corpus-wide review findings
-        ├── corrected/chapters/         # Stage 7: corrected final output
-        └── analysis/                   # Stage 3: text-critical analysis outputs
+        ├── correspondence_lexicon.json # Stage 7: harmonized correspondence lexicon
+        └── book_structure.json         # Stage 8: book structure
 ```
+
+The English edition (v1.0) and its correction pass (v1.1) are generated from `core/`, `restored/`,
+`book_structure.json` and `correspondence_lexicon.json` by
+[`generate_book_pdf.py`](../scripts/tools/generate_book_pdf.py) and
+[`generate_book_v11_pdf.py`](../scripts/tools/generate_book_v11_pdf.py).
 
 ---
 
@@ -150,7 +146,7 @@ output/
 Converts OCR output into readable markdown. This is mechanical — no LLM involved, just structural cleanup of the machine-read text.
 
 ```bash
-python scripts/stage_0_ingest.py
+python scripts/projects/kephalaia/stage_0_ingest.py
 ```
 
 ### Stage 1: Cleaning (`projects/<name>/stage_1_clean.py`)
@@ -175,7 +171,7 @@ Each cleaned chapter JSON contains:
 **Critical**: The `teaching_text` is the *complete* translated text — all temporal layers (substrate, frame, pastoral, overlay) are present. Nothing has been classified or removed at this stage. Physical lacunae remain as they appear in Gardner's translation (`[ ... ]`).
 
 ```bash
-cd scripts && python projects/kephalaia/stage_1_clean.py
+python scripts/projects/kephalaia/stage_1_clean.py
 ```
 
 ### Stage 2: Metadata Discovery (`stage_2_discover.py`)
@@ -202,7 +198,7 @@ This is the critical bridge between the raw text and automated extraction. The e
 **Why it must read the cleaned data**: This script was initially written to read from the *core extraction output* (Stage 4 output). That was a circular dependency — the metadata meant to drive extraction was derived from already-extracted data. The script now correctly reads from Stage 1 output, ensuring the metadata reflects the raw text before any classification.
 
 ```bash
-cd scripts && python stage_2_discover.py --project kephalaia [--dry-run] [--debug]
+python scripts/projects/kephalaia/stage_2_discover.py --project kephalaia [--dry-run] [--debug]
 ```
 
 ### Stage 3: Text-Critical Scoring (`stage_3_score.py`)
@@ -221,7 +217,7 @@ This stage runs the text-critical machinery locally — no API calls needed:
 The output is consumed by `stage_4_extract.py`, which formats the analysis into the Claude prompt.
 
 ```bash
-cd scripts && python stage_3_score.py --project kephalaia [--chapter 42] [--dry-run]
+python scripts/projects/kephalaia/stage_3_score.py --project kephalaia [--chapter 42] [--dry-run]
 ```
 
 ### Stage 4: Core Extraction (`stage_4_extract.py`)
@@ -249,8 +245,8 @@ This is the textual-critical heart of the pipeline. For each chapter:
 **What introductory questions are**: The core Persian text often started with cosmological questions — these are substantive framing that sets up the teaching, not mere editorial apparatus. Questions like "Tell us about the five realms" are CORE because they reflect the pedagogical structure of the original teaching. Questions like "We beseech you, our master, enlightener" are FRAME because they reflect the compiling community's hagiographic conventions.
 
 ```bash
-cd scripts && python stage_4_extract.py --project kephalaia [--chapter 42] [--dry-run]
-cd scripts && python stage_4_extract.py --project kephalaia --assemble  # assembly only
+python scripts/projects/kephalaia/stage_4_extract.py --project kephalaia [--chapter 42] [--dry-run]
+python scripts/projects/kephalaia/stage_4_extract.py --project kephalaia --assemble  # assembly only
 ```
 
 ### Stage 5: Restoration (`stage_5_restore.py`)
@@ -292,8 +288,8 @@ The output for each chapter includes:
 | `[GAP-N: REVIEW word]` | Editorial review | Editor's guess — confirm or improve through correspondential lens |
 
 ```bash
-cd scripts && python stage_5_restore.py --project kephalaia [--chapter 42]
-cd scripts && python stage_5_restore.py --project kephalaia --assemble  # assembly only
+python scripts/projects/kephalaia/stage_5_restore.py --project kephalaia [--chapter 42]
+python scripts/projects/kephalaia/stage_5_restore.py --project kephalaia --assemble  # assembly only
 ```
 
 ### Stage 6: Corpus Review (`stage_6_review.py`)
@@ -321,45 +317,36 @@ This stage feeds the *entire* corpus — core text interleaved with spiritual re
 Each finding includes severity (critical/significant/minor), specific `§` references, the current reading, the proposed correction, and reasoning.
 
 ```bash
-cd scripts && python stage_6_review.py --project kephalaia [--dry-run] [--debug]
+python scripts/projects/kephalaia/stage_6_review.py --project kephalaia [--dry-run] [--debug]
 ```
 
-### Stage 7: Apply Corrections (`stage_7_correct.py`)
+### Stage 7: Correspondence Lexicon (`stage_7_lexicon.py`)
 
-**Input**: `corpus_review.json` + `restored/chapters/ch_NNN.json`
-**Output**: `corrected/chapters/ch_NNN.json`
+**Input**: all core chapters + their spiritual readings (`core/` and `restored/`, interleaved as one continuous flow)
+**Output**: `correspondence_lexicon.json`
 
-**Model**: Claude Opus 4.6 (per-chapter, for affected chapters only)
+**Model**: Claude Opus 4.6 (single-turn, full corpus in context)
 
-The final stage applies corpus-wide corrections to individual chapters. For each chapter that has applicable findings from the review:
+Spiritual readings were produced chapter by chapter in Stage 5, so the same natural term may have been rendered slightly differently in different chapters. This stage reads *all* readings together and determines the most consistent spiritual meaning for each natural term across the corpus. The result is one structured lexicon: each entry maps a natural term to its spiritual correspondence, with evidence from specific passages, notes on variant readings, and a confidence level.
 
-1. The chapter's three data layers (reconstructions, fills, spiritual reading) are sent to Claude along with the applicable corrections
-2. Claude rewrites all three layers to incorporate the fixes:
-   - **Reconstructions** (primary): Corrected gap fills, harmonized terminology
-   - **Fills**: Updated individual fill decisions where a fill introduced wrong terminology
-   - **Spiritual reading** (secondary): Updated correspondential translation for consistency
-3. No editorial notes, annotations, or bracketed explanations are added — the corrections are applied silently
-
-Only "actionable" finding categories are applied: mistranslation, inconsistency, opposite_sense_error, untranslated_natural, missed_pre_manichaean. Cross-passage observations and narrative breaks inform understanding but don't modify text.
-
-The corrected files are written to a separate `corrected/chapters/` directory, preserving the Stage 5 output untouched.
+The review findings of Stage 6 are not applied to the chapters automatically. An earlier design that rewrote the chapters from the findings (`stage_7_correct.py`, output `corrected/chapters/`) was dropped; its remains are in [`archive/v1_legacy/`](../archive/v1_legacy/README.md).
 
 ```bash
-cd scripts && python stage_7_correct.py --project kephalaia [--chapter 42] [--dry-run]
+python scripts/projects/kephalaia/stage_7_lexicon.py --project kephalaia [--dry-run] [--debug]
 ```
 
 ---
 
 ## Stage 8: Composition and Assembly
 
-After the seven-stage extraction/correction pipeline (Stages 0–7), composition operates on the final output:
+After the extraction, restoration, review and lexicon stages (Stages 0–7), composition operates on the final output:
 
 ### Structure Composition (`stage_8_compose.py`)
 
-Reads the complete corrected corpus and determines the book’s *true* structure — the natural divisions, teaching sequences, and chapter groupings that the editorial compilation obscured. Outputs `book_structure.json`.
+Reads the complete core text and spiritual readings and determines the book’s *true* structure — the natural divisions, teaching sequences, and chapter groupings that the editorial compilation obscured. Outputs `book_structure.json`.
 
 ```bash
-cd scripts && python stage_8_compose.py --project kephalaia [--dry-run]
+python scripts/projects/kephalaia/stage_8_compose.py --project kephalaia [--dry-run]
 ```
 
 ### Assembly
@@ -382,7 +369,7 @@ A single pass cannot simultaneously attend to paragraph-level extraction AND cor
 
 ### Why metadata-driven extraction?
 
-The original extraction pipeline (GPT-5.2 based, now `extract_core_gpt52.py`) used hardcoded word lists — manually curated dictionaries of "frame markers", "pastoral markers", etc. This approach had three problems:
+The original extraction pipeline (GPT-5.2 based; its script is no longer in the repository) used hardcoded word lists — manually curated dictionaries of "frame markers", "pastoral markers", etc. This approach had three problems:
 
 1. **Incomplete**: The lists missed terms that signal layers but weren't noticed by the human curator
 2. **Biased**: The lists reflected the curator's existing reading, not the text's own signals
@@ -406,193 +393,12 @@ The pipeline is designed to process multiple books, each with its own configurat
 
 | Project | Book | Status |
 |---|---|---|
-| `kephalaia` | Kephalaia of the Teacher (123 chapters) | Core extraction + restoration complete |
-| `shabuhragan` | Šābuhragān (11 sections) | Core extraction complete |
+| `kephalaia` | Kephalaia of the Teacher (123 chapters) | Stages 0–8 run; the source of v1.0 and v1.1 |
+| `shabuhragan` | Šābuhragān (11 sections) | Stage 1 only: the cleaned text is tracked; the later stages were never run |
 
-Each project is configured in `scripts/projects/<name>/config.yaml` and has its own clean script in `scripts/projects/<name>/stage_1_clean.py`.
-
-```bash
-# Process a specific project
-python scripts/stage_4_extract.py --project kephalaia
-python scripts/stage_4_extract.py --project shabuhragan
-```
-
-## Repository Structure
-
-```
-manichaean-analysis/
-├── CLAUDE.md                        # Editorial instructions
-├── data/                            # Source PDFs + OCR JSON
-├── output/
-│   ├── texts/                      # Stage 0: raw markdown
-│   ├── kephalaia_pages/            # Coptic page images (JPEG, from PDF)
-│   ├── kephalaia_coptic/           # Coptic transcription output (pass1, pass2, JSON)
-│   └── projects/
-│       ├── kephalaia/
-│       │   ├── cleaned/chapters/   # Stage 1: cleaned JSONs
-│       │   ├── corpus_metadata.json # Stage 2: text-critical metadata
-│       │   ├── core/chapters/      # Stage 4: extracted core
-│       │   ├── restored/    # Stage 5: restored + spiritual reading
-│       │   ├── corpus_review.json  # Stage 6: review findings
-│       │   ├── corrected/chapters/ # Stage 7: corrected output
-│       │   └── analysis/           # Stage 3: text-critical analysis
-│       └── shabuhragan/
-│           └── ...
-├── scripts/
-│   ├── stage_0_ingest.py           # Stage 0: OCR → markdown
-│   ├── stage_2_discover.py          # Stage 2: corpus metadata
-│   ├── stage_3_score.py             # Stage 3: text-critical analysis (no LLM)
-│   ├── stage_4_extract.py           # Stage 4: core extraction (Claude)
-│   ├── extract_core_gpt52.py       # (legacy GPT-5.2 extraction, unused)
-│   ├── stage_5_restore.py           # Stage 5: restoration + spiritual reading
-│   ├── stage_6_review.py            # Stage 6: corpus-wide review
-│   ├── stage_7_correct.py           # Stage 7: apply corrections
-│   ├── stage_8_compose.py           # Stage 8: structural composition
-│   ├── extract_kephalaia_pages.py  # Coptic page extraction (PDF → JPEG)
-│   ├── transcribe_coptic.py        # Coptic transcription v1 (single-pass)
-│   ├── transcribe_coptic_v2.py     # Coptic transcription v2 (two-pass pipeline)
-│   ├── project_config.py           # Project configuration system
-│   ├── projects/
-│   │   ├── kephalaia/
-│   │   │   ├── config.yaml
-│   │   │   └── stage_1_clean.py     # Stage 1: Kephalaia-specific cleaning
-│   │   └── shabuhragan/
-│   │       ├── config.yaml
-│   │       └── stage_1_clean.py
-│   └── tools/
-│       └── corpus_base.py          # Shared base class for corpus-level analysis
-├── findings/                        # Correspondential findings (YAML)
-├── docs/
-│   └── COPTIC_TRANSCRIPTION.md     # Coptic pipeline technical documentation
-├── cache/                           # Build cache
-├── secrets/                         # API credentials (gitignored)
-│   └── azure_openai.env            # Azure OpenAI + Anthropic credentials
-└── environment.yml                  # Conda environment (manichaean)
-```
-
-## Setup
+Each project is configured in `scripts/projects/<name>/config.yaml` and has its own clean script in `scripts/projects/<name>/stage_1_clean.py`. Stages 2–8 live in `scripts/projects/kephalaia/` and take `--project <name>`; stage 0 converts every `data/*.pdf.json` at once.
 
 ```bash
-conda env create -f environment.yml
-conda activate manichaean
+# Process a specific project (from the repository root)
+python scripts/projects/kephalaia/stage_4_extract.py --project kephalaia
 ```
-
-### Credentials
-
-Create `secrets/azure_openai.env`:
-```env
-# Azure OpenAI (GPT-5.2, used in Stage 1 cleaning)
-AZURE_OPENAI_ENDPOINT=https://your-resource.openai.azure.com
-AZURE_OPENAI_API_KEY=your-key
-AZURE_OPENAI_DEPLOYMENT=gpt-52
-
-# Anthropic via Azure AI Foundry (Claude Opus 4.6, used in Stages 2–8)
-ANTHROPIC_ENDPOINT=https://your-foundry-endpoint
-ANTHROPIC_API_KEY=your-key
-ANTHROPIC_DEPLOYMENT=claude-opus-4-6
-```
-
-## Scraping (gnosis.org texts)
-
-In addition to the OCR pipeline for the Kephalaia/Šābuhragān, the repo includes a scraper for Manichaean texts on gnosis.org:
-
-```bash
-python scripts/scrape_gnosis.py
-python scripts/scrape_gnosis.py --category parthian_hymns
-python scripts/scrape_gnosis.py --list-categories
-python scripts/scrape_gnosis.py --dry-run
-```
-
----
-
-## Coptic Transcription Pipeline
-
-In addition to Gardner's English translation (which feeds the main analysis pipeline), the repo includes an end-to-end pipeline for transcribing the **original Coptic text** from the Polotsky/Böhlig 1940 critical edition PDF.
-
-**Source**: `data/Kephalaia -- Mani...Stuttgart.pdf` (522 PDF pages, ~235 Coptic pages at odd indices 49-517)
-
-### Why the Coptic
-
-The English translation is a lossy projection. The Coptic preserves what English cannot show: morphological structure, Lycopolitan dialect forms, grammatical particles, prefix/suffix constructions, and the exact Greek loanwords that signal the teaching's transmission path. The Coptic is the evidence; the English is commentary on the evidence.
-
-### Architecture: Two-Pass OCR
-
-The pipeline uses Claude Opus 4.6 vision to transcribe printed Coptic, with a two-pass architecture that prevents confirmation bias while maximizing accuracy:
-
-```
-PDF page ──→ JPEG extraction ──→ Pass 1 (blind) ──→ Pass 2 (validated) ──→ final text
-                                      │                     ▲
-                                      │                     │
-                                      │         English translation
-                                      │         (auto-extracted from Gardner)
-                                      │                     │
-                                      └─────────────────────┘
-```
-
-**Pass 1 — Blind Extraction**: The page image is sent to Claude with full Coptic philological expertise (Lycopolitan dialect awareness, Unicode letter guidance, editorial mark preservation) but **no English translation**. This prevents the model from reading what it expects to see rather than what is actually printed.
-
-**Pass 2 — English-Guided Validation**: The same page image is sent again along with the Pass 1 output and the corresponding English translation (auto-extracted from Gardner). The English serves as a "red thread" — it tells the model what each line *means*, so it can identify character-level errors in the Coptic. Where the English says "apostle," the model checks that ⲁⲡⲟⲥⲧⲟⲗⲟⲥ is spelled correctly. Where it says "flesh," it verifies ⲥⲁⲣⲝ has the right ⲝ. But the English is the guide, not the goal — Coptic morphology, dialect forms, and grammatical constructions that have no English equivalent are preserved exactly.
-
-### Auto-English Extraction
-
-Gardner's translation contains inline `(N)` page markers for all 235 Coptic pages (10-244). The pipeline automatically extracts the corresponding English section for each page using regex matching — no manual alignment needed. This means the pipeline can run at full scale with `--pages all`.
-
-### Usage
-
-```bash
-# Activate the environment:
-conda activate nhl
-
-# Single page (extracts from PDF, auto-selects English):
-python scripts/transcribe_coptic_v2.py --pages 12
-
-# Page range:
-python scripts/transcribe_coptic_v2.py --pages 10-20
-
-# All 235 Coptic pages:
-python scripts/transcribe_coptic_v2.py --pages all
-
-# Resume interrupted batch (skips completed pages):
-python scripts/transcribe_coptic_v2.py --pages all --skip-existing
-
-# Reuse pass1 output (e.g. after prompt refinement):
-python scripts/transcribe_coptic_v2.py --pages 12 --reuse-pass1
-
-# From pre-extracted image (backward compat):
-python scripts/transcribe_coptic_v2.py --image output/kephalaia_pages/keph_p012.jpg
-```
-
-### Output
-
-Per page, the pipeline produces:
-
-| File | Content |
-|---|---|
-| `keph_pNNN_pass1.txt` | Pass 1 blind extraction (Coptic Unicode text) |
-| `keph_pNNN_pass2.txt` | Pass 2 corrected transcription (final result) |
-| `keph_pNNN_twopass.json` | Combined JSON with both passes, metadata, English text, token counts |
-
-All output goes to `output/kephalaia_coptic/`. Page images are cached in `output/kephalaia_pages/`.
-
-### Performance
-
-Per page: ~75s Pass 1 + ~45s Pass 2 = ~2 minutes total. Full corpus (~235 pages): ~8 hours.
-
-Pass 2 typically corrects 30-40% of lines, fixing proper names (ⲁⲇⲁⲙ, ⲥⲏⲑⲏⲗ, ⲃⲟⲩⲇⲇⲁⲥ, ⲍⲁⲣⲁⲑⲟⲩⲥⲧⲣⲁ), Greek loanwords (ⲥⲁⲣⲝ, ⲁⲡⲟⲥⲧⲟⲗⲟⲥ, ⲥⲁⲧⲁⲛⲁⲥ), and visually ambiguous letterforms.
-
-### Known Limitations
-
-- **Lycopolitan letter**: The dialect-specific letter (resembling a numeral 6) is still rendered inconsistently across pages. The model has no stable Unicode target for it.
-- **Supralinear strokes**: Combining overline (U+0305) placement is sometimes missed or inconsistent.
-- **No ground truth**: Without a published digital Coptic text, accuracy can only be validated against the image + English translation.
-
-See [docs/COPTIC_TRANSCRIPTION.md](docs/COPTIC_TRANSCRIPTION.md) for detailed technical documentation.
-
-## Companion Repositories
-
-| Repository | Purpose |
-|---|---|
-| [literary-compilation](https://github.com/kayna-of-light/literary-compilation) | The Divine Bricolage framework — knowledge graph, source documents |
-| [structured-data-analysis](https://github.com/kayna-of-light/structured-data-analysis) | Empirical data analysis — NDE, past-life memory, MallWorld |
-| [nag-hammadi-analysis](https://github.com/kayna-of-light/nag-hammadi-analysis) | NHL correspondential reading project |
-| [proto-luke-reconstruction](https://github.com/kayna-of-light/proto-luke-reconstruction) | Proto-Luke reconstruction — the Jamesian Protograph |
