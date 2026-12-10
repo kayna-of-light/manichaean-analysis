@@ -492,7 +492,9 @@ def lines_of(atoms: list[Atom]) -> dict[int, list[Atom]]:
     """Body lines only: page furniture and marginal chapter numbers are kept out."""
     by: dict[int, list[Atom]] = {}
     for a in atoms:
-        if a.line is not None and a.kind not in ("lb", "milestone") and a.role in ("text", "kephalaion-number",
-                                                                                     "kephalaion-title"):
+        if a.kind == "lb" and a.line is not None:
+            by.setdefault(a.line, [])
+        elif a.line is not None and a.kind != "milestone" and a.role in ("text", "kephalaion-number",
+                                                                          "kephalaion-title"):
             by.setdefault(a.line, []).append(a)
     return by
