@@ -10,11 +10,13 @@ Uses the same patterns as the structured-data-analysis shared scrapers
 (retry logic, rate limiting, clean text extraction).
 
 Usage:
-    python scripts/scrape_gnosis.py                      # Scrape all
-    python scripts/scrape_gnosis.py --category parables   # One category
-    python scripts/scrape_gnosis.py --list-categories     # Show categories
-    python scripts/scrape_gnosis.py --dry-run             # Preview only
-    python scripts/scrape_gnosis.py --delay 1.5           # Custom delay
+    python scripts/tools/scrape_gnosis.py                      # Scrape all
+    python scripts/tools/scrape_gnosis.py --category parables   # One category
+    python scripts/tools/scrape_gnosis.py --list-categories     # Show categories
+    python scripts/tools/scrape_gnosis.py --dry-run             # Preview only
+    python scripts/tools/scrape_gnosis.py --delay 1.5           # Custom delay
+
+Output goes to archive/gnosis_org_scrapes/<category>/<slug>.md (plus index.json).
 """
 from __future__ import annotations
 
@@ -35,9 +37,9 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 # ── Paths ───────────────────────────────────────────────────────────────────
 SCRIPT_DIR = Path(__file__).resolve().parent
-PROJECT_ROOT = SCRIPT_DIR.parent
-OUTPUT_DIR = PROJECT_ROOT / "output" / "texts"
-INDEX_PATH = PROJECT_ROOT / "output" / "index.json"
+PROJECT_ROOT = SCRIPT_DIR.parents[1]
+OUTPUT_DIR = PROJECT_ROOT / "archive" / "gnosis_org_scrapes"
+INDEX_PATH = OUTPUT_DIR / "index.json"
 
 # ── Configuration ───────────────────────────────────────────────────────────
 INDEX_URL = "http://www.gnosis.org/library/manis.htm"
