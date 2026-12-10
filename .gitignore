@@ -39,39 +39,13 @@ data/*.pdf
 /data/kephalaia/scans/*.jpg
 /output/projects/kephalaia_reading/
 
-# OCR previews, montages, and crops (not geometry/label JSON beside them).
-/output/projects/kephalaia_ocr/**/*.png
-/output/projects/kephalaia_ocr/pages/*.jpg
-/output/projects/kephalaia_ocr/pages_base_split*/*.jpg
-/output/projects/kephalaia_ocr/*.log
-
-# Rebuilt from saved transcriptions, cluster mappings, and manual overrides.
-/output/projects/kephalaia_ocr/contextual_review/*/line_sequences.jsonl
-/output/projects/kephalaia_ocr/contextual_review/*/missing_assignments.json
-/output/projects/kephalaia_ocr/contextual_review/*/review_cluster_context.json
-/output/projects/kephalaia_ocr/contextual_review/*/review_cluster_context.md
-/output/projects/kephalaia_ocr/contextual_review/*/review_cluster_decision_table.md
-/output/projects/kephalaia_ocr/llm_witness/*/composite_line_sequences.jsonl
-/output/projects/kephalaia_ocr/llm_witness/*/review_llm_witness.json
-/output/projects/kephalaia_ocr/llm_witness/*/review_llm_witness.md
-/output/projects/kephalaia_ocr/llm_witness/*/summary.json
-/output/projects/kephalaia_ocr/llm_witness/*/resolver_recommendations.json
-/output/projects/kephalaia_ocr/llm_witness/*/resolver_recommendations.md
-/output/projects/kephalaia_ocr/llm_witness/*/mark_witness.md
-
-# v2 image/geometry builders; summaries and crop metadata remain trackable.
-/output/projects/kephalaia_ocr_v2/pages_cropped/*.jpg
-/output/projects/kephalaia_ocr_v2/line_body_split/common/*.jpg
-/output/projects/kephalaia_ocr_v2/line_body_split/line_numbers/*.jpg
-/output/projects/kephalaia_ocr_v2/line_body_split/text_body/*.jpg
-/output/projects/kephalaia_ocr_v2/line_body_split/reviews/*.jpg
-/output/projects/kephalaia_ocr_v2/line_body_split/reviews/*.png
-/output/projects/kephalaia_ocr_v2/body_geometry/pages/*.json
-/output/projects/kephalaia_ocr_v2/body_geometry/masks/*.png
-/output/projects/kephalaia_ocr_v2/body_geometry/reviews/*.jpg
-/output/projects/kephalaia_ocr_v2/body_geometry/reviews/*.png
-
-# Manual reviewer local state (SQLite db, backups, exports)
-manual_reviewer/data/
-manual_reviewer/.next/
-manual_reviewer/node_modules/
+# Removed OCR pipeline and Manual Reviewer site (see archive/README.md). Only local
+# leftovers can still exist under these paths; the work itself lives in git tag
+# pre-restructure-2026-12-10.
+/output/projects/kephalaia_ocr/
+/output/projects/kephalaia_ocr_v2/
+/output/projects/kephalaia_manual_reviewer/
+/manual_reviewer/
+/scripts/projects/kephalaia_ocr/
+/scripts/projects/kephalaia_ocr_v2/
+/scripts/projects/manual_reviewer_ingest/

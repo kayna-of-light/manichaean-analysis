@@ -16,7 +16,6 @@ Default local sources:
 ```text
 output/
 data/
-manual_reviewer/data/
 ```
 
 Default Drive target:
@@ -55,13 +54,12 @@ Mirror only one source:
 ```powershell
 conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --source output --retries 12
 conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --source data --retries 12
-conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --source manual_reviewer/data --retries 12
 ```
 
 Inspect or preview:
 
 ```powershell
-conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --status --source manual_reviewer/data --retries 12
+conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --status --source data --retries 12
 conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --dry-run --limit 10 --retries 12
 ```
 
@@ -81,12 +79,6 @@ Only prune local extras during restore when explicitly requested:
 
 ```powershell
 conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --restore --prune-local --retries 12
-```
-
-Optional frequent Manual Reviewer state backup. This is not a replacement for the full mirror:
-
-```powershell
-conda run --no-capture-output -n literary-compilation python scripts/sync_artifacts_to_drive.py --manual-reviewer-db --retries 12
 ```
 
 ## Notes

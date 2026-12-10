@@ -3,11 +3,10 @@
 
 This is intended for large generated folders and source-data mirrors that need
 Drive preservation in addition to Git. By default it mirrors this repository's
-``output/``, ``data/``, and ``manual_reviewer/data/`` trees into:
+``output/`` and ``data/`` trees into:
 
     My Drive/.git-data/manichaean-analysis/output/
     My Drive/.git-data/manichaean-analysis/data/
-    My Drive/.git-data/manichaean-analysis/manual_reviewer/data/
 
 Normal sync is a true mirror: it creates and updates changed files, skips
 unchanged files, and deletes remote files that no longer exist locally after an
@@ -18,11 +17,6 @@ Mirror mode caches Drive folder IDs under ``temp/gdrive_mirror_cache/`` and uses
 bounded parallel workers for per-file checksum/upload work. The local cache and
 archive cache directories are excluded from file discovery so they are not
 mirrored back into Drive.
-
-For frequent Manual Reviewer preservation, use ``--manual-reviewer-db``. That
-creates a consistent SQLite backup snapshot of ``manual_reviewer/data/reviewer.db``
-and uploads only that database file, skipping static ingest artifacts and SQLite
-runtime sidecar files.
 """
 
 from __future__ import annotations
@@ -32,7 +26,6 @@ import hashlib
 import json
 import os
 import mimetypes
-import sqlite3
 import tarfile
 import threading
 import time
@@ -46,7 +39,6 @@ REPO_ROOT = SCRIPT_DIR.parent
 DEFAULT_SOURCE_SPECS = (
     (REPO_ROOT / "output", "output"),
     (REPO_ROOT / "data", "data"),
-    (REPO_ROOT / "manual_reviewer" / "data", "manual_reviewer/data"),
 )
 DEFAULT_REPO_FOLDER_NAME = "manichaean-analysis"
 ARCHIVE_CACHE_DIR = REPO_ROOT / "temp" / "gdrive_archives"
@@ -1149,64 +1141,6 @@ def upload_single_artifact(
     print(f"{action}: {local_file.name}")
 
 
-def create_sqlite_snapshot(source_db: Path, snapshot_db: Path) -> Path:
-    _safe_mkdir(snapshot_db.parent)
-    snapshot_db.unlink(missing_ok=True)
-    source_uri = f"file:{source_db.as_posix()}?mode=ro"
-    source_conn = sqlite3.connect(source_uri, uri=True, timeout=30)
-    try:
-        dest_conn = sqlite3.connect(snapshot_db)
-        try:
-            source_conn.backup(dest_conn)
-        finally:
-            dest_conn.close()
-    finally:
-        source_conn.close()
-    return snapshot_db
-
-
-def upload_manual_reviewer_db(
-    *,
-    drive_root_id: str,
-    drive_root_name: str,
-    repo_folder_name: str,
-    remote_subfolder: str,
-    oauth_client: Path,
-    oauth_token: Path,
-    dry_run: bool,
-    retries: int,
-) -> None:
-    source_db = REPO_ROOT / "manual_reviewer" / "data" / "reviewer.db"
-    wal_file = source_db.with_name("reviewer.db-wal")
-    shm_file = source_db.with_name("reviewer.db-shm")
-    if not source_db.exists():
-        raise SystemExit(f"Manual Reviewer database not found: {source_db}")
-    if not oauth_client.exists():
-        raise SystemExit(f"OAuth client JSON not found: {oauth_client}")
-
-    snapshot_db = ARCHIVE_CACHE_DIR / "manual_reviewer_db" / "reviewer.db"
-    upload_source = source_db if dry_run else create_sqlite_snapshot(source_db, snapshot_db)
-
-    print(f"Database: {source_db}")
-    print(f"Database bytes: {human_size(source_db.stat().st_size)}")
-    if wal_file.exists():
-        print(f"WAL bytes: {human_size(wal_file.stat().st_size)}")
-    if shm_file.exists():
-        print(f"SHM bytes: {human_size(shm_file.stat().st_size)}")
-    print(f"Snapshot: {upload_source}")
-    print(f"Snapshot bytes: {human_size(upload_source.stat().st_size)}")
-    print(f"Drive path: {drive_root_name}/{repo_folder_name}/{remote_subfolder}/reviewer.db")
-    print(f"Mode: {'dry-run db snapshot upload' if dry_run else 'db snapshot upload'}")
-
-    service = _drive_service(oauth_client, oauth_token)
-    mirror = DriveMirror(service, dry_run=dry_run, retries=retries)
-    root_id = mirror.ensure_folder(drive_root_id, drive_root_name)
-    repo_id = mirror.ensure_folder(root_id, repo_folder_name)
-    folder_id = ensure_remote_folder_path(mirror, repo_id, remote_subfolder)
-    action = mirror.upload_file(folder_id, upload_source, "reviewer.db")
-    print(f"{action}: reviewer.db")
-
-
 def restore_archive_from_drive(
     *,
     archive_name: str,
@@ -1292,12 +1226,7 @@ def main() -> None:
         "--source",
         action="append",
         default=None,
-        help="Local folder to mirror. Can be repeated. Defaults to output/, data/, and manual_reviewer/data/.",
-    )
-    parser.add_argument(
-        "--manual-reviewer-db",
-        action="store_true",
-        help="Upload a consistent snapshot of manual_reviewer/data/reviewer.db only.",
+        help="Local folder to mirror. Can be repeated. Defaults to output/ and data/.",
     )
     parser.add_argument("--archive", default=None, help="Upload a single archive file instead of mirroring a folder")
     parser.add_argument("--status", action="store_true", help="Compare local files to the Drive mirror without changing anything")
@@ -1335,15 +1264,15 @@ def main() -> None:
 
     selected_modes = sum(
         bool(value)
-        for value in (args.archive, args.manual_reviewer_db, args.status, args.restore, args.restore_archive, args.verify_archive)
+        for value in (args.archive, args.status, args.restore, args.restore_archive, args.verify_archive)
     )
     if selected_modes > 1:
-        raise SystemExit("Use only one of --archive, --manual-reviewer-db, --status, --restore, --restore-archive, or --verify-archive")
-    if args.limit is not None and (args.manual_reviewer_db or args.status or args.restore or args.restore_archive or args.verify_archive):
+        raise SystemExit("Use only one of --archive, --status, --restore, --restore-archive, or --verify-archive")
+    if args.limit is not None and (args.status or args.restore or args.restore_archive or args.verify_archive):
         raise SystemExit("--limit is only supported for upload/mirror sync")
 
     source_specs: list[tuple[Path, str]] = []
-    if not args.archive and not args.manual_reviewer_db and not args.restore_archive and not args.verify_archive:
+    if not args.archive and not args.restore_archive and not args.verify_archive:
         if args.source:
             source_specs = [
                 (Path(source).resolve(), args.remote_subfolder or default_remote_subfolder(Path(source).resolve()))
@@ -1378,17 +1307,6 @@ def main() -> None:
                 drive_root_name=args.drive_root_name,
                 repo_folder_name=args.repo_folder_name,
                 remote_subfolder=args.remote_subfolder or "archives",
-                oauth_client=Path(args.oauth_client),
-                oauth_token=Path(args.oauth_token),
-                dry_run=args.dry_run,
-                retries=args.retries,
-            )
-        elif args.manual_reviewer_db:
-            upload_manual_reviewer_db(
-                drive_root_id=args.drive_root_id,
-                drive_root_name=args.drive_root_name,
-                repo_folder_name=args.repo_folder_name,
-                remote_subfolder=args.remote_subfolder or "manual_reviewer/data",
                 oauth_client=Path(args.oauth_client),
                 oauth_token=Path(args.oauth_token),
                 dry_run=args.dry_run,
