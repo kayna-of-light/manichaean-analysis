@@ -17,7 +17,7 @@ the results more stable (separate commit, logged in ledger §6).
 
 | What | Where |
 |---|---|
-| Page images (edition pp. 10–291) | `data/kephalaia/scans/keph_pNNN.jpg` (1553×2258, git-ignored). If missing, download the same file names from the Google Drive folder https://drive.google.com/drive/folders/1OIO3H2-nzmgHsSnNAEXyrDRmsL7BaEwi into that directory |
+| Page images (edition pp. 10–291) | `data/kephalaia/scans/keph_pNNN.jpg` (git-ignored; pp. 10–244 are 1553×2258, the second-volume scans from `keph_p244_cont` and pp. 245–291 are 1700×2200 and need tool changes first, see ledger §2). If missing, download the same file names from the Google Drive folder https://drive.google.com/drive/folders/1OIO3H2-nzmgHsSnNAEXyrDRmsL7BaEwi into that directory |
 | Tools | `scripts/projects/kephalaia_reading/` (`model.py` is shared by all of them) |
 | Drafts, crops (working files) | `temp/kephalaia_reading/drafts/keph_pNNN.txt`, `temp/kephalaia_reading/crops/` |
 | **Canonical record** | `data/kephalaia/epidoc/keph_pNNN.xml` (EpiDoc TEI, tracked) |

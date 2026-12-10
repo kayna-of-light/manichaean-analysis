@@ -203,6 +203,15 @@ Next unread page: **177**.
 - **Coordinator review before merge:** p. 171.12's bare-form footnote is provisionally encoded as an implied "Lies" adding ⟨ⲡ⟩; the source could instead report the manuscript form. Keep this residual risk explicit unless the scan and editorial conventions resolve it. Cross-hatching on pp. 157–158 is now encoded as `▨` (`hatching`); page-condition notes state its extents.
 - The new vocabulary variants/ids and tool changes are listed in §4 and §5. All 168 TEI pages validate; 34 integrated review images match their source-worktree copies, and p. 165's review image was regenerated after review. The original scans are present at 1553×2258. Final diff review and the ledger/vocabulary commit are complete; PR review is pending.
 
+- **Second-volume scans (pp. 244 l. 21 onward) need tool work before they are read.** `keph_p244_cont.jpg` and
+  `keph_p245`–`keph_p291` come from the German *Zweite Hälfte* PDF (Böhlig 1966, Lieferung 11/12) and are **1700×2200**, not
+  1553×2258; p. 244 l. 1–20 is on the first-volume scan, l. 21 onward on `keph_p244_cont.jpg`. The tools assume the
+  first-volume geometry: `compile_draft.py` writes `lrx="1553" lry="2258"` into the `<surface>` and uses the column
+  window `X0, X1 = 440, 1430`; `render_print.py` and `review_images.py` crop `Y0, Y1, X0, X1 = 105, 1915, 330, 1480`. Pages 177–243
+  are unaffected. Before p. 244 is read, decide how the continuation scan is referenced in the TEI (one `<graphic>` per
+  scan) and make these values follow the image size (or add a per-volume setting); re-validate all pages afterwards.
+  The ledger's "must open as 1553×2258" check applies to pp. 010–244 only.
+
 - **Audits** with the strict method (§3): 010–017, the pilot pages 049, 159, 183, and 025–048, 050–120 (status "read").
   033 first: 33.20 had two letters the page does not print (ⲉⲧϩⲁⲥϫⲏϥ for ⲉⲧϫⲏϥ, found 2026-11-15). Every audit now
   includes `measure.py joins` and `spaces` (skill step 7a), which the pages before 035 never had.
@@ -854,9 +863,13 @@ Strict method:
   `chromium-<expected>` and `chromium_headless_shell-<expected>` pointing at `/opt/pw-browsers/*-<installed>`
   and export `PLAYWRIGHT_BROWSERS_PATH` to it (expected build is printed by
   `python -c "from playwright.sync_api import sync_playwright as s; p=s().start(); print(p.chromium.executable_path)"`).
+- Page images live in `data/kephalaia/scans/keph_pNNN.jpg` (git-ignored; moved there from
+  `output/projects/kephalaia_v2/coptic/images/` on 2026-12-10, see §6). `model.IMAGES` points at that folder and every
+  `<graphic url>` in `data/kephalaia/epidoc/` was rewritten to it. Earlier entries in this log still mention the old path.
 - Drive: search by exact file name; the folder has duplicates in a subfolder — use the copy whose parent is
   `1OIO3H2-nzmgHsSnNAEXyrDRmsL7BaEwi`. `download_file_content` results are too large for context and are saved
-  to a tool-results file; decode the base64 `content` field from that file. Check 1553×2258.
+  to a tool-results file; decode the base64 `content` field from that file. Check 1553×2258 (pp. 010–244; the
+  second-volume scans are 1700×2200, see §2).
 - `gh` is restricted to search; open PRs with the GitHub MCP tool.
 - 2026-11-15 (second run): the worker process restarted in the middle of p. 044; drafts, images, scratch scripts and
   installed packages survived, and work went on from the draft. Write each line to the draft right after viewing it, so a
@@ -1176,6 +1189,14 @@ Strict method:
 - **2026-12-10 (p. 165 follow-up)** — User review flagged `vac.` at l. 26: the printed line number is empty, but the edition does not print "leer." Removed the
   `vac.` encoding while retaining line 26; updated `model.lines_of` to preserve an explicitly empty numbered line. Regenerated the p. 165 review image and revalidated
   all 168 TEI pages. The three smaller-script lines below the footnotes remain transcribed as bottom apparatus and continue l. 24.
+- **2026-12-10 (repository restructure, branch `cleanup/separate-concerns`)** — No page was read or changed in content. (1) The page scans moved from
+  `output/projects/kephalaia_v2/coptic/images/` to `data/kephalaia/scans/` (283 files, git-ignored; they can be restored from Drive or re-rendered from the source PDFs with the two extractors in `archive/kephalaia_v2/scripts/`, which reproduce the current files pixel for pixel); `model.IMAGES`, the skill's file table, `.gitignore`
+  and the `<graphic url>` of all 168 TEI pages were updated — nothing else in the TEI changed, and all 168 pages validate "ok". **The only change for the scheduled
+  task is step 2: the image is `data/kephalaia/scans/keph_pNNN.jpg`; every other path is unchanged.** (2) The v2 pipeline and everything derived from its Coptic
+  moved to `archive/kephalaia_v2/` (marked unusable as a Coptic source); the OCR pipelines, the Manual Reviewer site and their skills were removed (recoverable from the tag
+  `pre-restructure-2026-12-10`). (3) Found while moving the scans: pp. 245–291 and `keph_p244_cont` are 1700×2200 (second volume) and the reading tools assume 1553×2258 — recorded in §2,
+  not changed. (4) Documentation: the long README text moved to `docs/kephalaia_v1_pipeline.md` and was corrected, the new `README.md` and `data/kephalaia/README.md` describe the
+  separated sub-projects, and the research notes moved to `docs/research/`. The v1.0 and v1.1 PDFs reproduce from the tracked inputs (see `docs/reproducing_editions.md`). No skill, vocabulary or reading-tool changes.
 ---
 
 ## 7. Signs and patterns to study
