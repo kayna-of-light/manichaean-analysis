@@ -422,7 +422,7 @@ Strict method:
    (second dot under ⲩ missed). Neither the 4× sheets nor reconcile show this: the count per line is right, only the place is wrong. Decided: every
    audit (and every new page) pairs the k-th sublinear dot of a line (small blob 3–14 px below the measured baseline, detached from the letter above)
    with the k-th dotted letter of the reading on one contact sheet (crop around the dot, tick under the dot centre, label word/letter) and reads the
-   sheet once; count mismatches are settled in pixels (most are dots joined to a descender, a parenthesis tail or a dot run).
+   sheet once; count mismatches are settled in pixels (most are dots joined to a descender, a parenthesis tail or a dot run). Tool: `dotsheet.py NNN` (skill step 7b).
 57. **Letters added from the expected spelling, again (2026-12-10).** The audit found three more words written with a letter the page does not print:
    15.34 ⲉⲛⲁϣⲱⲟⲩ (printed ⲉⲛⲁϣⲱⲩ), 13.7 ϩⲓⲱⲟⲩ (ϩⲓⲱⲩ), 14.25 ϯⲧⲩⲭⲁⲩⲉ (ϯⲩⲭⲁⲩⲉ). Each was found by counting the ink columns of the word against its
    letters (`h.py info`-style column list on the word's band). §3.54 holds: a letter count is taken for every word whose spelling is "normalised"
@@ -1269,7 +1269,10 @@ Strict method:
   22 strokes (mostly ϩⲛ/ϩⲙ group strokes with ϩ under 50 %, four the other way to both), 3 invented letters (13.7, 14.25, 15.34), 3 misplaced or
   missed sublinear dots (11.20, 11.25, 17.16), 1 dot added under an enlarged initial (159.28), 1 apostrophe (17.13), 2 footnote conjectures (10.5,
   14.12). 012 and 049 needed no correction. All 11 pages validate "ok". No tool, skill or vocabulary change; the contact-sheet and audit-sheet helpers
-  stayed in the session scratchpad. Scans were downloaded from the Drive folder `scans` (id `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`).
+  stayed in the session scratchpad (the dot sheet was added afterwards as `dotsheet.py`, see the next entry). Scans were downloaded from the Drive folder `scans` (id `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`).
+- **2026-12-11** — Tool change (user request): `dotsheet.py` added to `scripts/projects/kephalaia_reading/` and to the skill as workflow step 7b. It
+  is the contact sheet of §3.56, reading line positions from the layer zones instead of the draft; on 011, 017 and 183 its output is identical to the
+  scratch version used in the audit. No page changed; all 173 pages validate "ok".
 ---
 
 ## 7. Signs and patterns to study
