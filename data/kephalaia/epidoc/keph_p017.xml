@@ -29,7 +29,7 @@
       </classDecl>
     </encodingDesc>
     <revisionDesc>
-      <change when="2026-12-10">Compiled from reading draft.</change>
+      <change when="2026-12-11">Compiled from reading draft.</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -97,7 +97,7 @@
         <lb n="13" facs="#z13"/><unclear>ⲅ</unclear>ⲣⲁⲫⲁ<unclear>ⲩ</unclear>ⲉ <gap reason="illegible" quantity="2" unit="character"/><g type="apostrophe">ʼ</g><gap reason="illegible" quantity="8" unit="character"/> <hi rend="supraline">ⲙ</hi>ⲙⲁⲩ <gap reason="illegible" quantity="8" unit="character"/>
         <lb n="14" facs="#z14"/><gap reason="illegible" quantity="15" unit="character"/> ⲥⲉϫ<unclear>ⲉ</unclear> ϩ <gap reason="illegible" quantity="8" unit="character"/>
         <lb n="15" facs="#z15"/><gap reason="illegible" quantity="13" unit="character"/> ⲙⲩ<unclear>ⲥⲧ</unclear>ⲏⲣⲓⲟⲛ ⲙⲩⲥⲧⲏⲣⲓⲟⲛ
-        <lb n="16" facs="#z16" rend="ekthesis"/><unclear><hi rend="large">ⲟ</hi></unclear>ⲩⲛ ϩⲁ<hi rend="diaeresis">ⲓ</hi>ⲛⲉ ⲙⲉⲛ ϩⲛ ⲛⲇⲟⲅⲙⲁ ⲉⲩϩⲉⲣⲙⲏⲛⲉⲩⲉ <unclear>ⲙⲡⲓϣ</unclear><supplied reason="lost">ⲏⲛ</supplied>
+        <lb n="16" facs="#z16" rend="ekthesis"/><unclear><hi rend="large">ⲟ</hi>ⲩ</unclear>ⲛ ϩⲁ<hi rend="diaeresis">ⲓ</hi>ⲛⲉ ⲙⲉⲛ ϩⲛ ⲛⲇⲟⲅⲙⲁ ⲉⲩϩⲉⲣⲙⲏⲛⲉⲩⲉ <unclear>ⲙⲡⲓϣ</unclear><supplied reason="lost">ⲏⲛ</supplied>
         <lb n="17" facs="#z17"/><supplied reason="lost">ⲥⲛ</supplied><unclear>ⲉ</unclear>ⲩ ⲉⲩⲱⲡ ⲙⲙⲁⲩ <unclear>ϫⲉ</unclear> <unclear>ϣⲏⲛ</unclear> <unclear>ⲉϥ</unclear>ⲁⲛⲓⲧ <hi rend="supraline">ⲙⲛ</hi> ⲛⲉ <gap reason="illegible" quantity="4" unit="character"/> <supplied reason="lost">ⲥⲱ</supplied>
         <lb n="18" facs="#z18"/><unclear>ϫⲡ</unclear> ϩ<hi rend="supraline">ⲙ</hi> ⲡⲓⲕⲁϩ ⲉⲧⲧⲏⲧ <space type="unmarked" extent="unknown" unit="character"/> ⲟⲩⲁⲛ <gap reason="illegible" quantity="12" unit="character"/>
         <lb n="19" facs="#z19"/>ⲁ ⲁⲣⲁⲩ ⲉⲩⲉⲓⲛⲉ <hi rend="supraline">ⲙ</hi>ⲙⲁⲩ ⲁϫ<hi rend="supraline">ⲛ</hi> ⲛ<unclear>ⲣ</unclear> <gap reason="illegible" quantity="14" unit="character"/>
@@ -133,6 +133,7 @@
         <p n="21" ana="#tr.print">Measured overline 846–905: it covers ⲭⲥ and not ⲛ (40 %).</p>
         <p n="35" ana="#tr.layout">The editors print the end of the word, ⲗⲱⲥ̣, below the line end (turnover); it is part of this line.</p>
         <p n="8" ana="#tr.print">Audit 2026-12-10: the bar over ⲙⲛ of [ⲟⲩⲇⲉ ⲙⲛ̄ ϣⲏⲛ] (row 629, 634–654) covers ⲙ (623–642) 45 % and ⲛ (645–659) 67 % → ⲛ only (§3.10); previously a group stroke over both.</p>
+        <p n="16" ana="#tr.print">Audit 2026-12-10 (dot contact sheet): besides the low dot under the enlarged Ⲟ (515/991) a second sublinear dot stands under the stem of ⲩ (532–535, rows 981–984, apart from the stem that ends at row 979), level with the dots of ⲙ̣ⲡ̣ⲓ̣ϣ̣ in the same line (rows 981–985) → ⲟ̣ⲩ̣ⲛ; previously only ⲟ was dotted.</p>
         <p n="17" ana="#tr.print">Audit 2026-12-10: the bar over ⲙⲛ of ⲉ̣ϥ̣ⲁⲛⲓⲧ ⲙⲛ̄ⲛⲉ (row 1006, 1048–1065) covers ⲙ (1036–1053) 33 % and ⲛ (1059–1075) 41 %: centred on the join and covering neither by half → both (§3.17), unchanged.</p>
         <p n="35" ana="#tr.print">Page audit 2026-12-10 (strict method, §3): every line compared at 4× with the reading printed beside it; strokes measured on the densest bar row against the ink columns; every ϣ seen at 4× (dotted only 11 and 33); all dot runs counted from measure.py dots; the trace and abraded lines 23–25, 28–29, the turnover ⲗⲱⲥ̣ and the footnote compared. Two corrections: the stroke of 8 (both → ⲛ) and the apostrophe of 13; no letter changed. Reconcile flags explained: pale dots the tool misses (5: under ⲅ̣ at 641/531; 13: 1164/854), dot rows at line-centre height or the window cutting runs (ll. 12–15, 26–27, 32), the low dot under the enlarged Ⲧ (21, 477/1205), the German trace/abraded lines (23–25, 28–29) and the low dot of the turnover ⲗⲱⲥ̣ (35).</p>
       </div>
