@@ -79,6 +79,12 @@ The scan is of the printed edition, not of the manuscript. Its sigla are the edi
    of area < 6, dots at line-centre height, a dot inside a letter's box (a dotted ϣ's bowl dot, a dot joined to the
    letter), a dotted letter inside a restoration, printed punctuation (`:`, `.`, the colon of `:—`), the word "leer",
    and letter feet in title lines. A flag is never explained by "a ϣ tail": look at the ϣ at 8×.
+7b. **Dot placement.** Reconcile checks how many dots a line has, not which letter each stands under. After
+   `layers.py NNN`, run `python dotsheet.py NNN` and look once at `temp/kephalaia_reading/crops/dots_NNN.png`: the k-th
+   sublinear dot of each line (red tick) is shown with the k-th dotted letter of the reading (label "line: word /
+   letterN"). A tick not under the named letter is a misplaced dot; a pink tile is a dotted letter with no dot found.
+   Printed count mismatches are settled on the pixels (a dot joined to a descender, a parenthesis tail, a dot run).
+   Ledger §3.56 (11.20, 11.25, 17.16 were found only this way).
 7a. **Word division and strip joins.** `python measure.py spaces NNN` compares blank runs (≥ 14 px) with the
    spaces of each line; every difference must be one of the cases in its docstring (enlarged-letter legs, dot runs,
    unmarked blanks, bracket-narrowed spaces, margin numerals). `python measure.py joins NNN` writes one sheet of the
