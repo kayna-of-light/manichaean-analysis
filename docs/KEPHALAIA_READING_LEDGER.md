@@ -24,14 +24,14 @@ re-checked).
 
 | Page | Kephalaion | Lines | Status | Last commit | Notes |
 |---|---|---|---|---|---|
-| 010 | 1 | 34 | needs audit | edcb5a5 | |
-| 011 | 1 | 35 | needs audit | 20cc41a | |
-| 012 | 1 | 34 | needs audit | 3374519 | |
-| 013 | 1 | 35 | needs audit | e135be7 | heavy lacunae; cross-line bracket conventions first set here |
-| 014 | 1 | 32 | needs audit | 8a4049d | |
-| 015 | 1 | 34 | needs audit | 83a0746 | reconcile clean at the time; runs not segmented at brackets |
-| 016 | 1 → 2 | 36 | needs audit | 0d3ef45 | kephalaion 2 opens l. 32, title ll. 33–34 |
-| 017 | 2 | 35 | needs audit | 95e59f0 | |
+| 010 | 1 | 34 | audited | d742b4d | audited 2026-12-10: strokes 11, 30 → one letter; footnote conjecture ⲧϣⲛⲏ |
+| 011 | 1 | 35 | audited | 3a7a9e7 | audited 2026-12-10: strokes 16, 23, 28 → one letter; sublinear dots 20, 25 under the wrong letter |
+| 012 | 1 | 34 | audited | 3144058 | audited 2026-12-10: no correction |
+| 013 | 1 | 35 | audited | 4a6f26d | heavy lacunae; cross-line bracket conventions first set here; audited 2026-12-10: strokes 2, 9; invented ⲟ in ϩⲓⲱⲩ 7 |
+| 014 | 1 | 32 | audited | f45a78d | audited 2026-12-10: stroke 28; invented ⲧ in ϯⲩⲭⲁⲩⲉ 25; footnote conjecture to l. 12 |
+| 015 | 1 | 34 | audited | 9c8a44e | audited 2026-12-10: strokes 15, 24, 32, 34; invented ⲟ in ⲉⲛⲁϣⲱⲩ 34 |
+| 016 | 1 → 2 | 36 | audited | dcf95ea | kephalaion 2 opens l. 32, title ll. 33–34; audited 2026-12-10: seven strokes |
+| 017 | 2 | 35 | audited | 0579021 | audited 2026-12-10: stroke 8; apostrophe in the dot run 13; dot under ⲩ of ⲟ̣ⲩ̣ⲛ 16 |
 | 018 | 2 | 37 | audited | ea5025b | ~95 % lacuna; corrected 2026-11-14 (runs, dots, l.13 stroke, ll.19/21/22 letters) |
 | 019 | 2 | 35 | audited | 67f95ca | corrected 2026-11-14 (runs, dots, all strokes, ll.1/29 letters) |
 | 020 | 2 | 35 | audited | 86b2dfa | read + audited 2026-11-14; audit added ϣ̣ l.32 |
@@ -63,7 +63,7 @@ re-checked).
 | 046 | 13 → 14 | 33 | read | c35d7c0 | kephalaion 14 opens l. 13, title ll. 14–15; ll. 21–24 "bis auf ganz geringe Spuren zerstört" (new id); dotted ϣ l. 16; very faint dots ll. 1–12 |
 | 047 | 14 → 15 | 35 | read | e1d2c42 | kephalaion 15 opens l. 22, title ll. 23–25; l. 6 "nur geringe Spuren"; ll. 34–35 "nicht gelesen"; stroke touching ⲃ l. 31 |
 | 048 | 15 | 35 | read | 7e6a64b | \ⲡⲙⲟⲩ/ l. 20 (footnote "über der Zeile"); l. 30 "unlesbar" + unpaired `]`; ll. 11, 22, 23 dots below the ink threshold |
-| 049 | 15 → 16 | 35 | needs audit | 1e28143 | pilot page |
+| 049 | 15 → 16 | 35 | audited | dc77240 | pilot page; audited 2026-12-10: no correction |
 | 050 | 16 | 33 | read | 2b06aa0 | correction ⟨ⲓ⟩ l. 25; dotted ϣ l. 25; two ⲡⲛⲁ bars beginning on the second ⲡ (ll. 23, 26) |
 | 051 | 16 | 33 | read | 58b6428 | dittography over ll. 30–31 (split per line); "auf Rasur" l. 10, "klein" l. 14 (new ids); ⟨ⲙ⟩ l. 26; dotted ϣ l. 9 |
 | 052 | 16 | 34 | read | e81b90d | middle dots ll. 12, 19; apostrophe l. 20; \ⲁⲃⲁⲗ/ l. 16 ("oberhalb der Zeile"); dotted ϣ l. 12 |
@@ -173,7 +173,7 @@ re-checked).
 | 156 | 63 | 34 | read | 8a949eb9 | "Vor der Zeile" side-margin addition l. 26; correction apparatus |
 | 157 | 63 → 64 | 34 | read | 3211f2cf | kephalaion 64 opens; printed hatching in five words across pp. 157–158; two `Papyrus schadhaft` lines; haplography correction l. 28; expunged final ⲡ l. 17 |
 | 158 | 64 → 65 | 32 | read | 1ce0b76d | bottom-of-page line after l. 20; three damaged lines are cross-hatched; `added-later` footnote; kephalaion 65 opens |
-| 159 | 65 | 33 | needs audit | 1e28143 | pilot page |
+| 159 | 65 | 33 | audited | d112a36 | pilot page; audited 2026-12-10: stroke 14 (50 % → both); dot under the enlarged Ⲡ 28 |
 | 160 | 65 | 34 | read | a7f495fe | ligature, correction and dittography apparatus entries |
 | 161 | 65 | 33 | read | 12d0a1f8 | header "Kap. LXV: Über die Sonne"; ekthesis list Ⲡⲙⲁϩϥⲧⲁⲩ l. 3, Ⲡⲙⲁϩϯⲟⲩ l. 5 (mid-line after "leer"), [Ⲡ]ⲙⲁϩⲥⲁⲩ l. 11, Ⲡⲙⲁϩⲥⲁϣϥ l. 20, Ⲉⲓⲥⲧⲉ mid-line l. 25; [Ⲡⲁ]ⲗⲓⲛ ⲁⲛ ekthesis l. 31 with no numeral or title (kept in 65); "Lies ⲛ̄ⲧϥⲟⲩⲥⲓⲁ" l. 21 (group bar ⲛ̄ϥ̄); \ⲧⲟ/ l. 29; middot at the line end l. 10; ⲩ' tick l. 1; "leer" ll. 2, 5, 25, 30, 33; no dotted ϣ |
 | 162 | 65 | 33 | read | 99b13787 | "Lies" l. 16 (⟨ⲛ⟩); dotted page number ⲣⲝ̣ⲃ; join bars below 50 % on one letter ll. 11, 21; group bars ll. 4, 10, 12, 15, 22, 27, 30; no dotted ϣ |
@@ -196,7 +196,7 @@ re-checked).
 | 179 | 73 | 31 | read | 88bfec3 | apostrophe at a line start before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ l. 1 (new position); ⲝ̀ ll. 4, 5; nomen-sacrum bar over ⲭⲥ only l. 10; ⲛⲣⲙ̄ⲙ̄ⲙⲏⲉ with three ⲙ l. 22 (as printed); no footnotes; l. 31 missing from the first draft, found on the preview (§3.34); no dotted ϣ |
 | 180 | 73 → 74 | 33 | read | 59b02aa | kephalaion 74 opens l. 27 (ⲟ̄ⲇ̄), title ll. 28–29 (numerals between the title lines → l. 28); new sign comma `‚` l. 31; "ϣⲟⲟⲡ ϩⲛ scheint Dittographie" l. 31 and "Lies ⲡⲫⲑⲟⲛⲟⲥ. Desgl. 22" ll. 16, 22 (variants); \ⲓ/ l. 15 (footnote ⲓ̈); "vgl." l. 7; ⲛ̄ϥ̄ join bars measured ll. 20–24; no dotted ϣ |
 | 181 | 74 → 75 | 33 | read | f3ed151 | the eight places of the living fire (Ⲡⲙⲁϩⲥⲛⲉⲩ … [Ⲡⲙⲁϩ]ϣⲙⲟⲩⲛ); kephalaion 75 numeral ⲟ̄ⲉ̄ printed on l. 31 beside the last words of 74 (margin note, new decision), title [ⲉⲧⲃⲉ ⲧⲉⲡⲓⲥⲧⲟⲗⲏ (?)] l. 32 wholly restored; ⟨ϩ⟩ l. 29; dotted ϣ ll. 14, 20 |
-| 183 | 75 → 76 | 33 | needs audit | 1e28143 | pilot page |
+| 183 | 75 → 76 | 33 | audited | 16007c9 | pilot page; audited 2026-12-10: strokes 1, 4, 32 (→ both) |
 
 Next unread page: **182**.
 
@@ -215,7 +215,8 @@ Next unread page: **182**.
   scan) and make these values follow the image size (or add a per-volume setting); re-validate all pages afterwards.
   The ledger's "must open as 1553×2258" check applies to pp. 010–244 only.
 
-- **Audits** with the strict method (§3): 010–017, the pilot pages 049, 159, 183, and 025–048, 050–120 (status "read").
+- **Audits** with the strict method (§3): 025–048, 050–120 (status "read"). (010–017, 049, 159 and 183 were audited on 2026-12-10;
+  32 corrections on 11 pages, so these pages are worth the cost; see §6.)
   033 first: 33.20 had two letters the page does not print (ⲉⲧϩⲁⲥϫⲏϥ for ⲉⲧϫⲏϥ, found 2026-11-15). Every audit now
   includes `measure.py joins` and `spaces` (skill step 7a), which the pages before 035 never had.
 - **ϯ or ⲯ in ⲯⲩⲭⲏ.** On 084–085 the first letter of ⲧⲯⲩⲭⲏ / ⲧⲉϥⲯⲩⲭⲏ has arms curving upwards and a stem through the baseline (8×),
@@ -416,6 +417,17 @@ Strict method:
    no row beside it. §3.34 asks for the count of draft rows against the last margin numeral before compiling; it was skipped because the last sheet (lines 29–30)
    ended the pair of strips. Decided: the last sheet of every page is made for the last margin numeral, and the draft's last row number is compared with it
    before the first compile (`grep -c` of the numbered rows = the last numeral).
+56. **Sublinear dots checked one by one against the letter above them (2026-12-10, audit of 010–017, 049, 159, 183).** Three dots were encoded
+   on the neighbouring letter or missed: 11.20 ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ̣ (dot under ⲥ, encoded on ⲟ), 11.25 ⲛ̄ⲥⲉϫⲁⲗⲟⲩ̣ (under the stem of ⲩ, encoded on ⲟ), 17.16 ⲟ̣ⲩ̣ⲛ
+   (second dot under ⲩ missed). Neither the 4× sheets nor reconcile show this: the count per line is right, only the place is wrong. Decided: every
+   audit (and every new page) pairs the k-th sublinear dot of a line (small blob 3–14 px below the measured baseline, detached from the letter above)
+   with the k-th dotted letter of the reading on one contact sheet (crop around the dot, tick under the dot centre, label word/letter) and reads the
+   sheet once; count mismatches are settled in pixels (most are dots joined to a descender, a parenthesis tail or a dot run).
+57. **Letters added from the expected spelling, again (2026-12-10).** The audit found three more words written with a letter the page does not print:
+   15.34 ⲉⲛⲁϣⲱⲟⲩ (printed ⲉⲛⲁϣⲱⲩ), 13.7 ϩⲓⲱⲟⲩ (ϩⲓⲱⲩ), 14.25 ϯⲧⲩⲭⲁⲩⲉ (ϯⲩⲭⲁⲩⲉ). Each was found by counting the ink columns of the word against its
+   letters (`h.py info`-style column list on the word's band). §3.54 holds: a letter count is taken for every word whose spelling is "normalised"
+   by habit (ⲱⲟⲩ/ⲱⲩ, ϯⲧ/ϯ), not only where the sheet looks odd. Footnote Coptic is read at 5× like the text: two footnote conjectures were
+   wrong (10.5 ⲧϣⲛⲏ for ⲧϣⲏⲛ; 14.12 ⲁⲧⲛⲡⲁⲛⲧ̣ⲓ̣ⲇ̣ⲓ̣ⲕ̣ⲟ̣ⲥ̣, no stroke and two more dots).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -883,6 +895,15 @@ Strict method:
     ⲝ̀ with a separate short stroke (177.18, 179.4/5; 133.10), 178.9 ⲝ without one; join bars at 50–61 % on both letters → both (180.20–24, 181.18); a stroke
     over ⲛ only when ⲙ is below 50 % (177.20, 178.10 at 47 %); bars printed inside restoration brackets (177.29, 178.20, 179.3/8/14, 180.14, 181.22); a dot
     joined to the stem by a pale neck (178.1 ϯ̣; 171.28).
+- Decided 2026-12-10 (audit of 010–017, 049, 159, 183, `claude/upbeat-dirac-rnqkpq`):
+  - A small dot under an enlarged initial at sublinear-dot height (159.28 under Ⲡ, 6 px at grey < 150, darkest 111; 17.16 under Ⲟ, 6 px) → encoded as a
+    sublinear dot, with a note giving size and grey; a point of 2–3 px at grey < 150 (183.21 under ⲁ of ⲥⲁⲡⲱⲣⲏⲥ, 2 px, darkest 111) is a speck and is
+    not encoded. Boundary: ≥ 5 px at grey < 150 and darkest < 120 → dot.
+  - A raised dark mark inside a dot run (17.13, darkest grey 93) → apostrophe written inside the run (`..ʼ........`), as 76.9; the earlier "speck" note
+    was replaced.
+  - Applied, not new: the ≥ 50 % rule on the densest bar row, with exactly 50 % → both (159.14 ⲛⲛ 50/57 %, 65.29); a bar centred on the join covering
+    both letters ≥ 50 % → both (183.4, 183.32 ⲛϥ 53/53 %; 17.17 ⲙⲛ 33/41 %, §3.17); ϩⲛ/ϩⲙ bars with ϩ under 50 % → ⲛ/ⲙ only (10.11, 11.16/23/28, 13.2/9,
+    14.28, 15.24/32/34, 16.14/15/21); ⲯ against ϯ at 8× (159.2, 159.5: ⲯ).
 ---
 
 ## 5. Environment notes
@@ -1241,6 +1262,14 @@ Strict method:
   180 page number first given strokes (frame). Dotted ϣ accepted after 8× comparison: 181.14, 181.20; none on 177–180. Kephalaion 72 ends 178.23 ("leer", no
   sign), 73 opens 178.24 and ends 180.26 ("leer", no sign), 74 opens 180.27 and ends 181.31 (no "leer", no sign), 75 opens 181.31/32. Method §3 item 55;
   decisions §4 (2026-12-10, pp. 177–181). New sign type comma (180.31); one more apostrophe (179.1). No pages skipped. After PR #30 (repository restructure) landed on main, main was merged into the branch: the ledger conflict kept both §6 entries, and the `<graphic url>` of 177–181 was moved to `data/kephalaia/scans/` like the other pages (no other TEI change; all 173 pages validate "ok").
+- **2026-12-10/11** — Audit of the "needs audit" pages 010–017 and the pilot pages 049, 159, 183 on `claude/upbeat-dirac-rnqkpq` (user request), one
+  commit per page: 015 `9c8a44e`, 016 `dcf95ea`, 017 `b5e7f0a` + `0579021`, 010 `d742b4d`, 011 `3a7a9e7`, 012 `3144058`, 013 `4a6f26d`, 014 `f45a78d`,
+  049 `dc77240`, 159 `d112a36`, 183 `16007c9`. Method: every line at 4× with the current reading printed under the strips, strokes measured on the
+  densest bar row, dot runs from `measure.py dots`, every sublinear dot on a contact sheet (new, §3.56), ϣ/ⲯ at 5–8×, footnotes at 5×. 32 corrections:
+  22 strokes (mostly ϩⲛ/ϩⲙ group strokes with ϩ under 50 %, four the other way to both), 3 invented letters (13.7, 14.25, 15.34), 3 misplaced or
+  missed sublinear dots (11.20, 11.25, 17.16), 1 dot added under an enlarged initial (159.28), 1 apostrophe (17.13), 2 footnote conjectures (10.5,
+  14.12). 012 and 049 needed no correction. All 11 pages validate "ok". No tool, skill or vocabulary change; the contact-sheet and audit-sheet helpers
+  stayed in the session scratchpad. Scans were downloaded from the Drive folder `scans` (id `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`).
 ---
 
 ## 7. Signs and patterns to study

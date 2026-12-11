@@ -24,11 +24,11 @@
       </tagsDecl>
       <classDecl>
         <taxonomy xml:id="app"><category xml:id="app.added-above"><catDesc>written above the line</catDesc></category><category xml:id="app.correction"><catDesc>editors' correction ('read')</catDesc></category></taxonomy>
-        <taxonomy xml:id="tr"><category xml:id="tr.layout"><catDesc>layout: ekthesis, enlarged letters, unmarked blanks, marginal numerals, turnover, chapter opening</catDesc></category></taxonomy>
+        <taxonomy xml:id="tr"><category xml:id="tr.layout"><catDesc>layout: ekthesis, enlarged letters, unmarked blanks, marginal numerals, turnover, chapter opening</catDesc></category><category xml:id="tr.print"><catDesc>a printing observation: stroke shape or extent (measured), blur, specks, rules</catDesc></category></taxonomy>
       </classDecl>
     </encodingDesc>
     <revisionDesc>
-      <change when="2026-11-14">Compiled from reading draft.</change>
+      <change when="2026-12-11">Compiled from reading draft.</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -131,6 +131,7 @@
       <div type="commentary">
         <p n="4" ana="#tr.layout">Wide blank before the enlarged ⲛ̣; the editor does not mark it as a vacat.</p>
         <p n="13" ana="#tr.layout">Wide blank before the enlarged ϫ; the editor does not mark it as a vacat.</p>
+        <p n="35" ana="#tr.print">Page audit 2026-12-10 (strict method, §3; pilot page): every line compared at 4× with the reading printed beside it; strokes measured on the densest bar row against the ink columns (group strokes of 21 ⲙⲛ 52/60 %, 22 ⲙⲛ 55/60 % and 28 ⲙⲛ 52/62 % in pixels stay on both; the ϩⲛ̄ of 2, 14 and 16 on ⲛ only, ϩ 38–42 %; the ⲡⲛⲁ bars of 21, 24, 25 and 34 begin on the ⲡ before ⲛ); every sublinear dot checked on one contact sheet (44 dots, including the dots under the enlarged Ⲛ of 4 and Ⲧ of 23); no ϣ dotted; all dot runs counted from measure.py dots (5: 32; 6: 12; 7: 13; 8: 14; 14: 9; 32: 10 + 2; 33: 6; 35: 21); the footnote compared. No correction. Reconcile flags explained: pale dots under grey 130 (5, 6, 7, 8 and 32, darkest grey 82–128, all visible at 4×), the enlarged Ⲛ of 4 and Ⲧ of 23, the German leer of 9.</p>
       </div>
     </body>
   </text>

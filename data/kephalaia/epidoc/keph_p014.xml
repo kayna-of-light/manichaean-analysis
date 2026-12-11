@@ -25,11 +25,11 @@
       <classDecl>
         <taxonomy xml:id="ed"><category xml:id="ed.abraded"><catDesc>rubbed off</catDesc></category><category xml:id="ed.open-bracket"><catDesc>lost, extent not counted (opening bracket only)</catDesc></category><category xml:id="ed.open-bracket-query"><catDesc>lost, extent not counted, doubtful</catDesc></category><category xml:id="ed.traces"><catDesc>slight traces</catDesc></category><category xml:id="ed.uncounted"><catDesc>lost, extent not counted</catDesc></category></taxonomy>
         <taxonomy xml:id="app"><category xml:id="app.conjecture"><catDesc>editors' conjecture (not printed in the text, or an alternative to it)</catDesc></category><category xml:id="app.restoration-source"><catDesc>restoration taken from another passage</catDesc></category><category xml:id="app.uncertain"><catDesc>reading uncertain</catDesc></category><category xml:id="app.uncertain-strongly"><catDesc>reading very uncertain</catDesc></category></taxonomy>
-        <taxonomy xml:id="tr"><category xml:id="tr.bracket"><catDesc>how an unbalanced or cross-line bracket of the edition is encoded</catDesc></category><category xml:id="tr.print"><catDesc>a printing observation: stroke shape or extent (measured), blur, specks, rules</catDesc></category></taxonomy>
+        <taxonomy xml:id="tr"><category xml:id="tr.bracket"><catDesc>how an unbalanced or cross-line bracket of the edition is encoded</catDesc></category><category xml:id="tr.print"><catDesc>a printing observation: stroke shape or extent (measured), blur, specks, rules</catDesc></category><category xml:id="tr.reading"><catDesc>a letter-identification decision taken on the zoom</catDesc></category></taxonomy>
       </classDecl>
     </encodingDesc>
     <revisionDesc>
-      <change when="2026-11-14">Compiled from reading draft.</change>
+      <change when="2026-12-11">Compiled from reading draft.</change>
     </revisionDesc>
   </teiHeader>
   <facsimile>
@@ -103,10 +103,10 @@
         <lb n="22" facs="#z22"/><gap reason="lost" extent="unknown" unit="character" ana="#ed.uncounted"/> <gap reason="illegible" quantity="3" unit="character"/> <unclear>ⲡⲓ</unclear> <gap reason="illegible" quantity="3" unit="character"/> <hi rend="supraline"><unclear>ⲣ</unclear></hi> <gap reason="illegible" quantity="2" unit="character"/> <unclear>ⲡϫ</unclear>ⲣ <gap reason="illegible" quantity="11" unit="character"/> <gap reason="lost" quantity="7" unit="character"/>
         <lb n="23" facs="#z23"/><gap reason="lost" extent="unknown" unit="character" ana="#ed.uncounted"/><unclear>ⲡ</unclear> <gap reason="illegible" quantity="7" unit="character"/> <unclear>ⲏⲩ</unclear> ϣⲁⲛⲧⲉϥ <gap reason="illegible" quantity="7" unit="character"/> <gap reason="lost" quantity="7" unit="character"/>
         <lb n="24" facs="#z24"/><gap reason="illegible" quantity="6" unit="character"/> ⲛ<hi rend="supraline">ϥ</hi>ⲉⲓⲧⲟⲩ <unclear>ⲛ</unclear>ⲣ<hi rend="supraline">ⲙ</hi>ϩⲉ ⲡⲥⲏⲩ ⲇⲉ ⲉⲧⲁ ⲧⲉⲕⲕⲗ<unclear>ⲏ</unclear>ⲥⲓⲁ <hi rend="supraline">ⲣ</hi>
-        <lb n="25" facs="#z25"/>ⲫ<unclear>ⲟⲣ</unclear>ⲉ ⲛⲧⲥⲁⲣ<hi rend="supraline">ⲝ</hi> ⲁ ⲡⲕⲁⲓⲣⲟⲥ ⲡⲱϩ ⲁⲥⲱⲧⲉ ⲛ<hi rend="supraline">ⲙ</hi>ϯⲧⲩⲭⲁ<unclear>ⲩⲉ</unclear> ⲧϩⲉ
+        <lb n="25" facs="#z25"/>ⲫ<unclear>ⲟⲣ</unclear>ⲉ ⲛⲧⲥⲁⲣ<hi rend="supraline">ⲝ</hi> ⲁ ⲡⲕⲁⲓⲣⲟⲥ ⲡⲱϩ ⲁⲥⲱⲧⲉ ⲛ<hi rend="supraline">ⲙ</hi>ϯⲩⲭⲁ<unclear>ⲩⲉ</unclear> ⲧϩⲉ
         <lb n="26" facs="#z26"/><hi rend="supraline">ⲙ</hi><supplied reason="lost">ⲡⲉⲃⲁ</supplied><unclear>ⲧ</unclear> ⲙⲡⲁⲣⲙⲟⲩⲧⲉ ⲉⲧⲉϣⲁⲣⲉ ϣⲃⲱⲛ ⲡⲱϩ ⲛϩ<supplied reason="lost">ⲏⲧ</supplied><unclear>ϥ</unclear> <unclear>ⲁ</unclear>
         <lb n="27" facs="#z27"/><unclear>ⲧⲟ</unclear>ⲩ<unclear>ⲁϩⲥ</unclear><supplied reason="lost">ⲟ</supplied><unclear>ⲩ</unclear> ϩ<hi rend="supraline">ⲙ</hi> ⲡⲓⲕⲁⲓⲣⲟⲥ ⲡⲓⲕⲁⲓⲣⲟⲥ ⲉⲧ<hi rend="supraline">ⲙ</hi>ⲙⲉⲩ ⲁϥ<gap reason="lost" extent="unknown" unit="character" ana="#ed.abraded"/>
-        <lb n="28" facs="#z28"/>ⲧ<unclear>ⲁ</unclear>ϩⲓⲕⲱⲛ ⲉϯⲣⲫⲟⲣⲉ <hi rend="supraline">ⲙ</hi>ⲙⲁⲥ <hi rend="supraline">ϩⲛ</hi> ⲛⲣⲙⲡⲉⲩⲉ ⲛⲁⲣⲧⲁ<supplied reason="lost">ⲃ</supplied><unclear>ⲁ</unclear>ⲛⲏⲥ
+        <lb n="28" facs="#z28"/>ⲧ<unclear>ⲁ</unclear>ϩⲓⲕⲱⲛ ⲉϯⲣⲫⲟⲣⲉ <hi rend="supraline">ⲙ</hi>ⲙⲁⲥ ϩ<hi rend="supraline">ⲛ</hi> ⲛⲣⲙⲡⲉⲩⲉ ⲛⲁⲣⲧⲁ<supplied reason="lost">ⲃ</supplied><unclear>ⲁ</unclear>ⲛⲏⲥ
         <lb n="29" facs="#z29"/>ⲡ<supplied reason="lost">ⲣ</supplied>ⲣⲟ <hi rend="supraline">ⲛ</hi>ⲧⲡⲁⲣⲑⲓⲁ ϩ<hi rend="supraline">ⲛ</hi> ⲛⲣⲙⲡⲉⲩⲉ ϩⲱⲱϥ <hi rend="supraline">ⲛ</hi>ⲁⲣⲧ<supplied reason="lost">ⲁⲝⲟⲟⲥ</supplied> ⲡ<hi rend="supraline">ⲣ</hi>
         <lb n="30" facs="#z30"/>ⲣ<supplied reason="lost">ⲟ</supplied> <hi rend="supraline">ⲛ</hi>ⲧⲡⲉⲣⲥⲓⲥ ⲁ<hi rend="diaeresis">ⲓ</hi>ⲥⲁⲛⲉϣ ⲁ<hi rend="diaeresis">ⲓ</hi>ⲁ<hi rend="diaeresis">ⲓ</hi>ⲉⲩⲧⲉ ⲁ<hi rend="diaeresis">ⲓ</hi>ⲡⲱϩ ⲁⲡϫ<supplied reason="lost">ⲱ</supplied><unclear>ⲕ</unclear> <unclear>ⲙ</unclear>ⲡⲕⲁⲓ
         <lb n="31" facs="#z31"/><supplied reason="lost">ⲣⲟ</supplied>ⲥ ϩ<hi rend="supraline">ⲛ</hi> ϯⲣⲁⲙⲡⲉ ϯⲣⲁⲙⲡⲉ ⲉⲧ<hi rend="supraline">ⲙ</hi>ⲙⲉⲩ ⲉⲧⲉⲣⲉ ⲁⲣ<unclear>ⲧ</unclear><supplied reason="lost">ⲁⲝⲟⲟ</supplied>ⲥ ⲡ<hi rend="supraline">ⲣ</hi>
@@ -116,7 +116,7 @@
       <div type="apparatus">
       <listApp>
         <app loc="2" ana="#app.uncertain-strongly"><lem>ⲉⲧϩⲓⲱϥ</lem><note>very uncertain except for ϥ</note></app>
-        <app loc="12" ana="#app.conjecture"><rdg resp="#edition">ⲁⲧ<hi rend="supraline">ⲛ</hi>ⲡⲁⲛⲧ<unclear>ⲓⲇⲓ</unclear>ⲕ<unclear>ⲟⲥ</unclear></rdg><note>perhaps; very uncertain</note></app>
+        <app loc="12" ana="#app.conjecture"><rdg resp="#edition">ⲁⲧⲛⲡⲁⲛ<unclear>ⲧⲓⲇⲓⲕⲟⲥ</unclear></rdg><note>perhaps; very uncertain</note></app>
         <app loc="21" ana="#app.uncertain"><lem>ϯⲛⲟⲩ</lem></app>
         <app loc="27" ana="#app.uncertain"><lem>ⲧⲟⲩⲁϩⲥ<supplied reason="lost">ⲟ</supplied>ⲩ</lem></app>
         <app loc="29" ana="#app.restoration-source"><lem>ⲁⲣⲧⲁⲝⲟⲟⲥ</lem><note>restored after p. 15 l. 28; see the note there (also l. 31)</note></app>
@@ -136,6 +136,9 @@
         <p n="25" ana="#tr.print">ⲝ carries, besides its own wavy top, a separate straight supralinear stroke here (unlike ll. 29 and 31).</p>
         <p n="29" ana="#tr.print">The strokes over ⲣ at the line ends of ll. 24, 29 and 31 are printed peaked.</p>
         <p n="32" ana="#tr.print">Measured overline 749–808: it covers ⲣⲕⲗ, not the second ⲡ (37 %) and not ⲥ. The stroke over ϩ in ⲉⲧⲁⲛϩ̀ is printed obliquely.</p>
+        <p n="25" ana="#tr.reading">Audit 2026-12-10: the edition prints ⲛⲙ̄ϯⲩⲭⲁⲩ̣ⲉ̣ — ϯ (its stem and bar 1059–1080) followed directly by ⲩ (1080–1099), then ⲭ 1102–1123, ⲁ 1126–1140, ⲩ 1144–1160, ⲉ 1163–1171; the earlier reading ϯⲧⲩⲭⲁⲩⲉ added a ⲧ that is not printed.</p>
+        <p n="28" ana="#tr.print">Audit 2026-12-10: the bar over ϩⲛ before ⲛⲣⲙⲡⲉⲩⲉ (row 1463, 844–863) covers ϩ (837–849) 46 % and ⲛ (855–869) 60 % → ⲛ only (§3.10); previously a group stroke over both.</p>
+        <p n="32" ana="#tr.print">Page audit 2026-12-10 (strict method, §3): every line compared at 4× with the reading printed beside it; strokes measured on the densest bar row against the ink columns (the long bars over ⲥⲏⲣ 3 and 6, ⲕⲗⲧⲥ and ⲛⲁ 5, ⲣⲕⲗⲥ 7, 8, 18 and 32, ⲓ̈ⲏⲥ 21 confirmed letter by letter; the group stroke of 17 ⲛϥ 53/53 % stays on both); every sublinear dot checked on one contact sheet (97 dots); the dotted ϣ of 4 in pixels (round dot 587–590/463–465, apart from the tail 594–597); all dot runs counted from measure.py dots (22: 11 + [7]; 23: 7, 7 + [7]); the footnotes compared at 5×. Three corrections: the stroke of 28, the letter ⲧ of 25 and the conjecture of the footnote to l. 12, printed ⲁⲧⲛⲡⲁⲛⲧ̣ⲓ̣ⲇ̣ⲓ̣ⲕ̣ⲟ̣ⲥ̣ (no stroke over ⲛ; ⲧ and ⲕ dotted as well: dots 1102–1105/1806 and 1163/1807 under their columns). Reconcile flags explained: the German lines 13–14, the dot row at line-centre height (4, 12, 18), the low first dot after the bracket of 23 (1229/1271) and the bracket foot (1218/1278).</p>
       </div>
     </body>
   </text>
