@@ -212,8 +212,9 @@ re-checked).
 | 195 | 81 | 31 | read | 9677bb07 | sixteen lost dots with letters l. 1; blurred ⲛ l. 9; shared high strokes ll. 14, 27; fourteen lost dots then dotted ⲭ l. 31; abraded bottom fragment; no dotted ϣ |
 | 196 | 81 | 34 | read | fbaa2971 | sixteen lost dots then ⲝ l. 1; mixed restorations ll. 2, 19, 20; abrasion and lone bracket l. 23; ϯϯ l. 24; empty ll. 32–33, repeated 81 l. 34; no dotted ϣ |
 | 197 | 81 → 82 | 35 | read | 0c08ea80 | restored 82 l. 1, title ll. 2–3; adjacent shared bars l. 15; earlier ⲁ l. 18; dotted ϣ ll. 22, 32; queried restoration l. 33; abrasion l. 34; twelve lost dots l. 35 |
+| 198 | 82 | 30 | read | 8c700f31 | rejected reading l. 5; dotted ϣ ll. 11, 19; lone bracket l. 14; restored blank inside the bracket crossing ll. 17–18; three unquoted lines reported below the page |
 
-Next unread page: **198**.
+Next unread page: **199**.
 
 ---
 
@@ -1009,6 +1010,15 @@ Strict method:
   - 197.27: `[ⲧ .]` in one pair. On 33 the query applies to the whole restoration `[ⲁϩⲧⲉ(?)]`.
     On 34 the intensified abrasion formula is still `abraded-heavily`, loss of unknown extent
     after the surviving letters, not a whole lost line.
+  - 198.5: the footnote excludes ⲉⲛⲁϣⲱⲥ without quoting a lemma. Keep the broken text as printed;
+    the excluded form is the reading of `rejected`, not a restoration.
+  - 198.14–18: the opening bracket on 14 has no closer on 15 (80.22). The one after ⲛ on 17
+    closes after ⲙ on 18. Record the break on both lines and group the five dots, words, blank,
+    three dots and ⲙ in one restoration on 18. Inside it `leer` is `blank-probable` (102.36),
+    not `vac.` as on 1 and 26. The enlarged ⲉ after the latter is mid-line, not ekthesis.
+  - 198 bottom: one `bottom-lines-added` report, no lemma or reading. The editors mention three
+    added lines in smaller writing but quote none. Only separately quoted lines warrant separate
+    `margin-line` readings (165). Do not infer their contents, extent or point of insertion.
 ---
 
 ## 5. Environment notes
@@ -1508,12 +1518,21 @@ Strict method:
   / 847,874,901 start at y1695–96, above the y1698 cutoff. It counts the real ⲩ point x814/y1702
   and type fragments x1046/y1698 and x1143/y1702. Closest calls: the terminal gap on 7 and the
   lower bar on 15. Recompilation from the inverse gives identical XML.
+- **2026-12-15** — Read and compared 198 (82), none skipped. Vocabulary `d23877f9` distinguishes
+  the unquoted addition below the page. No tool or skill change. All 189 readings validate;
+  the inverse shorthand on 14 and 18 recompiles identically. Counted 57 lost and 80 illegible
+  places plus two uncounted losses. Paired all 38 letter points, including the two ϣ bowl points
+  missed by the contact sheet (x731 on 11 and x522 on 19). On 11 and 24 the bar covers 43% of ϩ
+  and 60% of ⲛ at x-height, not the low return of ϩ. The first ⲛϥ bar on 16 covers 50%/54%,
+  the last 47%/54%. Reconcile misses only high gap dots: on 5 x1157,1185,1211,1237 at y504
+  (cutoff 506); on 13 x1127 at y839 (840); on 20 x490,517,543,570 / 864,891,917,943 at
+  y1128–29 (1130). The isolated final dot on 13 is the least certain: ordinary gap pitch after ⲓ.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 197 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–197.
+Through 198 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–198.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
