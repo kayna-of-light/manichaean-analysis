@@ -206,8 +206,9 @@ re-checked).
 | 189 | 77 | 31 | read | 8227ec06 | printed blanks ll. 1–5; second tau above l. 16; repeated tau only in the footnote ll. 16–17; bars across brackets ll. 17, 20; no dotted ϣ |
 | 190 | 77 → 78 | 31 | read | 77d713bd | chapter-end point l. 10; title ll. 12–13; dotted ϣ ll. 5, 15, 23; corrections ll. 17, 22; empty brackets then blank l. 18; repetition l. 26; block l. 30 |
 | 191 | 78 → 79 | 32 | read | 1e0509fc | dicolon-dash then blank l. 8; number and title ll. 9–10; block l. 13; ϯⲯ l. 16; editorial judgement l. 23; 16 lost letters l. 31; no dotted ϣ |
+| 192 | 79 → 80 | 33 | read | 748be31b | dotted header ⲛ; ⲡ̄ after blank l. 3, title ll. 4–5 with two more ⲡ̄; dotted ⲓ without/with diaeresis ll. 13/31; six lost dots l. 32; no dotted ϣ |
 
-Next unread page: **192**.
+Next unread page: **193**.
 
 ---
 
@@ -1402,12 +1403,20 @@ Strict method:
   the lower point of the colon x1057/y614 on 8 and the foot of the margin numeral x470/y1567 on 31,
   outside the sixteen bracketed dots x579–976. The speck over the dash on 8 has only two pixels below
   grey 150. All 16 sublinear points matched their letters.
+- **2026-12-15** — Read and compared 192; none skipped. As on 181.31, the last words of 79 and
+  numeral of 80 share l. 3. The title starts 80 on 4; its two numerals stand at y459. Printed blanks
+  on 3, 11, 13 and 15; ordinary 37 px spaces before both large mid-line taus (25, 30). On 2 mu takes
+  the bar at 50%, nu does not at 47%; on 9 nu and fai share it at 50% and 54%. Reconcile counts the
+  margin digits at x472/y399 on 3 and x470/y1184 on 22. The actual points are under nu x623 on 3,
+  under fai x932 and two illegible dots x1275,1301 on 22. The extra dot-sheet candidate x1256/y1120
+  is beyond the last epsilon of 20 and 14 px below its foot, grey 133: interlinear blemish (§3.43).
+  Checked all 23 text points and the separate header point x846/y273. No skill, tool or vocabulary change.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 191 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187 or 189.
+Through 192 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
