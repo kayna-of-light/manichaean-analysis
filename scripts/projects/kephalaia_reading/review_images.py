@@ -86,7 +86,7 @@ def page_html(lay: dict) -> str:
              f'{len(lay["strokes"])} strokes')
     notes = [f"<b>l. {c['line']}</b> " + esc(APPARATUS[c["type"]] % c["text"]) for c in lay["corrections"]]
     for a in lay["apparatus"]:
-        where = {"header": "title", "bottom": "below", "quire": "quire"}.get(a["loc"], f"l. {a['loc']}")
+        where = {"header": "title", "top": "above", "bottom": "below", "quire": "quire"}.get(a["loc"], f"l. {a['loc']}")
         where += f" (printed {a['printed_loc']})" if a["printed_loc"] else ""
         parts = [esc(x) for x in [a["lem"], *a["readings"]]]
         for e in a.get("editorial", []):

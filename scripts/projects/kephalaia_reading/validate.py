@@ -57,7 +57,7 @@ def check(path: Path, drafts: Path | None) -> list[str]:
     if ns != list(range(1, len(ns) + 1)):
         errs.append(f"lines not contiguous: {ns}")
     apps = list(root.iterfind(f".//{{{TEI}}}app"))
-    locations = {str(n) for n in ns} | {"header", "bottom"}
+    locations = {str(n) for n in ns} | {"header", "top", "bottom"}
     quire = [a for a in atoms if a.role == "quire-number"]
     signatures = root.findall(f".//{{{TEI}}}fw[@type='signature']")
     if signatures or "z-quire" in zones:
@@ -71,6 +71,8 @@ def check(path: Path, drafts: Path | None) -> list[str]:
             errs.append(f"apparatus loc {app.get('loc')} is not present on the page")
         if app.get("ana") == "#app.quire-start" and app.get("loc") != "quire":
             errs.append("quire-start must refer to the quire signature")
+        if (app.get("loc") == "top") != (app.get("ana") == "#app.top-margin-line"):
+            errs.append("top-margin-line must be used only and always for the upper margin")
     if drafts:
         d = parse_draft(drafts / f"{path.stem}.txt")
         if ("quire" in d) != bool(quire) or (quire and markup_to_plain(d["quire"][1]) != leiden(quire)):
@@ -83,6 +85,8 @@ def check(path: Path, drafts: Path | None) -> list[str]:
         if len(d["apps"]) != len(apps):
             errs.append(f"{len(d['apps'])} apparatus rows in the draft, {len(apps)} in the TEI")
         for a, app in zip(d["apps"], apps):
+            if (a["loc"], "#app." + a["type"]) != (app.get("loc"), app.get("ana")):
+                errs.append(f"apparatus {a['loc']} location or type differs from the draft")
             lem = app.find(f"{{{TEI}}}lem")
             got = [leiden(read_atoms(lem), run_break=";") if lem is not None else ""] + [
                 leiden(read_atoms(x), run_break=";") for x in app.findall(f"{{{TEI}}}rdg")]

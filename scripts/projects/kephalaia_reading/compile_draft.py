@@ -12,7 +12,7 @@ Draft rows:
   margin 19 1053 left | ⲙ+ⲅ+    marginal chapter number beside a line
   note 9 bracket | text         transcriber commentary for a line; category from the vocabulary's "tr" list
   app 13 conjecture | lem | rdg ¦ rdg | note
-                                an editors' footnote: line (as fixed by the margin numerals; or header, bottom),
+                                an editors' footnote: numbered line or header, quire, top, bottom;
                                 type from the vocabulary's "app" list, optional printed=N when the footnote
                                 number differs; lemma and readings in reading markup; English note
 Flags: ekthesis, number, title, kephalaion=N.
