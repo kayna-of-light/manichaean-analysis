@@ -1336,6 +1336,11 @@ Strict method:
   inside the restoration, so counted as restored, unlike x596/y1300 outside. Dot sheet misses the omega point
   x598/y887 on 15, distinct from the two bracketed dots at x547,573 (10×). On 27 the bar x904–962 covers ⲛⲭⲥ
   but only one pixel of ⲙ. The blank on 26 is printed `leer`.
+  **Verification order:** the viewer returned a limit message instead of the last two strips and the check images.
+  I pushed 187 prematurely. After the viewer recovered I read 28–32 at 4× into a separate draft (exact match),
+  checked the footnotes, enlarged letters, lower zones, dots, joins, aligned print and final JPEG, and repeated
+  validation and reconciliation. No XML or image change. A limit message is not an inspection: stop at that line
+  until the scan is visible, before drafting or committing.
 ---
 
 ## 7. Signs and patterns to study
