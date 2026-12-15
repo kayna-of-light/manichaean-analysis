@@ -215,8 +215,9 @@ re-checked).
 | 198 | 82 | 30 | read | 8c700f31 | rejected reading l. 5; dotted ϣ ll. 11, 19; lone bracket l. 14; restored blank inside the bracket crossing ll. 17–18; three unquoted lines reported below the page |
 | 199 | 82 | 33 | read | f07682cf | abrasion and wide spacing l. 12; sixteen lost dots l. 14; unnumbered correction supplies ⟨ⲉ⟩ l. 16; oblique stroke on ϩ l. 26; lone opening bracket l. 33 |
 | 200 | 82 → 83 | 33 | read | 42eee238 | correction supplies ⟨ⲉ⟩ l. 4; 83 opens l. 9, title ll. 10–12 with flank numerals l. 11; abrasion l. 19; two inline queries l. 21; points joined to ⲃ and ⲓ l. 33 |
+| 201 | 83 | 31 | read | 0536b144 | two quoted upper-margin additions without an insertion point; ⟨ⲙ⟩ before barred ⲛ l. 24; high bar over restored ⲥⲏⲣ l. 29; five consecutive points l. 31 |
 
-Next unread page: **201**.
+Next unread page: **202**.
 
 ---
 
@@ -1038,6 +1039,13 @@ Strict method:
     per query, each lemma the immediately preceding word, no replacement, and say where the
     inline `(?)` stands. Do not extend the doubt to the preceding restoration (contrast 89.12),
     supply sublinear points or encode the queries as manuscript signs.
+  - 201, footnote after 24: an arrow points to two later lines in smaller script above the
+    manuscript page. No insertion point is given. Use `app top top-margin-line` for each
+    quotation in order, without lemma. Both begin with `‡`; keep the three and one bare
+    dots and four bracketed dots of the first quotation out of the numbered text. Contrast
+    152.3 (an explicit insertion point) and 165 (quotations below the page).
+  - 201.24: the correction adds only ⟨ⲙ⟩ before ⲛ̄; retain the printed word division (125.21).
+    In the footnote the bar x652–671 covers 10/21 of ⲙ and 8/15 of ⲛ; mark ⲛ alone.
 ---
 
 ## 5. Environment notes
@@ -1567,12 +1575,24 @@ Strict method:
   Reconcile 33 (5/3): ⲃ and ⲓ points touch via single pixels x540/y1680 and x936/y1685
   (grey 125 and 107); the other three under ⲡ, ⲉ and ⲕ start at x919,944,959.
   The closest call is the blurred final ⲉ on 15: the left stem and three arms persist at 10×.
+- **2026-12-15** — Read and compared 201 (83), none skipped. Quoted upper-margin lines:
+  vocabulary `00166aca`, validation and review label `ee20455c`, skill `bf93bbed`.
+  Checked location/type against drafts, wrong-location cases, separate display and exact
+  inverse compilation. All 192 readings validate. The 31 numbered lines have 174 lost
+  and 67 illegible places, 37 letter points and 35 strokes. Sixteen ⲃ unbarred; four ϣ
+  and the quoted ϣ undotted. On 7 the shared bar reaches exactly half of ⲙ; on 15–16 only
+  ⲛ qualifies. On 29 the high stroke spans the three restored letters, not the preceding ⲡ.
+  Checked the four-letter ⲛⲟⲩⲉ on 30 at 8×: no ⲧ. Reconcile 2 (15/14) and 19 (23/22):
+  faint lost dots x759/y365 and x644/y1065, areas 5 and 4, the closest calls. On 7 (8/2)
+  the six bare dots x532,558 and x614,641,667,693 around ⲉ start at y570–571, above
+  cutoff y573. On 3 the contact sheet misses the ⲏ point (x602, centre y413, cutoff
+  y415) and shifts ϥ into its tile; both points confirmed separately at 10×.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 200 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–200.
+Through 201 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–201.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
