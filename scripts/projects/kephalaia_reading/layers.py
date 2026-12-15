@@ -160,10 +160,17 @@ def page_layers(path):
         typ = app.get("ana")[5:]
         lem = app.find(f"{{{TEI}}}lem")
         note = app.find(f"{{{TEI}}}note")
+        parts = [read_atoms(lem) if lem is not None else []] + [
+            read_atoms(x) for x in app.findall(f"{{{TEI}}}rdg")]
         out["apparatus"].append({"page": page, "loc": app.get("loc"), "printed_loc": app.get("n"), "type": typ,
-                                 "en": voc[typ]["en"], "lem": leiden(read_atoms(lem)) if lem is not None else "",
-                                 "readings": [leiden(read_atoms(x)) for x in app.findall(f"{{{TEI}}}rdg")],
+                                 "en": voc[typ]["en"], "lem": leiden(parts[0]),
+                                 "readings": [leiden(part) for part in parts[1:]],
                                  "note": note.text if note is not None else ""})
+        # Part 0 is the lemma. Keep losses in quoted readings out of the numbered text's gap count.
+        editorial = [{"part": i, "id": a.attrs["ana"], "en": vocab()["ed"][a.attrs["ana"]]["en"]}
+                     for i, part in enumerate(parts) for a in part if a.kind == "gap" and a.attrs.get("ana")]
+        if editorial:
+            out["apparatus"][-1]["editorial"] = editorial
     return out
 
 

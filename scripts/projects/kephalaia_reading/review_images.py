@@ -87,7 +87,10 @@ def page_html(lay: dict) -> str:
     for a in lay["apparatus"]:
         where = {"header": "title", "bottom": "below", "quire": "quire"}.get(a["loc"], f"l. {a['loc']}")
         where += f" (printed {a['printed_loc']})" if a["printed_loc"] else ""
-        body = " · ".join(filter(None, [esc(a["lem"]), " ¦ ".join(esc(x) for x in a["readings"]), esc(a["note"])]))
+        parts = [esc(x) for x in [a["lem"], *a["readings"]]]
+        for e in a.get("editorial", []):
+            parts[e["part"]] += f' <i>{esc(e["en"])}</i>'
+        body = " · ".join(filter(None, [parts[0], " ¦ ".join(parts[1:]), esc(a["note"])]))
         notes.append(f"<b>{where}</b> <i>{esc(a['en'])}</i> {body}")
     notes += [f"<b>l. {n['line']}</b> <b>[{esc(n['category'] or '')}]</b> {esc(n['text'])}" for n in lay["notes"]]
     return f"""<section class="sheet">
