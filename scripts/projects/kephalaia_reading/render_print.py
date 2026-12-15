@@ -44,6 +44,10 @@ def page_html(path: Path) -> str:
     keph = " → ".join(str(k["n"]) for k in lay["kephalaia"])
     rows = [f'<div class="row head" style="top:{ymm(133):.2f}mm">Kephalaia, edition p. {lay["page"]}'
             f' · kephalaion {keph}</div>']
+    if "quire_number" in lay:
+        top = ymm(centre(zones["z-quire"]))
+        rows.append(f'<div class="row" style="top:{top:.2f}mm;padding-left:7mm">'
+                    f'<span class="frame">{html.escape(lay["quire_number"]["leiden"])}</span></div>')
     for role, zid, cls in (("page-number", "z-pagenum", "pno"), ("running-head", "z-header", "run")):
         part = leiden([a for a in atoms if a.role == role], html=True)
         inner = f'<span class="frame">{part}</span>' if role == "page-number" else part

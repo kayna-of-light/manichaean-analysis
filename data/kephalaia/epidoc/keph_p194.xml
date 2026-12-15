@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="en">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kephalaia of the Teacher, edition page 194: diplomatic and Leiden transcription</title>
+      </titleStmt>
+      <publicationStmt><p>manichaean-analysis working transcription.</p></publicationStmt>
+      <sourceDesc>
+        <bibl xml:id="edition">Kephalaia (Manichäische Handschriften der Staatlichen Museen Berlin), ed. H. J. Polotsky and
+          A. Böhlig, Stuttgart: Kohlhammer, <biblScope unit="page">194</biblScope>. Restorations, sublinear dots,
+          gap counts and corrections are the editors'.</bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <p>EpiDoc. Read by eye from the page image; gap counts, sublinear dots and supralinear stroke extents verified by
+        measurement on the image. A supralinear stroke is marked on every letter it covers by at least half its width.
+        Spaces are the edition's word division. Facsimile zones are measured line centres. The editors' German
+        statements are not transcribed: each is mapped to an id of the controlled vocabulary
+        data/kephalaia/editorial_vocabulary.json and carried as @ana (ed: statements in the text, app: apparatus
+        footnotes, tr: categories of the transcriber's commentary).</p>
+      <tagsDecl>
+        <rendition xml:id="oblique">supralinear stroke printed obliquely (over ⲥ and ϩ)</rendition>
+      </tagsDecl>
+      <classDecl>
+        <taxonomy xml:id="tr"><category xml:id="tr.bracket"><catDesc>how an unbalanced or cross-line bracket of the edition is encoded</catDesc></category><category xml:id="tr.print"><catDesc>a printing observation: stroke shape or extent (measured), blur, specks, rules</catDesc></category></taxonomy>
+      </classDecl>
+    </encodingDesc>
+    <revisionDesc>
+      <change when="2026-12-15">Compiled from reading draft.</change>
+    </revisionDesc>
+  </teiHeader>
+  <facsimile>
+    <surface xml:id="surface" ulx="0" uly="0" lrx="1553" lry="2258">
+      <graphic url="data/kephalaia/scans/keph_p194.jpg"/>
+      <zone xml:id="z-pagenum" ulx="1150" uly="188" lrx="1430" lry="230"/>
+      <zone xml:id="z-header" ulx="700" uly="228" lrx="1150" lry="270"/>
+      <zone xml:id="z1" ulx="440" uly="281" lrx="1430" lry="323"/>
+      <zone xml:id="z2" ulx="440" uly="323" lrx="1430" lry="365"/>
+      <zone xml:id="z3" ulx="440" uly="363" lrx="1430" lry="405"/>
+      <zone xml:id="z4" ulx="440" uly="405" lrx="1430" lry="447"/>
+      <zone xml:id="z5" ulx="440" uly="445" lrx="1430" lry="487"/>
+      <zone xml:id="z6" ulx="440" uly="487" lrx="1430" lry="529"/>
+      <zone xml:id="z7" ulx="440" uly="528" lrx="1430" lry="570"/>
+      <zone xml:id="z8" ulx="440" uly="569" lrx="1430" lry="611"/>
+      <zone xml:id="z9" ulx="440" uly="611" lrx="1430" lry="653"/>
+      <zone xml:id="z10" ulx="440" uly="651" lrx="1430" lry="693"/>
+      <zone xml:id="z11" ulx="440" uly="692" lrx="1430" lry="734"/>
+      <zone xml:id="z12" ulx="440" uly="734" lrx="1430" lry="776"/>
+      <zone xml:id="z13" ulx="440" uly="774" lrx="1430" lry="816"/>
+      <zone xml:id="z14" ulx="440" uly="816" lrx="1430" lry="858"/>
+      <zone xml:id="z15" ulx="440" uly="857" lrx="1430" lry="899"/>
+      <zone xml:id="z16" ulx="440" uly="898" lrx="1430" lry="940"/>
+      <zone xml:id="z17" ulx="440" uly="938" lrx="1430" lry="980"/>
+      <zone xml:id="z18" ulx="440" uly="980" lrx="1430" lry="1022"/>
+      <zone xml:id="z19" ulx="440" uly="1022" lrx="1430" lry="1064"/>
+      <zone xml:id="z20" ulx="440" uly="1063" lrx="1430" lry="1105"/>
+      <zone xml:id="z21" ulx="440" uly="1105" lrx="1430" lry="1147"/>
+      <zone xml:id="z22" ulx="440" uly="1146" lrx="1430" lry="1188"/>
+      <zone xml:id="z23" ulx="440" uly="1188" lrx="1430" lry="1230"/>
+      <zone xml:id="z24" ulx="440" uly="1228" lrx="1430" lry="1270"/>
+      <zone xml:id="z25" ulx="440" uly="1271" lrx="1430" lry="1313"/>
+      <zone xml:id="z26" ulx="440" uly="1310" lrx="1430" lry="1352"/>
+      <zone xml:id="z27" ulx="440" uly="1352" lrx="1430" lry="1394"/>
+      <zone xml:id="z28" ulx="440" uly="1392" lrx="1430" lry="1434"/>
+      <zone xml:id="z29" ulx="440" uly="1433" lrx="1430" lry="1475"/>
+      <zone xml:id="z30" ulx="440" uly="1475" lrx="1430" lry="1517"/>
+      <zone xml:id="z31" ulx="440" uly="1515" lrx="1430" lry="1557"/>
+      <zone xml:id="z32" ulx="440" uly="1556" lrx="1430" lry="1598"/>
+    </surface>
+  </facsimile>
+  <text>
+    <body>
+      <div type="edition" xml:lang="cop" xml:space="preserve">
+      <ab>
+        <pb n="194" facs="#surface"/>
+        <milestone unit="kephalaion" n="81" type="continued"/>
+        <fw type="pageNum" rend="framed" facs="#z-pagenum"><num value="194"><supplied reason="lost">ⲣϥⲇ</supplied></num></fw>
+        <fw type="header" facs="#z-header"><supplied reason="lost"><g type="diple">&gt;</g> <g type="middot">·</g> ⲛⲕⲉⲫⲁⲗ</supplied>ⲁⲓⲟⲛ <g type="middot">·</g> <g type="diple-reversed">&lt;</g></fw>
+        <lb n="1" facs="#z1"/><supplied reason="lost">ⲁⲩⲱϩⲉ </supplied><hi rend="supraline"><supplied reason="lost">ⲙ</supplied></hi><supplied reason="lost">ⲡⲁ</supplied>ⲙⲏⲧ ⲁⲃⲁⲗ ⲉⲩ<hi rend="supraline">ⲣ</hi>ⲛⲏⲥⲧⲉⲩⲉ ⲙⲙⲏⲛⲉ ⲁ<hi rend="diaeresis">ⲓ</hi>
+        <lb n="2" facs="#z2"/><supplied reason="lost">ⲱⲡ ⲧⲛⲏⲥⲧⲓ</supplied>ⲁ ⲟⲩⲛ ⲉⲧⲉⲣⲉ ⲡⲣⲱⲙⲉ ⲉⲓⲣⲉ <hi rend="supraline">ⲙ</hi>ⲙⲁⲥ <hi rend="supraline">ⲛ</hi>ϯϣⲁⲙ
+        <lb n="3" facs="#z3"/><supplied reason="lost">ⲧⲉ ⲛⲕⲩⲣⲓⲁ</supplied>ⲕⲏ ⲙⲙⲉⲧⲉ <unclear>ⲁ<hi rend="diaeresis">ⲓ</hi></unclear>ϭⲛⲧ<hi rend="supraline" rendition="#oblique">ⲥ</hi> ⲡⲟⲩⲉ ⲡⲟⲩⲉ <hi rend="supraline">ⲛ</hi>ⲛⲓ<supplied reason="lost">ⲉⲕ</supplied>
+        <lb n="4" facs="#z4"/><supplied reason="lost">ⲗⲉⲕⲧⲟⲥ ⲁϥ</supplied>ϫⲡⲟ ⲛⲥⲁϣ<hi rend="supraline">ϥ</hi> ⲛⲁⲅⲅⲉⲗⲟⲥ ϩ<hi rend="supraline">ⲛ</hi> ⲧⲟⲩⲛⲏⲥⲧⲓⲁ ⲁ<hi rend="diaeresis">ⲓ</hi>
+        <lb n="5" facs="#z5"/><supplied reason="lost">ⲱⲡ ⲧ</supplied><unclear>ⲛ</unclear>ⲏⲥⲧⲓⲁ ⲇⲉ <hi rend="supraline">ⲙ</hi>ⲡ<supplied reason="lost">ⲓ</supplied>ⲧⲁⲓⲟⲩ <hi rend="supraline">ⲛ</hi>ⲣⲱⲙⲉ <hi rend="supraline">ⲛ</hi>ϯϣⲁⲙⲧⲉ <hi rend="supraline">ⲛ</hi>ⲕⲩ
+        <lb n="6" facs="#z6"/><supplied reason="lost">ⲣⲓⲁ</supplied>ⲕⲏ ⲁⲩ<hi rend="supraline">ⲣ</hi>ϣⲁⲙⲧ <hi rend="supraline">ⲛ</hi>ϣⲉ ⲧⲁ<hi rend="diaeresis">ⲓ</hi>ⲟⲩ <hi rend="supraline">ⲛ</hi>ⲁⲅⲅⲉⲗⲟⲥ ⲉⲣⲉ ⲥⲁϣ<hi rend="supraline">ϥ</hi>
+        <lb n="7" facs="#z7"/><supplied reason="lost">ⲛⲁⲅ</supplied>ⲅⲉⲗⲟⲥ ⲏⲡ ⲁⲡⲟⲩⲉ ⲁⲡⲟⲩⲉ <hi rend="supraline">ⲛ</hi><hi rend="supraline">ⲛ</hi>ⲉⲕⲗⲉⲕⲧⲟⲥ ⲛⲉⲧϥϫ<unclear>ⲡ</unclear>
+        <lb n="8" facs="#z8"/><supplied reason="lost">ⲁ</supplied>ⲩ <hi rend="supraline">ⲙ</hi>ⲙⲏⲛⲉ ϩ<hi rend="supraline">ⲛ</hi> ⲧ<hi rend="supraline">ϥ</hi>ⲛⲏⲥⲧⲓⲁ ⲉⲧϫⲏⲕ ⲁ<hi rend="diaeresis">ⲓ</hi>ⲱⲡ ϯϣⲁⲙⲧ<supplied reason="lost">ⲉ</supplied>
+        <lb n="9" facs="#z9"/><supplied reason="lost">ⲛ</supplied>ⲕⲩⲣⲓⲁⲕⲏ ⲉⲧⲁ ⲡⲓⲧⲁ<hi rend="diaeresis">ⲓ</hi>ⲟⲩ <hi rend="supraline">ⲛ</hi>ⲣⲱⲙⲉ <hi rend="supraline">ⲣ</hi>ⲛⲏⲥⲧⲉⲩⲉ <hi rend="supraline">ⲛ</hi>ϩⲏⲧⲟⲩ <supplied reason="lost">ⲁ<hi rend="diaeresis">ⲓ</hi></supplied>
+        <lb n="10" facs="#z10"/><supplied reason="lost">ⲕⲁ</supplied>ⲃⲟⲩ ⲛϣⲁⲙⲧ <hi rend="supraline">ⲛ</hi>ⲥⲁⲡ ⲁ<hi rend="diaeresis">ⲓ</hi>ϭⲛⲧ<hi rend="supraline" rendition="#oblique">ⲥ</hi> ⲁ ⲧⲏⲡⲉ ⲛⲛⲁⲅⲅⲉⲗⲟⲥ <supplied reason="lost">ⲉ</supplied>
+        <lb n="11" facs="#z11"/><supplied reason="lost">ⲧⲁⲩ</supplied>ϫⲡⲁⲩ ⲁⲃⲁⲗ <hi rend="supraline">ⲙ</hi>ⲙⲁⲩ <hi rend="supraline">ⲣ</hi>ⲙⲏⲧ <hi rend="supraline">ⲛ</hi>ϣⲉ ⲧⲁ<hi rend="diaeresis">ⲓ</hi>ⲟⲩ <hi rend="supraline">ⲛ</hi>ⲁⲅⲅⲉⲗⲟⲥ ⲁ<hi rend="diaeresis">ⲓ</hi>
+        <lb n="12" facs="#z12"/><hi rend="supraline"><supplied reason="lost">ⲣ</supplied></hi><supplied reason="lost">ⲭⲁⲣⲓ<unclear>ⲍⲉ</unclear> <unclear>ⲛⲉⲩ</unclear></supplied> ⲉⲧⲃⲉ ⲡⲛⲁϭ ⲛ<unclear>ϩⲏ</unclear>ⲩ <hi rend="supraline">ⲙⲛ</hi> ⲡⲁⲅⲁⲑ<supplied reason="lost">ⲟⲛ</supplied> ⲉⲧⲁ<hi rend="diaeresis">ⲓ</hi>ⲉⲉϥ
+        <lb n="13" facs="#z13"/><hi rend="supraline"><supplied reason="lost">ⲛ</supplied></hi><supplied reason="lost">ϯ</supplied><unclear>ϣⲁⲙ</unclear>ⲧⲉ<g type="unpaired-bracket">]</g> <unclear>ⲛ</unclear>ⲕⲩⲣⲓⲁⲕⲏ ⲁⲗⲗⲁ ⲁ<hi rend="diaeresis">ⲓ</hi>ⲧⲕⲧⲁ<hi rend="diaeresis">ⲓ</hi> ⲁⲛ ⲁ<supplied reason="lost"><hi rend="diaeresis">ⲓ</hi>ⲙ</supplied><unclear>ⲕ</unclear>ⲁϩ <hi rend="supraline">ⲛ</hi>
+        <lb n="14" facs="#z14"/><supplied reason="lost">ϩⲏⲧ</supplied> ⲁ<hi rend="diaeresis">ⲓ</hi>ⲃ<unclear>ⲓ</unclear> ϩ<unclear>ⲁ</unclear> <gap reason="illegible" quantity="3" unit="character"/> ϫⲉ <gap reason="illegible" quantity="2" unit="character"/> ϫ ⲁ ⲡⲓⲣⲱⲙⲉ <hi rend="supraline">ⲣ</hi>ⲛⲁⲃⲉ ⲉ<unclear>ⲧⲃⲉ</unclear> <unclear>ⲛ</unclear>ⲥⲉϫⲉ<gap reason="lost" quantity="1" unit="character"/>
+        <lb n="15" facs="#z15"/><gap reason="lost" quantity="10" unit="character"/> <gap reason="illegible" quantity="1" unit="character"/> ⲧ <gap reason="illegible" quantity="4" unit="character"/> ⲉⲧⲃⲉ ⲟⲩⲉⲕⲕⲗⲏⲥⲓⲁ ⲁⲕⲁ<unclear>ⲧ</unclear><supplied reason="lost">ⲥ</supplied>
+        <lb n="16" facs="#z16"/><gap reason="lost" quantity="4" unit="character"/>ⲉ <gap reason="illegible" quantity="9" unit="character"/> ⲁⲥ<hi rend="supraline">ⲙⲛ</hi>ⲧ<hi rend="supraline" rendition="#oblique">ⲥ</hi> ⲏ ⲉⲧⲃⲉ ⲕⲉ<unclear>ⲗⲁⲩ</unclear>ⲉ ⲛⲭⲣⲉⲓⲁ
+        <lb n="17" facs="#z17"/><gap reason="illegible" quantity="4" unit="character"/> ⲡⲁⲛⲧ <gap reason="illegible" quantity="8" unit="character"/> ⲟⲩ<hi rend="supraline">ⲛ</hi>ⲧⲉϥ ⲛⲁⲃⲉ <hi rend="supraline">ⲙ</hi>ⲙⲉⲩ ϩ<hi rend="supraline">ⲛ</hi> ⲛⲉ<hi rend="diaeresis">ⲓ</hi>
+        <lb n="18" facs="#z18"/><gap reason="illegible" quantity="2" unit="character"/> ϯ<hi rend="supraline">ⲣ</hi><unclear>ⲛⲁⲃⲉ</unclear> ϩⲱⲱⲧ ϯϣ<unclear>ⲗⲏⲗ</unclear> ⲉⲡⲉⲓⲇⲏ ϯ<hi rend="supraline">ⲣ</hi>ⲕⲉⲗⲉⲩⲉ <hi rend="supraline">ⲙ</hi>ⲙ<gap reason="lost" quantity="1" unit="character"/>
+        <lb n="19" facs="#z19"/><gap reason="illegible" quantity="3" unit="character"/> <unclear>ⲃ</unclear>ⲉ <gap reason="illegible" quantity="1" unit="character"/> ⲉⲓ ⲁⲥⲙ<hi rend="supraline">ⲛ</hi>ⲧⲟⲩ <gap reason="illegible" quantity="1" unit="character"/> <gap reason="lost" quantity="2" unit="character"/> <gap reason="illegible" quantity="1" unit="character"/> <unclear>ϣ</unclear>ⲁ<hi rend="diaeresis">ⲓ</hi>ϫⲛⲟⲩ<hi rend="diaeresis">ⲓ</hi> ϩ<hi rend="supraline">ⲙ</hi> ⲡⲁϩⲏⲧ
+        <lb n="20" facs="#z20"/><gap reason="illegible" quantity="9" unit="character"/> ⲁⲡ ⲉ<hi rend="diaeresis">ⲓ</hi>ϫⲱ <hi rend="supraline">ⲙ</hi>ⲙ<unclear>ⲁⲥ</unclear> <gap reason="illegible" quantity="3" unit="character"/> ⲙⲡⲣ<supplied reason="lost">ⲏ</supplied><unclear>ⲧ</unclear><supplied reason="lost">ⲉ</supplied>
+        <lb n="21" facs="#z21"/><gap reason="illegible" quantity="8" unit="character"/> ⲟⲩⲁⲉⲉϥ ⲛϥ <gap reason="illegible" quantity="8" unit="character"/> ⲛ<hi rend="supraline">ϥ</hi> <gap reason="illegible" quantity="2" unit="character"/> ϣⲉ ⲁⲣ<gap reason="lost" quantity="2" unit="character"/>
+        <lb n="22" facs="#z22"/><gap reason="illegible" quantity="3" unit="character"/> ⲛ<hi rend="supraline">ⲛ</hi><hi rend="supraline">ⲙ</hi> <gap reason="illegible" quantity="4" unit="character"/> <hi rend="supraline">ⲛϥ</hi>ϫⲓϩⲣⲉ <gap reason="illegible" quantity="7" unit="character"/> ⲛ<hi rend="supraline" rendition="#oblique">ϩ</hi> <gap reason="illegible" quantity="5" unit="character"/> ϫⲉ <hi rend="supraline">ⲛϥ</hi><gap reason="lost" quantity="2" unit="character"/>
+        <lb n="23" facs="#z23"/><gap reason="illegible" quantity="3" unit="character"/> ⲁⲣⲁⲩ <gap reason="illegible" quantity="7" unit="character"/> <hi rend="supraline">ⲛ</hi>ϩⲟⲩⲉ <gap reason="illegible" quantity="5" unit="character"/> <unclear>ⲁ<hi rend="diaeresis">ⲓ</hi></unclear> ⲟⲩ<hi rend="supraline">ⲛ</hi> <gap reason="illegible" quantity="2" unit="character"/> <unclear>ⲏϫ</unclear> ⲙⲡⲉ<hi rend="diaeresis">ⲓ</hi> <gap reason="illegible" quantity="2" unit="character"/>
+        <lb n="24" facs="#z24"/><gap reason="illegible" quantity="3" unit="character"/> ⲛⲉ ϩⲁⲧⲛ ⲡⲛⲟⲩⲧⲉ ⲉⲧⲛⲁ <gap reason="illegible" quantity="4" unit="character"/> ϥ ⲟⲩⲁⲉⲉϥ <hi rend="supraline">ⲛϥ</hi>ⲃⲓ <unclear>ϩ</unclear><supplied reason="lost">ⲁ</supplied>
+        <lb n="25" facs="#z25"/><gap reason="illegible" quantity="8" unit="character"/> ⲉϥ<hi rend="supraline">ⲛ</hi>ϩⲟⲩⲟ ⲁ <gap reason="illegible" quantity="3" unit="character"/> ⲛⲁⲥⲉϫⲉ <gap reason="illegible" quantity="10" unit="character"/>
+        <lb n="26" facs="#z26"/><unclear>ⲡ</unclear>ⲧⲱϣ ⲛⲧⲟⲩⲉⲕⲕⲗⲏⲥⲓⲁ ϯⲛⲟⲩ ϯⲧⲱⲃ<hi rend="supraline" rendition="#oblique">ϩ</hi> <hi rend="supraline">ⲙ</hi>ⲙⲁⲕ ⲡⲁϫ<supplied reason="lost">ⲁ<hi rend="diaeresis">ⲓ</hi>ⲥ</supplied>
+        <lb n="27" facs="#z27"/>ϫ<supplied reason="lost">ⲉ</supplied> <gap reason="illegible" quantity="3" unit="character"/> ⲉⲓ <gap reason="illegible" quantity="3" unit="character"/> ⲡϩⲱⲃ <hi rend="supraline">ⲣ</hi>ϣⲉⲩ <gap reason="illegible" quantity="3" unit="character"/> ⲉϥϯ<hi rend="supraline">ⲙ</hi>ⲧⲁϩ ⲁⲁⲗⲧ ⲁⲣⲁ<hi rend="diaeresis">ⲓ</hi> ⲟⲩⲁ<supplied reason="lost">ϩ</supplied>
+        <lb n="28" facs="#z28"/><supplied reason="lost">ⲉ</supplied>ⲉⲧ ⲧⲱⲧ ⲡⲁϩⲏⲧ <hi rend="supraline">ⲛ</hi>ⲕ<supplied reason="lost">ⲥⲩⲛⲭⲱ</supplied>ⲣⲉ ⲛⲏ<hi rend="diaeresis">ⲓ</hi> ⲧⲁⲁⲗⲧ ⲁⲩⲥⲁ<unclear>ⲡ</unclear><supplied reason="lost">ⲥⲡ</supplied>
+        <lb n="29" facs="#z29"/><gap reason="lost" quantity="3" unit="character"/> ⲣⲉⲓⲁⲡ <gap reason="illegible" quantity="3" unit="character"/> ⲛ<hi rend="supraline" rendition="#oblique">ϩ</hi> ⲧⲁⲙⲁϩⲉ <unclear>ϩⲛ</unclear> ⲧⲙⲏⲧⲉ <hi rend="supraline"><unclear>ⲛ</unclear></hi>ⲛⲁⲥⲛⲏⲩ <hi rend="supraline">ⲛ</hi>ⲧ<unclear>ϩ</unclear><supplied reason="lost">ⲉ</supplied>
+        <lb n="30" facs="#z30"/><hi rend="supraline"><supplied reason="lost">ⲛ</supplied></hi><hi rend="supraline">ⲙ</hi>ⲡⲣⲉⲥⲃⲩⲧⲉⲣⲟⲥ <hi rend="supraline">ⲣ</hi>ⲡⲓϩⲙⲁⲧ ⲛⲏ<hi rend="diaeresis">ⲓ</hi> ⲕⲁ<supplied reason="lost">ⲁ</supplied><unclear>ⲧ</unclear> ⲁⲃⲁⲗ <hi rend="supraline">ⲛ</hi>ϯ <gap reason="illegible" quantity="3" unit="character"/>
+        <lb n="31" facs="#z31"/><hi rend="supraline"><supplied reason="lost">ⲛ</supplied></hi><supplied reason="lost">ⲧ</supplied>ⲡⲁⲧⲣⲱⲛⲓⲁ ⲛ<hi rend="supraline">ⲛ</hi>ⲛⲟⲩⲧⲉ ⲙ<hi rend="supraline">ⲛ</hi> <hi rend="supraline">ⲛ</hi>ⲁⲅ<supplied reason="lost">ⲅⲉⲗⲟⲥ</supplied> <space extent="unknown" unit="character"/>
+        <lb n="32" facs="#z32" rend="ekthesis"/><unclear><hi rend="large">ⲧ</hi></unclear>ⲟⲧⲉ <hi rend="supraline">ⲛ</hi>ⲧⲁⲣⲉ ⲡⲁⲡⲟⲥⲧⲟⲗⲟⲥ ⲥⲱⲧⲙⲉ <supplied reason="lost">ⲙⲡⲓⲥⲉϫⲉ ⲙⲡⲙⲁⲑⲏ</supplied>
+      </ab>
+      </div>
+      <div type="commentary">
+        <p n="4" ana="#tr.print">The bar at x1079–1099 covers 46% of hori and 64% of nu: nu alone. The tip of the lower return at x1087, y433 is below the x-height (y419–432).</p>
+        <p n="12" ana="#tr.print">Five points inside the first bracket pair at x678, 694, 727, 742, 755. The bar at x1068–1087 covers mu and nu by 50% and 57%.</p>
+        <p n="13" ana="#tr.bracket">The first closing bracket follows ti. A second after epsilon has no opener. The intervening shai, alpha and mu have separate points, the first inside the bowl at x642.</p>
+        <p n="15" ana="#tr.print">Ten lost dots at x593–830. Outside the brackets one dot at x866, then tau and four more dots.</p>
+        <p n="16" ana="#tr.print">Four lost dots before epsilon, nine bare dots after it. The bar at x1001–1020 covers mu and nu by 50% and 53%.</p>
+        <p n="19" ana="#tr.print">The bar at x815–834 covers mu and nu by 48% and 57%: nu alone. One dot at x912, two in brackets at x948 and 974, one outside at x1010. A separate point inside the shai bowl at x1041.</p>
+        <p n="21" ana="#tr.print">The bar at x1170–1186 covers nu and fai by 47% and 54%: fai alone. On 22 the two bars cover both (53% and 57%, 53% and 62%); on 24 both again (53% and 54%).</p>
+        <p n="25" ana="#tr.print">Eight, three and ten illegible dots, the last run at x1149–1388. All three runs are unbracketed.</p>
+        <p n="31" ana="#tr.print">Three consecutive nus. The bar at x801–819 covers the first by 47% and the second by 60%: the second alone.</p>
+        <p n="32" ana="#tr.print">A separate point at x557, y1597 under the enlarged tau in the margin, below the ordinary dot band.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

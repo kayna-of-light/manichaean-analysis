@@ -12,7 +12,6 @@ from pathlib import Path
 
 from model import REPO, TEI, TEI_DIR, XML, read_tei
 
-HALF = 21
 MARKS = {"supplied-lost": ("[", "]"), "supplied-omitted": ("⟨", "⟩"), "surplus": ("{", "}"), "add": ("\\", "/"),
          "sic": ("«", "»"), "del": ("⟦", "⟧")}
 SIGNS = {"diple": ">", "diple-reversed": "<", "middot": "·", "dicolon-dash": "§", "unpaired-bracket": "‡",
@@ -53,9 +52,8 @@ def markup(atoms) -> str:
                 elif runs[a.stroke] == 1:
                     t += "-"
                 else:
-                    if prev_stroke is not None and prev_stroke != a.stroke and runs.get(prev_stroke, 0) > 1 \
-                            and out and out[-1].endswith("+"):
-                        raise ValueError("two adjacent stroke runs cannot be expressed in draft markup")
+                    if prev_stroke != a.stroke and runs.get(prev_stroke, 0) > 1:
+                        out.append(";")
                     t += "+"
             out.append(t)
             prev_stroke = a.stroke
@@ -92,12 +90,15 @@ def decompile(path: Path) -> str:
     tree, atoms = read_tei(path)
     root = tree.getroot()
     ns = {"t": TEI}
-    zone = {z.get(f"{{{XML}}}id"): int(z.get("uly")) + HALF for z in root.iter(f"{{{TEI}}}zone")}
+    zone = {z.get(f"{{{XML}}}id"): (int(z.get("uly")) + int(z.get("lry"))) // 2
+            for z in root.iter(f"{{{TEI}}}zone")}
     page = path.stem[-3:]
     rows = [f"page {page}"]
     cont = next(a for a in atoms if a.kind == "milestone" and a.attrs.get("type") == "continued")
     rows.append(f"continues {cont.attrs['n']}")
     rows.append(f"pagenum {zone['z-pagenum']} | " + markup([a for a in atoms if a.role == "page-number"]))
+    if "z-quire" in zone:
+        rows.append(f"quire {zone['z-quire']} | " + markup([a for a in atoms if a.role == "quire-number"]))
     rows.append(f"header {zone['z-header']} | " + markup([a for a in atoms if a.role == "running-head"]))
     flags_next = []
     lines: dict[int, list] = {}

@@ -57,22 +57,40 @@ def check(path: Path, drafts: Path | None) -> list[str]:
     if ns != list(range(1, len(ns) + 1)):
         errs.append(f"lines not contiguous: {ns}")
     apps = list(root.iterfind(f".//{{{TEI}}}app"))
+    locations = {str(n) for n in ns} | {"header", "top", "bottom"}
+    quire = [a for a in atoms if a.role == "quire-number"]
+    signatures = root.findall(f".//{{{TEI}}}fw[@type='signature']")
+    if signatures or "z-quire" in zones:
+        if (len(signatures) != 1 or signatures[0].get("facs") != "#z-quire"
+                or signatures[0].get("rend") != "framed" or not any(a.num for a in quire)):
+            errs.append("expected one framed quire numeral linked to z-quire")
+    if quire:
+        locations.add("quire")
     for app in apps:
-        if app.get("loc") not in {str(n) for n in ns} | {"header", "bottom"}:
-            errs.append(f"apparatus loc {app.get('loc')} is not a line of the page")
+        if app.get("loc") not in locations:
+            errs.append(f"apparatus loc {app.get('loc')} is not present on the page")
+        if app.get("ana") == "#app.quire-start" and app.get("loc") != "quire":
+            errs.append("quire-start must refer to the quire signature")
+        if (app.get("loc") == "top") != (app.get("ana") == "#app.top-margin-line"):
+            errs.append("top-margin-line must be used only and always for the upper margin")
     if drafts:
         d = parse_draft(drafts / f"{path.stem}.txt")
+        if ("quire" in d) != bool(quire) or (quire and markup_to_plain(d["quire"][1]) != leiden(quire)):
+            errs.append("quire signature differs from the draft")
         for n, _, _, markup in d["lines"]:
-            want, got = markup_to_plain(markup), leiden(by.get(n, []))
+            # Plain combining overlines alone cannot distinguish adjacent shared strokes.
+            want, got = markup_to_plain(markup, run_break=";"), leiden(by.get(n, []), run_break=";")
             if want != got:
                 errs.append(f"l.{n} round trip differs:\n   draft {want}\n   tei   {got}")
         if len(d["apps"]) != len(apps):
             errs.append(f"{len(d['apps'])} apparatus rows in the draft, {len(apps)} in the TEI")
         for a, app in zip(d["apps"], apps):
+            if (a["loc"], "#app." + a["type"]) != (app.get("loc"), app.get("ana")):
+                errs.append(f"apparatus {a['loc']} location or type differs from the draft")
             lem = app.find(f"{{{TEI}}}lem")
-            got = [leiden(read_atoms(lem)) if lem is not None else ""] + [
-                leiden(read_atoms(x)) for x in app.findall(f"{{{TEI}}}rdg")]
-            want = [markup_to_plain(a["lem"]) if a["lem"] else ""] + [markup_to_plain(x) for x in a["rdgs"]]
+            got = [leiden(read_atoms(lem), run_break=";") if lem is not None else ""] + [
+                leiden(read_atoms(x), run_break=";") for x in app.findall(f"{{{TEI}}}rdg")]
+            want = [markup_to_plain(x, run_break=";") for x in [a["lem"], *a["rdgs"]]]
             if got != want:
                 errs.append(f"apparatus {a['loc']} round trip differs: {want} / {got}")
         notes = [(p.get("n"), p.get("ana"), p.text) for p in

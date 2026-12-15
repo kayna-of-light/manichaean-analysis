@@ -13,7 +13,7 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-from model import IMAGES, OUT, REPO
+from model import IMAGES, OUT, REPO, RUN_BREAK_HTML
 
 ASSETS = Path(__file__).parent / "assets"
 PAGES = OUT / "layers" / "pages"
@@ -59,7 +59,9 @@ def page_html(lay: dict) -> str:
     Image.open(IMAGES / f"{stem}.jpg").convert("L").crop((X0, Y0, X1, Y1)).save(crop, quality=92)
     scan_w = int((X1 - X0) * K)
     esc = html.escape
-    rows = [f'<div class="row side" style="top:{ypx(215):.0f}px;padding-left:34px">page number '
+    quire = (f'quire <span class="frame">{esc(lay["quire_number"]["leiden"])}</span> &nbsp;·&nbsp; '
+             if "quire_number" in lay else "")
+    rows = [f'<div class="row side" style="top:{ypx(215):.0f}px;padding-left:34px">{quire}page number '
             f'<span class="frame">{esc(lay["page_number"]["leiden"])}</span> &nbsp;·&nbsp; running title '
             f'{esc(lay["running_head"]["leiden"])}</div>']
     margins = {}
@@ -73,8 +75,9 @@ def page_html(lay: dict) -> str:
                 if line["n"] in margins else "")
         ed = "".join(f'<span class="ed">{esc(e["en"])}</span>' for e in lay["editorial"]
                      if e["line"] == line["n"] and e["id"] != "vacat")
+        text = RUN_BREAK_HTML.join(esc(part) for part in line.get("leiden_parts", [line["leiden"]]))
         rows.append(f'<div class="row{cls}" style="top:{y:.0f}px"><span class="no">{line["n"]}</span>'
-                    f'<span class="tx">{esc(line["leiden"])}</span>{ed}{side}</div>'
+                    f'<span class="tx">{text}</span>{ed}{side}</div>'
                     f'<div class="guide" style="top:{y:.0f}px"></div>')
     keph = " → ".join(str(k["n"]) for k in lay["kephalaia"])
     stats = (f'{len(lay["lines"])} lines · {len(lay["letters"])} letters · '
@@ -83,9 +86,12 @@ def page_html(lay: dict) -> str:
              f'{len(lay["strokes"])} strokes')
     notes = [f"<b>l. {c['line']}</b> " + esc(APPARATUS[c["type"]] % c["text"]) for c in lay["corrections"]]
     for a in lay["apparatus"]:
-        where = {"header": "title", "bottom": "below"}.get(a["loc"], f"l. {a['loc']}")
+        where = {"header": "title", "top": "above", "bottom": "below", "quire": "quire"}.get(a["loc"], f"l. {a['loc']}")
         where += f" (printed {a['printed_loc']})" if a["printed_loc"] else ""
-        body = " · ".join(filter(None, [esc(a["lem"]), " ¦ ".join(esc(x) for x in a["readings"]), esc(a["note"])]))
+        parts = [esc(x) for x in [a["lem"], *a["readings"]]]
+        for e in a.get("editorial", []):
+            parts[e["part"]] += f' <i>{esc(e["en"])}</i>'
+        body = " · ".join(filter(None, [parts[0], " ¦ ".join(parts[1:]), esc(a["note"])]))
         notes.append(f"<b>{where}</b> <i>{esc(a['en'])}</i> {body}")
     notes += [f"<b>l. {n['line']}</b> <b>[{esc(n['category'] or '')}]</b> {esc(n['text'])}" for n in lay["notes"]]
     return f"""<section class="sheet">

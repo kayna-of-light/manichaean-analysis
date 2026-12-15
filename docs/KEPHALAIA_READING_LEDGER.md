@@ -200,8 +200,27 @@ re-checked).
 | 183 | 75 → 76 | 33 | audited | 16007c9 | pilot page; audited 2026-12-10: strokes 1, 4, 32 (→ both) |
 | 184 | 76 | 33 | read | 09788bd7 | different abbreviation bars ll. 3, 6, 17; unclosed restoration l. 10; dotted ϣ l. 14; faint rho dot l. 22 |
 | 185 | 76 | 32 | read | b5abd343 | dotted ϣ ll. 19, 25; three distinct bracket cases ll. 28–31; mixed damage l. 32 |
+| 186 | 76 | 31 | read | 442e71c7 | ϩ above l. 14; faint third gap dot and thick iota foot l. 19; dotted ϣ ll. 22, 28; printed blank l. 24 |
+| 187 | 76 | 32 | read | b86a0471 | ⟨ⲛ⟩ l. 1; dotted enlarged alpha l. 11; above-line word with restored ending l. 21; printed blank, enlarged tau and ⟨ⲗⲟ⟩ l. 26; no dotted ϣ |
+| 188 | 76 → 77 | 33 | read | f9ef0bc6 | dotted ϣ ll. 3, 22; block l. 9; 27 dots l. 11; ⲏ above l. 12; unclosed bracket l. 15; enlarged dotted tau l. 19; double sigma l. 27; chapter number and title ll. 30–31 |
+| 189 | 77 | 31 | read | 8227ec06 | printed blanks ll. 1–5; second tau above l. 16; repeated tau only in the footnote ll. 16–17; bars across brackets ll. 17, 20; no dotted ϣ |
+| 190 | 77 → 78 | 31 | read | 77d713bd | chapter-end point l. 10; title ll. 12–13; dotted ϣ ll. 5, 15, 23; corrections ll. 17, 22; empty brackets then blank l. 18; repetition l. 26; block l. 30 |
+| 191 | 78 → 79 | 32 | read | 1e0509fc | dicolon-dash then blank l. 8; number and title ll. 9–10; block l. 13; ϯⲯ l. 16; editorial judgement l. 23; 16 lost letters l. 31; no dotted ϣ |
+| 192 | 79 → 80 | 33 | read | 748be31b | dotted header ⲛ; ⲡ̄ after blank l. 3, title ll. 4–5 with two more ⲡ̄; dotted ⲓ without/with diaeresis ll. 13/31; six lost dots l. 32; no dotted ϣ |
+| 193 | 80 → 81 | 34 | read | 4321b912 | framed dotted ⲑ (quire 9); conjecture l. 3; open restoration l. 20; numeral l. 23 and title ll. 24–25, eight dotted letters on 24; no dotted ϣ |
+| 194 | 81 | 32 | read | ffea57b4 | five points in restoration l. 12; second closing bracket l. 13; dotted ϣ ll. 13, 19; ten lost dots l. 15, ten illegible at end of l. 25; printed blank l. 31; enlarged dotted ⲧ l. 32 |
+| 195 | 81 | 31 | read | 9677bb07 | sixteen lost dots with letters l. 1; blurred ⲛ l. 9; shared high strokes ll. 14, 27; fourteen lost dots then dotted ⲭ l. 31; abraded bottom fragment; no dotted ϣ |
+| 196 | 81 | 34 | read | fbaa2971 | sixteen lost dots then ⲝ l. 1; mixed restorations ll. 2, 19, 20; abrasion and lone bracket l. 23; ϯϯ l. 24; empty ll. 32–33, repeated 81 l. 34; no dotted ϣ |
+| 197 | 81 → 82 | 35 | read | 0c08ea80 | restored 82 l. 1, title ll. 2–3; adjacent shared bars l. 15; earlier ⲁ l. 18; dotted ϣ ll. 22, 32; queried restoration l. 33; abrasion l. 34; twelve lost dots l. 35 |
+| 198 | 82 | 30 | read | 8c700f31 | rejected reading l. 5; dotted ϣ ll. 11, 19; lone bracket l. 14; restored blank inside the bracket crossing ll. 17–18; three unquoted lines reported below the page |
+| 199 | 82 | 33 | read | f07682cf | abrasion and wide spacing l. 12; sixteen lost dots l. 14; unnumbered correction supplies ⟨ⲉ⟩ l. 16; oblique stroke on ϩ l. 26; lone opening bracket l. 33 |
+| 200 | 82 → 83 | 33 | read | 42eee238 | correction supplies ⟨ⲉ⟩ l. 4; 83 opens l. 9, title ll. 10–12 with flank numerals l. 11; abrasion l. 19; two inline queries l. 21; points joined to ⲃ and ⲓ l. 33 |
+| 201 | 83 | 31 | read | 0536b144 | two quoted upper-margin additions without an insertion point; ⟨ⲙ⟩ before barred ⲛ l. 24; high bar over restored ⲥⲏⲣ l. 29; five consecutive points l. 31 |
+| 202 | 83 | 33 | read | 9baf2efb | replacement l. 5 and queried reading l. 6 in apparatus only; split ϫ l. 10; stain beside fifth lost dot l. 27; joined ⲓ point l. 30; word not understood l. 33 |
+| 203 | 83 | 32 | read | 79603476 | above-line ⲃ l. 5; dotted ϣ l. 10; two different forms corrected to ϩⲃⲏⲧⲉ ll. 11, 15; unmarked blank l. 16; cross-reference without a unique target l. 28 |
+| 204 | 83 → 84 | 33 | read | 1548ea52 | added-later ϩ ll. 6, 15; added-above ⲥ l. 7; parallel l. 9; dot under ⲡ l. 20 verified below dotsheet cutoff |
 
-Next unread page: **186**.
+Next unread page: **205**.
 
 ---
 
@@ -431,6 +450,31 @@ Strict method:
    letters (`h.py info`-style column list on the word's band). §3.54 holds: a letter count is taken for every word whose spelling is "normalised"
    by habit (ⲱⲟⲩ/ⲱⲩ, ϯⲧ/ϯ), not only where the sheet looks odd. Footnote Coptic is read at 5× like the text: two footnote conjectures were
    wrong (10.5 ⲧϣⲛⲏ for ⲧϣⲏⲛ; 14.12 ⲁⲧⲛⲡⲁⲛⲧ̣ⲓ̣ⲇ̣ⲓ̣ⲕ̣ⲟ̣ⲥ̣, no stroke and two more dots).
+58. **A whole row of missing contact tiles (2026-12-15, 194.13).** The dot sheet found no points: its baseline at y806
+   put the minimum point centre at y809, below all five. If a whole row is pink, check the baseline against
+   the scan and pair the points independently (§3.56). Here a 10× zoom confirms ϣ, ⲁ, ⲙ, ⲛ and ⲕ at x642,662,683,760,1258.
+   Also look below the window for an enlarged initial (194.32, ⲧ at x557/y1597).
+59. **Two counting errors can cancel (195.15, 2026-12-15).** Reconcile gives 10/10, but it includes the
+   foot of the margin digit at x486/y881 and misses the faint sixth dot at x1125/y884 (area 5). Check
+   the individual positions on a long run even when the totals agree (§3.2, §3.5). The fifth and seventh
+   dots at x1098 and 1151 flank a visible sixth at 10×; spacing alone would not supply it.
+60. **A false contact tile on an empty row (196.33, 2026-12-15).** Check the row boundaries before
+   treating a tile as a letter point. The bar of the numeral on 34 sets the detector's baseline to
+   y1664; the window then clips the top of ⲁ at x997–1001, y1676–1679. At 10× the stem continues
+   below the cutoff. The body of 33 is empty, as is 32; neither gets a dot, loss or vacancy (§4, 165.26).
+61. **Two shared bars need not have a bare letter between them (197.15, 2026-12-15).** Measure
+   each level separately. At y900, x797–814 covers 8/15 of ⲛ and 7/13 of ϥ. At y891–893, x819–859
+   covers only 2/13 of ϥ but all of ⲑ and 14/16 of ⲃ. The short run at x847–854 is the top of ⲃ.
+   Check that the two groups survive compilation, not just that all four letters look barred.
+62. **A white seam through one letter (202.10, 2026-12-15).** Before ⲉ, x927–947 has two
+   ink groups. At 12× the same narrow vertical break interrupts both the crossing and the
+   flat base of ϫ. Compare the intact ϫ in the same line and at 202.1: one letter, not two
+   signs or a gap. Check the whole outline when a column count gives an extra group.
+63. **A small dot below the dot-sheet cutoff (204.20, 2026-12-15).** `dotsheet.py` excludes
+   components below 9 px; it misses the 8-pixel dot under ⲡ at x901/y1118 and pairs the next
+   detected dot at x918 under ⲟ with ⲡ. Decided: on a count mismatch, check dots at 8× and assign
+   them by letter columns before accepting contact-sheet labels; here the points are under ⲛ
+   (x603), ⲡ (x901) and ⲟ (x918).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -922,6 +966,110 @@ Strict method:
     illegible dots.
   - 185.31 "Rest nicht zu lesen" → `illegible`, not `not-read`. 185.32 "teils zerstört, teils unlesbar" →
     `destroyed-illegible:line` (lost because destruction is named); one line, no invented division between the two conditions.
+  - 186.19: count the visible diagonal remnant x951/y1066 as the third of ten illegible dots. Four pixels below grey
+    150, darkest 101, at the height and pitch of the dots x923 and x975. Spacing alone would not suffice. The iota
+    x1183 has a thick foot but no pale neck (darkest 68 on y1067) and ends at y+10 like the plain iota in 186.22;
+    unlike 171.28, no distinct dot below the normal end of the stem. Compare the detached dot at y+14 in 186.6.
+  - 187.1: keep the printed barred nu and first rho, supplying a second nu after the first. The apparatus reading has
+    neither bar (113.37). Do not extend the correction to 12 or 23. Affirmative "x zu lesen" (187.26) is a correction
+    like "Lies x": supply only the missing ⟨ⲗⲟ⟩. Distinguish the negative statement of 185.31.
+  - 187.21: the five dots x802–871 in the above-line footnote correspond to exactly five restored letters directly
+    after the four named letters. Enclose the whole word, including its bracketed ending, in `\…/`. Keep the five
+    dots in the apparatus lemma only. The scope over the restoration is inferred from this match.
+  - 188.9: one baseline dot x595 before a grey block x621 at the normal 26 px pitch → `. ▪`, one illegible
+    letter and a separate sign, not two dots or punctuation. On 188.15 close the loss after six dots x565–698
+    before the extant text, with a `bracket` note (35.31). On 188.27 keep both printed final sigmas; the
+    editors' shorter reading belongs only in the apparatus.
+  - 189.16: "Zweites x in y über der Zeile" identifies the second tau (129.27). Mark that tau above the line;
+    keep the oblique over ϩ and diaeresis on ⲓ in the text, neither in the lemma. The next note quotes
+    ⲕ̣[ⲱ]ⲧ̣ at the end of 16 and ⲧⲉ at the start of 17, calling tau a dittography. The printed line ends
+    at the closing bracket after omega. Keep both occurrences in the `app.dittography` lemma on 17 only:
+    do not supply the dotted tau on 16 or mark the sole printed tau of the pair as surplus on 17 (contrast 178.4–5).
+  - 189.19: a round mark x1082/y1050 over the right tip of tau inside a word has neither a stroke's length or
+    slope nor the interword position of a high point (144.28). Record in a print note, not as a sign.
+  - 190.8: close the restoration opened at x1079 at line end (as 184.10); 9 has its own opener. On 10 the
+    isolated baseline point after the word space ends the chapter (as 34.12). In contrast, the single dots
+    opening 25 and 30 stand at gap pitch before epsilon and a block respectively: one illegible letter each.
+  - 190.18: empty brackets x963–1044 and the following printed `leer` are separate: uncounted loss then blank.
+    On 25–26 the shared bar distinguishes the occurrence quoted in the dittography note: mark the opening
+    phrase of 26 as surplus, not its unbarred counterpart on 25. On 22 keep both ⲟⲩ in the text: the shorter
+    reading is explicitly a correction, not a statement of dittography.
+  - 191.23: "Der Text ist nicht in Ordnung" → `app.text-defective` at the cited line, with neither lemma
+    nor reading. The editors identify no word and offer no correction. Do not attach `sic` to the whole
+    line or to the letters beside the gap. Retain the four illegible dots and the two dotted letters.
+  - 193, above the header: the framed numeral at upper left, identified by the editors as the start of
+    quire 9, is a manuscript signature (`quire 211 | ⲑ_` → framed `fw type="signature"` with its own
+    zone and `num value="9"`). It is not a second page number or a chapter. The frame is not a stroke.
+    Keep the detached point x505/y221 (seven pixels below grey 150, darkest 119). The editors quote
+    undotted theta: `app.quire-start` at `quire`, quotation as lemma, no replacement.
+  - 193.24: `dotsheet.py` covers text lines, not titles. Check dotted title letters independently at
+    high magnification (§3.56): here eight points x927,945,964,981,996,1012,1026,1039, one per letter.
+  - 195, below 31: the closing bracket, five letters and abrasion belong together in the reading of
+    `app bottom margin-line`, without a lemma: `‡ⲧⲉϩⲁⲕ ⁅=abraded⁆`. Keep the loss of unknown extent
+    in the quotation, not as a gap on 31 or an extra line. Declare the editorial category even if used
+    only in the apparatus, and show its vocabulary description with the affected reading.
+  - 196.22: the small descending tick to the upper right of ⲁ (x855–857, y1180–1181) stands clear
+    of the letter at 13×. Keep it as oblique, like the tick on 82.12, though much fainter here.
+  - 196.24: two adjacent straight crossbars (36 px together) and two stems of ordinary ϯ height,
+    as on 6 and 29, give ϯϯ. Contact at the tips does not turn them into a sign (cf. 39.19).
+  - 196.31–34: only 31 has `leer`. Keep both empty numbered rows (165.26) before the barred
+    ⲡⲁ. As on 88.34, a repeated chapter number is a `number` row without a new milestone.
+  - 197.1–3: the restored barred 82 opens the chapter on 1. The repeats at y402/401 belong to
+    the first title line, 2. On 3 the points at x863,881,1028 belong to ⲛ, ⲧ and ⲛ.
+  - 197.15 (§3.61): `ⲛ+ϥ+;ⲑ+ⲃ+` gives two adjacent supralines within one word. The semicolon
+    is a draft boundary only, not a sign or word division. The plain combining marks alone would
+    not distinguish this from a four-letter bar.
+  - 197.18: `original-reading` (94.10), with the corrected letter ⲉ as lemma, earlier ⲁ as reading
+    and the named word in the note. Leave ⲙⲙⲉⲩ as printed. The wide ϯ immediately before ⲃ is a
+    letter as on 22 and 26, not a free-standing cross. On 30 the same position has ordinary ⲧ.
+  - 197.27: `[ⲧ .]` in one pair. On 33 the query applies to the whole restoration `[ⲁϩⲧⲉ(?)]`.
+    On 34 the intensified abrasion formula is still `abraded-heavily`, loss of unknown extent
+    after the surviving letters, not a whole lost line.
+  - 198.5: the footnote excludes ⲉⲛⲁϣⲱⲥ without quoting a lemma. Keep the broken text as printed;
+    the excluded form is the reading of `rejected`, not a restoration.
+  - 198.14–18: the opening bracket on 14 has no closer on 15 (80.22). The one after ⲛ on 17
+    closes after ⲙ on 18. Record the break on both lines and group the five dots, words, blank,
+    three dots and ⲙ in one restoration on 18. Inside it `leer` is `blank-probable` (102.36),
+    not `vac.` as on 1 and 26. The enlarged ⲉ after the latter is mid-line, not ekthesis.
+  - 198 bottom: one `bottom-lines-added` report, no lemma or reading. The editors mention three
+    added lines in smaller writing but quote none. Only separately quoted lines warrant separate
+    `margin-line` readings (165). Do not infer their contents, extent or point of insertion.
+  - 199.12: the 78 px step (x878 to x956) after the abrasion label meets the unmarked space
+    rule (67.18). Record `abraded` and `%` separately. The spacing is a fact of the print,
+    not an estimate of lost letters or an editorial vacancy. Only 4, 23 and 31 have `leer`.
+  - 199.16: the only footnote has no line number. Assign by content as at 57.11, but without
+    `printed=N` since there is no preceding number. Only the free word ⲡⲕⲉⲟⲩ matches the
+    correction by addition of a single ⲉ; 21 ends the longer word ⲉϥⲣ̄ⲡⲕⲉⲟ before a separate ⲛ.
+    Write ⲡⲕⲉⲟⲩ⟨ⲉ⟩, `correction` with no quoted lemma, and explain the attribution.
+  - 199.33: a bare `[` at the page break before a fresh pair on 200.1 stays `open-bracket`
+    on 199.33. Do not borrow the two dots or the closer from the next page.
+  - 200.9–13: both repeats of barred 83 are level with the middle row of the three-line
+    title. Attach them to 11 (34.15), not to the first row. The only new milestone is on 9.
+    The restored enlarged ⲡ on 13 projects into the margin; mark ekthesis.
+  - 200.21: `ⲇ(?) ⲛⲕⲩⲣⲧ(?)` has two independent queries, neither on restored material
+    nor explained by a footnote. As at 95.32 leave the letters intact. Use one `app.uncertain`
+    per query, each lemma the immediately preceding word, no replacement, and say where the
+    inline `(?)` stands. Do not extend the doubt to the preceding restoration (contrast 89.12),
+    supply sublinear points or encode the queries as manuscript signs.
+  - 201, footnote after 24: an arrow points to two later lines in smaller script above the
+    manuscript page. No insertion point is given. Use `app top top-margin-line` for each
+    quotation in order, without lemma. Both begin with `‡`; keep the three and one bare
+    dots and four bracketed dots of the first quotation out of the numbered text. Contrast
+    152.3 (an explicit insertion point) and 165 (quotations below the page).
+  - 201.24: the correction adds only ⟨ⲙ⟩ before ⲛ̄; retain the printed word division (125.21).
+    In the footnote the bar x652–671 covers 10/21 of ⲙ and 8/15 of ⲛ; mark ⲛ alone.
+  - 202.5–6: keep printed ϫⲏϥ and ⲛ̄ⲧⲁⲣⲟⲩⲱ. The first note replaces ϥ with ⲕ
+    (`correction`, both forms quoted, as 106.2); the second queries ⲛ̄ⲧⲁⲣⲟⲩⲟⲩⲱϩ
+    (`conjecture`, no lemma, as 39.24). No inline supply even though the proposal only
+    adds letters. On 33 the judgement follows the word **inline**: as at 168.30,
+    `«ⲙ-ⲙⲟⲩⲓ*ⲉⲩⲉ»` and `app.sic`, no reading. It does not qualify similar words on 23–28.
+  - 203.5, 11, 15, 28: on 5 only ⲃ is above the line. As on 118.30 give the whole
+    word `ⲛ-ϩ\ⲃ/ⲏⲧⲉ` as lemma and ⲃ as reading. On 11 and 15 the same proposed
+    ϩⲃⲏⲧⲉ replaces two different forms (ⲧⲃⲏⲧⲉ and ⲧϩⲏⲧⲉ); neither is an omission.
+    A comparison after a correction takes the printed form as lemma (11, referring
+    to 4 and 19; as 119.13). A bare comparison with no unique target takes neither
+    lemma nor reading: 28 refers to 5 but has **both** ⲁⲧϩⲃⲏⲧⲉ and ⲧϩⲃⲏⲧⲉ. Record
+    `parallel` on 28; do not transfer the raised ⲃ to either occurrence.
 ---
 
 ## 5. Environment notes
@@ -1314,12 +1462,195 @@ Strict method:
     clipped bracket are counted. On 32 x470,507,538,571,631,773 are parts of German print, not dot runs; one whole-line
     statement. Dot-sheet omissions or shifts on 4,10,15,16,25 checked against the points on the scan at x851/872,
     1217/1243, 584/602/1036, 612/632/649/663 and 609/629 respectively.
+- **2026-12-15** — Continued on `reading/2026-12-15-2` after #34. Page 186 validated and compared, none skipped.
+  Reconcile: 19 misses the third dot x951/y1066 (area 1 below 130; §4); 21 counts the clipped numeral 2 at x470/y1146
+  beside five real points at x515,533,546,561,580. Dot-sheet exceptions verified at 10×: 6 x512,523,1027 and
+  26 x1127,1140,1160. The only `leer` is on 24. No skill, tool or vocabulary change.
+- **2026-12-15** — Read and compared 187; none skipped. Added "x zu lesen" to `app.correction` (`d57fab78`); all
+  178 pages validate. No tool or skill change. Reconcile misses the enlarged alpha's dot x517/y733 on 11 (below
+  the window); x470/y1169,1461,1585 are clipped margin numerals on 22,29,32. On 25 x553/y1300 and x572/y1304 are
+  inside the restoration, so counted as restored, unlike x596/y1300 outside. Dot sheet misses the omega point
+  x598/y887 on 15, distinct from the two bracketed dots at x547,573 (10×). On 27 the bar x904–962 covers ⲛⲭⲥ
+  but only one pixel of ⲙ. The blank on 26 is printed `leer`.
+  **Verification order:** the viewer returned a limit message instead of the last two strips and the check images.
+  I pushed 187 prematurely and reported the recheck before all the images were visible. The first draft comparison
+  was not a visual check. After the strips actually displayed I read 28–32 at 4× into a fresh draft (exact match),
+  checked the footnotes, enlarged letters, lower zones, dots, joins, aligned print and final JPEG, and repeated
+  validation and reconciliation. No XML or image change. A limit message is not an inspection: stop at that line
+  until the scan is visible, before drafting or committing.
+- **2026-12-15** — Read and compared 188; none skipped. Rechecked the scan strips after the viewer limit, both
+  footnotes and the chapter transition. All 179 pages validate. Reconcile: on 2, 12 and 22 the clipped final
+  digit 2 contributes x470/y366,791,1207. On 11 all 27 dots x557–1247 start at y751–753, above the detector's
+  lower zone. On 19 the enlarged tau's point x529/y1101 falls below the window (six pixels below grey 150,
+  darkest 112); five more at x560,575,590,697,708. The dot sheet also misses the inner points of ϣ on 3 and
+  22 (x1226,1306). On 21 the bar x831–850 spans 10/20 of ⲙ and 8/15 of ⲛ: both. The bars on 26 and 28 cover
+  only the first of two touching ⲙ. Printed `leer` on 6, 29 and 33. No skill, tool or vocabulary change.
+- **2026-12-15** — Read and compared 189; none skipped. Vocabulary `aed1caed`: second-letter wording and
+  footnote-only repetition (§4); no tool or skill change. All 180 pages validate. The 57 body points and the
+  running-title mu point x874/y277 are separate. Reconcile clips low rho points on 4 x534/y460 and 19
+  x1160/y1082 (5 and 4 pixels in the window, 8 and 10 in full). Margin digits add x470/y776,1199,1447
+  on 12,22,28; the actual points are x591,933,891. Gap pitch accounts for the extra spaces on 20 (5 + 4
+  illegible) and 31 (7 lost + 4 illegible). Bars x1153–1205 and x1190–1247 on 17 and 20 cover ⲥⲏ[ⲣ],
+  not the preceding pi. On 22 x935–953 covers 7/15 and 9/15: only the second nu is barred.
+- **2026-12-15** — The first report of a complete recheck of 189 was premature: matching drafts did not
+  establish that the enlargements had displayed. After `a208fed7`, compared the running title and all 31
+  lines with visible overlapping 4× strips, the numeral and notes at 6×, the aligned print and review.
+  Confirmed the break at 16–17 and the low rho points on 4 and 19. No change to the page.
+- **2026-12-15** — Read 190; none skipped. The two flanking numerals at y806 belong to 12.
+  On 17 the queried restoration precedes the word corrected by adding ⟨ⲙⲉ⟩. Printed `leer` on 16, 18, 21.
+  Inner points of ϣ x610,687,588 on 5,15,23. On 26 the bar x580–599 covers 11/21 of ⲙ and 8/15 of ⲛ.
+  Reconcile counts the point sign x1288/y698 on 10 alongside four lost dots and two letter points; clipped
+  numerals x470/y786,1199 on 12,22. On 23 four illegible dots x1038,1065,1092,1118 start at y1239 above
+  the cutoff. On 30 x573 and seven lost dots x1001,1027,1053,1079,1106,1132,1159 start at y1527; only
+  the last lost dot x1185/y1528 and nu point x978/y1533 register. No tool, skill or vocabulary change.
+  The image limit interrupted the final checks before commit. After `a208fed7`, a fresh reading of 28–31
+  at 4× matched all four rows exactly. Checked the notes, special letters, 38 point tiles, joins, aligned
+  print and review image. Both 189 and 190 passed draft validation; neither XML nor comparison changed.
+- **2026-12-15** — Read and compared 191; none skipped. Added `app.text-defective` (`32af194f`); all 181
+  earlier pages validated. No tool or skill change. On 2 the bar covers 47% of nu and 58% of fai; on 20
+  43% of hori and 60% of nu. Only the second letter in each pair takes the stroke. The two points x569,595
+  on 25 precede sigma at gap pitch. Printed blanks on 8, 13, 15, 19, 24, 26 and 30. Reconcile includes
+  the lower point of the colon x1057/y614 on 8 and the foot of the margin numeral x470/y1567 on 31,
+  outside the sixteen bracketed dots x579–976. The speck over the dash on 8 has only two pixels below
+  grey 150. All 16 sublinear points matched their letters.
+- **2026-12-15** — Read and compared 192; none skipped. As on 181.31, the last words of 79 and
+  numeral of 80 share l. 3. The title starts 80 on 4; its two numerals stand at y459. Printed blanks
+  on 3, 11, 13 and 15; ordinary 37 px spaces before both large mid-line taus (25, 30). On 2 mu takes
+  the bar at 50%, nu does not at 47%; on 9 nu and fai share it at 50% and 54%. Reconcile counts the
+  margin digits at x472/y399 on 3 and x470/y1184 on 22. The actual points are under nu x623 on 3,
+  under fai x932 and two illegible dots x1275,1301 on 22. The extra dot-sheet candidate x1256/y1120
+  is beyond the last epsilon of 20 and 14 px below its foot, grey 133: interlinear blemish (§3.43).
+  Checked all 23 text points and the separate header point x846/y273. No skill, tool or vocabulary change.
+- **2026-12-15** — Read and compared 193; none skipped. Quire signature (§4): vocabulary `919b460b`,
+  optional row in the compiler, model, decompiler, validation, layers and both renders `5cf7bc55`,
+  reading skill `7d714d39`. All 184 pages validate. Checked the signature round trip including its
+  point, value and centre, and rejection of an absent, misreferenced or undotted signature against
+  the draft. No earlier page changed. On 3 keep the proposed reading in the apparatus. Dotted psi on
+  7; two four-dot losses around iota on 16; five bare dots and twelve lost on 18. Close the unclosed
+  restoration on 20 at line end as on 190.8. Printed blanks on 11, 14, 22 only. Chapter 81 on 23;
+  title numerals at y1275. Checked 23 text points, eight on the title and the separate kappa and
+  theta points above. The only reconcile difference is the foot of the line number 2 at x470/y347;
+  mu x1084/y355, one bare dot x1118 and six bracketed x1154–1286 are distinct.
+- **2026-12-15** — Read and compared 194, continuing chapter 81; none skipped. All 185 pages validate.
+  No tool, vocabulary or skill change. On 4 the return of ϩ at y433 is below the x-height (y419–432):
+  bar x1079–1099 covers 46/64%, ⲛ alone. On 12 and 16 exactly half of ⲙ is covered, on 19 only 48%.
+  Second closing bracket on 13 as on 68.6. Dotted ϣ on 13 and 19. Counted 25 lost and 150 illegible
+  positions in 44 runs. On 19 x912 and 1010 are outside the brackets, x948 and 974 inside. Only 31
+  has a printed blank. Reconcile: five points in the restoration on 12 (x678,694,727,742,755);
+  margin digits on 13 (476/797), 15 (475/880), 20,21,24,26,28,29 (x470 at y1087,1128,1252,1334,1416,1457;
+  also 478/1456 on 29). On 23 x734,761,787 at y1210 are too high. On 25 the eight and three dots
+  and six of the final ten start at y1292–1293 (x584,610,637,663,690,716,742,768; 956,982,1009;
+  1149,1176,1203,1256,1361,1388); the four at y1294 count. Low ⲧ point on 32 (§3.58).
+- **2026-12-15** — Read and compared 195 (81); none skipped. All 186 readings validate. The compiler
+  now declares categories used only in the apparatus (d8a2e703); the layers and review retain their
+  descriptions with the relevant quotation (6f099d67). Tested the bottom fragment through decompilation,
+  recompilation and review. No earlier page, vocabulary or skill changed. Of 20 runs, 43 positions are
+  lost and 41 illegible. All 26 letter points paired. Blurred ⲛ on 9: uprights and diagonal remnants
+  x659–673 (§3.39). High bars span ⲛⲕ on 14 and ⲣϥ on 27. Final dot on 23 at the ordinary gap pitch.
+  Reconcile: on 1 all sixteen dots start high (y308 at x892,918,945,971,998,1025; y307 at x1051,1078,
+  1105,1131,1157,1184,1210,1237,1264,1290). Numeral fragments on 3,5,9,13,19,23,29 respectively
+  at 484/388, 484/470, 486/635, 486/800, 487/1046, 489/1210, 489/1456. On 31 x614/y1540 is five
+  pixels; the separate point x904/y1548 belongs to ⲭ. Also checked the cancelling pair on 15 (§3.59).
+- **2026-12-15** — Read and compared 196 (81); none skipped. All 187 pages validate. No change to
+  the tools, skill or vocabulary. Counted 53 lost and 48 illegible places; three further losses of
+  unknown extent. On 19 the runs split 3/1 and 4/1, on 20 4/2 and 6/10 at the brackets. Shared bars
+  on 2, 15, 30 and 34; only the right letter on 7, 20 and 22. The faint tick on 22 is least certain.
+  Printed vacancies on 10, 17, 22, 24 and 31. All 28 sublinear points paired; the extra tile on 33
+  belongs to 34 (§3.60). Reconcile counts parts of margin digits on 9, 13 and 19 at x485/y658,
+  x484/y822 and x484/y1069 respectively. The single continued milestone and empty rows survive
+  recompilation; the open-bracket shorthand on 23 recompiles to identical XML.
+- **2026-12-15** — Read and compared 197 (81 → 82), none skipped; all 188 pages validate. Tools
+  `7727b536` and skill `e9575817` preserve two adjacent shared bars (§3.61); a deliberate merger
+  fails draft validation. Earlier 6,228 rows have no such boundary. Vocabulary `65d6a4da` adds
+  wording variants on 18 and 34, no new IDs. Counted 57 lost and 138 illegible places, plus the
+  abrasion. Printed vacancies only on 16 and 24. All 40 points paired, including three in the title,
+  both ϣ bowl points and ⲩ on 34 (these last three above the contact cutoffs). Reconcile on 2
+  counts the clipped margin ⲡ at x1161/y395. On 34 the ten dots at x565,592,618,644,671 / 689,715
+  / 847,874,901 start at y1695–96, above the y1698 cutoff. It counts the real ⲩ point x814/y1702
+  and type fragments x1046/y1698 and x1143/y1702. Closest calls: the terminal gap on 7 and the
+  lower bar on 15. Recompilation from the inverse gives identical XML.
+- **2026-12-15** — Read and compared 198 (82), none skipped. Vocabulary `d23877f9` distinguishes
+  the unquoted addition below the page. No tool or skill change. All 189 readings validate;
+  the inverse shorthand on 14 and 18 recompiles identically. Counted 57 lost and 80 illegible
+  places plus two uncounted losses. Paired all 38 letter points, including the two ϣ bowl points
+  missed by the contact sheet (x731 on 11 and x522 on 19). On 11 and 24 the bar covers 43% of ϩ
+  and 60% of ⲛ at x-height, not the low return of ϩ. The first ⲛϥ bar on 16 covers 50%/54%,
+  the last 47%/54%. Reconcile misses only high gap dots: on 5 x1157,1185,1211,1237 at y504
+  (cutoff 506); on 13 x1127 at y839 (840); on 20 x490,517,543,570 / 864,891,917,943 at
+  y1128–29 (1130). The isolated final dot on 13 is the least certain: ordinary gap pitch after ⲓ.
+- **2026-12-15** — Read and compared 199 (82), none skipped. No tool, skill or vocabulary change.
+  All 190 pages validate; the inverse recompiles identically. Counted 152 lost and 50 illegible
+  places plus two uncounted losses, 47 sublinear points and 53 strokes. All eight ϣ undotted;
+  straight ϯ on 7, curved ⲯ on 27. Of eleven ⲃ only the one on 10 has a bar (x830–842 y706–707,
+  letter top y709). Shared bars on 15, 22 and 31 measure 52/60%, 56/62% and 57/60%.
+  Reconcile 13 (8/7): fifth dot at x591/y848 visible at 9×, three pixels below grey 130,
+  seven below 150. On 20 the speck before the two lost dots is grey 194 at darkest.
+  The attribution on 16 and the isolated dot before the last pair on 21 (x1175, read as
+  one illegible place) remain the closest calls.
+- **2026-12-15** — Read and compared 200 (82 → 83), none skipped. Added the inline query
+  formula to `app.uncertain` (`64ac656a`); no tool or skill change. All 191 readings validate,
+  and both queries survive inverse recompilation and appear separately in the comparison.
+  Counted 39 lost and 34 illegible places, one uncounted abrasion, 32 letter points and
+  39 strokes. Only 8 has `leer`; on 19 the 220 px step after the abrasion is `%` (199.12).
+  On 11 the bar covers 6/14 of ϩ at body height and 15/21 of ⲙ, so only ⲙ; on 29 it
+  covers 7/14 and 14/20, so both. The title point at x886 is under the next ⲙ.
+  All fourteen ϣ undotted, ten ⲃ unbarred, straight ϯ on 7 and 28, curved ⲯ on 12.
+  On 32 one lost dot, one bare dot and four lost dots before the restored words.
+  Reconcile 33 (5/3): ⲃ and ⲓ points touch via single pixels x540/y1680 and x936/y1685
+  (grey 125 and 107); the other three under ⲡ, ⲉ and ⲕ start at x919,944,959.
+  The closest call is the blurred final ⲉ on 15: the left stem and three arms persist at 10×.
+- **2026-12-15** — Read and compared 201 (83), none skipped. Quoted upper-margin lines:
+  vocabulary `00166aca`, validation and review label `ee20455c`, skill `bf93bbed`.
+  Checked location/type against drafts, wrong-location cases, separate display and exact
+  inverse compilation. All 192 readings validate. The 31 numbered lines have 174 lost
+  and 67 illegible places, 37 letter points and 35 strokes. Sixteen ⲃ unbarred; four ϣ
+  and the quoted ϣ undotted. On 7 the shared bar reaches exactly half of ⲙ; on 15–16 only
+  ⲛ qualifies. On 29 the high stroke spans the three restored letters, not the preceding ⲡ.
+  Checked the four-letter ⲛⲟⲩⲉ on 30 at 8×: no ⲧ. Reconcile 2 (15/14) and 19 (23/22):
+  faint lost dots x759/y365 and x644/y1065, areas 5 and 4, the closest calls. On 7 (8/2)
+  the six bare dots x532,558 and x614,641,667,693 around ⲉ start at y570–571, above
+  cutoff y573. On 3 the contact sheet misses the ⲏ point (x602, centre y413, cutoff
+  y415) and shifts ϥ into its tile; both points confirmed separately at 10×.
+- **2026-12-15** — Read and compared 202 (83), none skipped. No skill, tool or vocabulary
+  change. All 193 readings validate. 274 lost and 96 illegible places in 61 runs; 40
+  letter points, 46 strokes. Six body ⲃ unbarred, 15 undotted ϣ and nine ϯ. On 4 the bar
+  reaches exactly half of ⲛ; on 29 only ⲛ qualifies. On 31 the high bar x807–835 spans
+  ⲛⲥ, the lower x839–850 marks ⲣ. Recounted the final run on one enlargement: seven,
+  not eight (x1090,1117,1145,1170,1197,1223,1250). Reconcile: 3 (16/15) and 13 (4/3)
+  faint dots x964/y399 and x1171/y810, areas 4 and 5. On 15 (27/0) all dots start y892
+  before cutoff 893; on 16 (15/1) fourteen start y933–934 before cutoff 936, only the ⲉ
+  point counts. On 22 (21/22) margin digit x470/y1179; 27 (12/13) x1267/y1389 is a
+  stain (minimum grey 124) beside the fifth lost dot x1273/y1387, not another place.
+  On 30 (16/15) a round point joins ⲓ at x676/y1517–1518, the closest call with the
+  single baseline dot on 9. On 33 (0/1) x700/y1635 is part of the editorial a. Independently
+  checked the four points on 12 and seven on 27 at 9×: contact cutoffs y778 and y1396
+  miss all except the ϩ point on 12 (§3.58).
+- **2026-12-15** — Read and compared 203 (83), none skipped. All 194 readings validate;
+  no skill, tool or vocabulary change. Counted 62 lost and 36 illegible places in 21 runs,
+  36 letter points and 61 strokes. Of 29 ϣ only the first on 10 has a separate bowl point
+  (x511). Twelve ϯ; all twelve body ⲃ and four in the notes unbarred. On 14, 24 and 30
+  the enlarged initial follows "leer"; on 16 it follows a 54 px unmarked blank (x996–1050).
+  Reconcile: 2 (3/4) clips the foot of the margin digit at x470/y373; three genuine losses
+  x1236,1263,1289. On 24 the contact sheet misses ⲛ (centre y1288.5, cutoff 1289) and
+  shifts ⲁ; verified ϩ, ⲛ and ⲁ at x511,529,1158. The scope of the reference on 28 remains
+  uncertain; recorded at line level (§4).
+- **2026-12-15** — Read p. 204 (kephalaia 83 → 84), none skipped. 33 lines, 1,037 letters,
+  26 unclear, 59 restored, 9 gaps and 74 strokes. Footnotes 6 (added-later ϩ), 7 (added-above
+  ⲥ), 9 (parallel) and 15 (added-later ϩ) confirmed from the page; the l. 6 text retains its
+  oblique ϩ, while the footnote lemma is plain ϩ. Dot sheet misses l. 20's dot under ⲡ at
+  x901/y1118 (area 8, cutoff 9); an 8× zoom confirms it between ⲛ at x603 and ⲟ at x918 (§3.63).
+  Reconcile flags: l. 22 x470 (line number); l. 23 x470/478 (line number); l. 24 and 26 x470
+  (line numbers); l. 25 x470/477 (line number) and x608/644, 1237/1272 (marginal kephalaion
+  numerals); l. 27 x470 (line number). Space-check excesses are the line-number/title layout,
+  bracketed restorations (5, 10), dot-run intervals (20, 22–23, 32–33), marginal numerals
+  (25–26) and the large ekthesis initial (27). All 195 TEI pages validate. No skill, tool or
+  vocabulary change.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 185 (2026-12-15): `signs.py` reports 14 apostrophes, 20 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182, 184 or 185.
+Through 203 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–203.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
@@ -1338,15 +1669,20 @@ shows, with the occurrences that support it.
 | loop-mark | `∾` | 62.27 | once, at the right edge of a line after ⲛⲧⲉϥϭⲓⲛⲉⲓ, mid-kephalaion (19), on a heavily damaged page |
 | dicolon-dash | `§` | 64.1, 102.12, 120.20, 129.4, 183.9 | 129.4 after ⲡⲉⲧⲛⲁϣⲱⲡⲉ at the end of kephalaion 52, the colon close to the word (as 120.20) — the fourth `:—` at a kephalaion end; 120.20 after ⲁⲃⲁⲗ at the end of kephalaion 47, the colon close to the word; 183.9 and 102.12 (after ⲉⲧⲁⲕⲧⲉⲟⲩⲁϥ ⲁⲣⲁⲛ, end of kephalaion 38) at a kephalaion end; 64.1 mid-kephalaion (20), before a section opening with an enlarged ⲡ (ⲡⲁⲗⲓⲛ) |
 
-2026-12-10 additions to the occurrence lists above:
+Additions to the occurrence lists above since 2026-12-10:
 
 | Type | New occurrences | Observation |
 |---|---|---|
 | middot | 161.10, 165.11 | 161.10 ends the line after ⲧⲏⲣⲟⲩ (kephalaion 65, not a chapter end); 165.11 stands mid-line between ⲡⲟⲩⲁⲓ̈ⲛⲉ and ⲡϫⲁϫⲉ (kephalaion 66). |
 | point | 173.4 | Baseline point between ⲉⲧⲉ and ⲡⲙⲁⲛϫⲓϯⲡⲉ, mid-line in kephalaion 70. |
+| point | 190.10 | After ⲉ̣ⲧ̣ⲡⲱⲣ, at the end of kephalaion 77. |
 | block | 153.26, 154.20 | 153.26 starts a line before ⲛⲁⲧϣⲓ; 154.20 follows ⲛⲓⲁⲣⲭⲱⲛ at a line end, mid-kephalaion. |
+| block | 188.9 | Dark left, pale right, after one dot and before ϩⲙ. The fifth at dot pitch (68.4, 75.8, 108.8, 110.14), here after a single dot. |
+| block | 190.30 | One dot x573 then block x599 before ⲥⲉⲥⲱϫⲉ. Same shading and pitch as 188.9. |
+| block | 191.13 | Starts the line at x568 before ⲁϥ[ⲧⲁⲩ]; darker at the upper left. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |
+| dicolon-dash | 191.8 | Immediately after the final word of kephalaion 78, followed by a printed blank. |
 | apostrophe | 179.1 | 179.1 at the start of the line before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ — the first apostrophe before, not after, a letter; small and raised. |
 | comma | 180.31 | New type: a low oblique stroke on the baseline rising to the right, right after the closing bracket of [ⲟⲩⲁⲃⲉ] and before the dittography ϣⲟⲟⲡ ϩⲛ — it marks the point where the repeated words begin; one occurrence. |
 | hatching | 157.7, 157.8, 158.5, 158.6, 158.8 | Printed cross-hatching inside words, encoded to preserve the damaged-page texture; not a punctuation sign. |

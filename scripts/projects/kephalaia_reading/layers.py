@@ -42,8 +42,11 @@ def page_layers(path):
            "letters": [], "strokes": [], "gaps": [], "blanks": [], "signs": [], "corrections": [],
            "kephalaia": [], "margin_numbers": [], "notes": [], "editorial": [], "apparatus": []}
 
-    for role, key in (("page-number", "page_number"), ("running-head", "running_head")):
+    for role, key in (("page-number", "page_number"), ("running-head", "running_head"),
+                      ("quire-number", "quire_number")):
         part = [a for a in atoms if a.role == role]
+        if not part and role == "quire-number":
+            continue
         out[key] = {"leiden": leiden(part), "letters": "".join(a.text for a in part if a.kind == "letter"),
                     "value": next((a.num for a in part if a.num), None)}
 
@@ -137,10 +140,13 @@ def page_layers(path):
                                        "text": "".join(l["char"] for l in letters if l["sic"]),
                                        "letters": [l["i"] for l in letters if l["sic"]]})
         e = lb[n]
+        parts = leiden(line_atoms, run_break=";").split(";")
         out["lines"].append({"page": page, "n": n, "type": kind, "kephalaion": line_keph.get(n),
                              "ekthesis": e.get("rend") == "ekthesis", "zone": zones.get(e.get("facs", "#")[1:]),
-                             "leiden": leiden(line_atoms), "diplomatic": "".join(diplo),
+                             "leiden": "".join(parts), "diplomatic": "".join(diplo),
                              "reading": " ".join("".join(reading).split()), "letters": len(letters)})
+        if len(parts) > 1:
+            out["lines"][-1]["leiden_parts"] = parts
         out["letters"] += letters
         out["words"] += words
         for k in out["kephalaia"]:
@@ -157,10 +163,17 @@ def page_layers(path):
         typ = app.get("ana")[5:]
         lem = app.find(f"{{{TEI}}}lem")
         note = app.find(f"{{{TEI}}}note")
+        parts = [read_atoms(lem) if lem is not None else []] + [
+            read_atoms(x) for x in app.findall(f"{{{TEI}}}rdg")]
         out["apparatus"].append({"page": page, "loc": app.get("loc"), "printed_loc": app.get("n"), "type": typ,
-                                 "en": voc[typ]["en"], "lem": leiden(read_atoms(lem)) if lem is not None else "",
-                                 "readings": [leiden(read_atoms(x)) for x in app.findall(f"{{{TEI}}}rdg")],
+                                 "en": voc[typ]["en"], "lem": leiden(parts[0]),
+                                 "readings": [leiden(part) for part in parts[1:]],
                                  "note": note.text if note is not None else ""})
+        # Part 0 is the lemma. Keep losses in quoted readings out of the numbered text's gap count.
+        editorial = [{"part": i, "id": a.attrs["ana"], "en": vocab()["ed"][a.attrs["ana"]]["en"]}
+                     for i, part in enumerate(parts) for a in part if a.kind == "gap" and a.attrs.get("ana")]
+        if editorial:
+            out["apparatus"][-1]["editorial"] = editorial
     return out
 
 

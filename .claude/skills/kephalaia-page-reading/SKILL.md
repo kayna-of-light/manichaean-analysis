@@ -113,6 +113,7 @@ The scan is of the printed edition, not of the manuscript. Its sigla are the edi
 | `ⲁ_` | ⲁ̣ | `<unclear>` |
 | `ⲛ-` | ⲛ̄ | `<hi rend="supraline">` (one letter) |
 | `ⲙ+ⲛ+` | ⲙ̅ⲛ̅ | `<hi rend="supraline">` spanning the letters |
+| `ⲛ+ϥ+;ⲑ+ⲃ+` | ⲛ̅ϥ̅ⲑ̅ⲃ̅ | two adjacent `<hi rend="supraline">` groups, no word break |
 | `ⲥ'` | ⲥ̀ | `<hi rend="supraline" rendition="#oblique">` |
 | `ⲓ*` | ⲓ̈ | `<hi rend="diaeresis">` |
 | `^ⲡ` | enlarged | `<hi rend="large">` |
@@ -148,6 +149,22 @@ note 9 print | English note on a printing fact (category from the vocabulary's "
 app 13 conjecture | | [ⲡ]ⲁⲛⲉⲥ | for the beginning of the line, perhaps
 app 24 correction printed=23 | | ⟨ⲡ⟩ⲡ+ⲛ+ⲁ+ | read
 ```
+
+## Learnings
+
+On 193 the upper-left framed numeral is a quire signature, not another page number or a chapter.
+Use `quire 211 | ⲑ_` between `pagenum` and `header` with its own measured centre; the frame is not a stroke.
+Use `app quire quire-start | ⲑ | | Ninth quire.` for the identifying footnote, keeping the quotation's
+undotted form distinct from the printed signature. Omit both rows when absent.
+
+On 197.15 the lower bar covers ⲛϥ and the higher one ⲑⲃ. Measure each independently, then separate
+the two `+` runs with `;` immediately before the next barred letter. Four consecutive `+` marks would
+give a single stroke, and a space would split the word. Plain Leiden alone cannot show this distinction.
+
+For words quoted from above the manuscript page with no insertion point (201), use one
+`app top top-margin-line | | quotation | note` per line, in order. Keep unmatched brackets and
+dot runs in the quotations. An arrow pointing to them does not by itself specify a numbered
+line. If the editors do specify one, use `margin-addition` there instead (152.3).
 
 ## The editors' German, as structure
 

@@ -6,12 +6,13 @@ Draft rows:
   page 111                      edition page
   continues 42                  kephalaion in progress at the top of the page
   pagenum 208 | ⲣ[ⲓ]ⲁ           y-centre | markup   (framed manuscript page number)
+  quire 211 | ⲑ_                optional framed quire signature at upper left
   header 250 | >· ⲙ-ⲡⲥⲁϩ ·<     y-centre | markup   (running title)
   18 1008 number kephalaion=43 | ⲙ+ⲅ+     line y-centre flags | markup
   margin 19 1053 left | ⲙ+ⲅ+    marginal chapter number beside a line
   note 9 bracket | text         transcriber commentary for a line; category from the vocabulary's "tr" list
   app 13 conjecture | lem | rdg ¦ rdg | note
-                                an editors' footnote: line (as fixed by the margin numerals; or header, bottom),
+                                an editors' footnote: numbered line or header, quire, top, bottom;
                                 type from the vocabulary's "app" list, optional printed=N when the footnote
                                 number differs; lemma and readings in reading markup; English note
 Flags: ekthesis, number, title, kephalaion=N.
@@ -34,8 +35,8 @@ from model import IMAGES, REPO, TEI_DIR, VOCAB_PATH, StrokeIds, atoms_to_tei, nu
 X0, X1, HALF = 440, 1430, 21
 
 
-def zone(zid: str, y: int, x0: int = X0, x1: int = X1) -> str:
-    return f'<zone xml:id="{zid}" ulx="{x0}" uly="{y - HALF}" lrx="{x1}" lry="{y + HALF}"/>'
+def zone(zid: str, y: int, x0: int = X0, x1: int = X1, half: int = HALF) -> str:
+    return f'<zone xml:id="{zid}" ulx="{x0}" uly="{y - half}" lrx="{x1}" lry="{y + half}"/>'
 
 
 def parse_draft(path: Path) -> dict:
@@ -49,7 +50,7 @@ def parse_draft(path: Path) -> dict:
             d["page"] = parts[1]
         elif parts[0] == "continues":
             d["continues"] = int(parts[1])
-        elif parts[0] in ("pagenum", "header"):
+        elif parts[0] in ("pagenum", "quire", "header"):
             d[parts[0]] = (int(parts[1]), body)
         elif parts[0] == "margin":
             d["margins"].append((int(parts[1]), int(parts[2]), parts[3], body))
@@ -86,6 +87,10 @@ def compile_draft(d: dict) -> str:
     y, m = d["pagenum"]
     zones.append(zone("z-pagenum", y, 1150, 1430))
     body.append(f'<fw type="pageNum" rend="framed" facs="#z-pagenum">{num(m)}</fw>')
+    if "quire" in d:
+        y, m = d["quire"]
+        zones.append(zone("z-quire", y, 440, 600, half=24))
+        body.append(f'<fw type="signature" rend="framed" facs="#z-quire">{num(m)}</fw>')
     y, m = d["header"]
     zones.append(zone("z-header", y, 700, 1150))
     body.append(f'<fw type="header" facs="#z-header">{tei(m)}</fw>')
@@ -120,7 +125,7 @@ def compile_draft(d: dict) -> str:
         apps.append(head + inner + "</app>")
     apparatus = ("\n      <div type=\"apparatus\">\n      <listApp>\n        " + "\n        ".join(apps)
                  + "\n      </listApp>\n      </div>") if apps else ""
-    used = {"ed": sorted(set(re.findall(r'ana="#ed\.([\w-]+)"', edition))),
+    used = {"ed": sorted(set(re.findall(r'ana="#ed\.([\w-]+)"', edition + apparatus))),
             "app": sorted({a["type"] for a in d["apps"]}), "tr": sorted({c for _, c, _ in d["notes"] if c})}
     voc = vocab()
     taxa = "".join(f'\n        <taxonomy xml:id="{k}">' + "".join(

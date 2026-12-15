@@ -63,7 +63,8 @@
     },
     "abraded-heavily": {
       "de": [
-        "stark abgerieben"
+        "stark abgerieben",
+        "zu stark abgerieben"
       ],
       "en": "badly rubbed off",
       "reason": "lost",
@@ -230,7 +231,8 @@
         "sic, lies",
         "zu streichen",
         "Lies …, x durch Haplographie ausgefallen",
-        "Am Ende lies"
+        "Am Ende lies",
+        "x zu lesen"
       ],
       "en": "editors' correction ('read')",
       "judgement": "The correction itself is encoded in the text (⟨⟩ supplied-omitted, or the corrected spelling); the apparatus entry records the editors' reading. 'x sic, lies y' (39.7) confirms the manuscript form and then corrects it: encoded as a correction; the 'sic' is kept in the note. A correction that only adds letters is encoded with ⟨⟩ (51.26, 54.25). 'Lies x statt y' where x removes something the edition prints (51.31: ⲙⲉⲛ for ⲙⲉⲛ̄, a stroke) leaves the text as printed; the corrected form is the apparatus reading. 'x zu streichen' (135.19, a printed word the editors would delete) removes printed letters only: the text stays as printed; the apparatus row has x as lemma and no reading (73.29). 'Lies x, y durch Haplographie ausgefallen' (157.28: ⲛⲉⲩⲥⲱⲕ after ⲙⲉⲛ) adds the letter and names the cause: ⟨y⟩ in the text like any added letter, the cause in the note."
@@ -247,10 +249,11 @@
     "uncertain": {
       "de": [
         "unsicher",
-        "… nur unsichere Spuren"
+        "… nur unsichere Spuren",
+        "x(?)"
       ],
       "en": "reading uncertain",
-      "judgement": "Applies to the lemma words; their letters keep whatever sublinear dots the edition prints. '(Anfang) x nur unsichere Spuren' (90.19) says the printed letters rest on uncertain traces: same id, text as printed."
+      "judgement": "Applies to the lemma words; their letters keep whatever sublinear dots the edition prints. '(Anfang) x nur unsichere Spuren' (90.19) says the printed letters rest on uncertain traces: same id, text as printed. A printed (?) immediately after an extant word, without a separate footnote (200.21), queries that word. Give each such word its own lemma, no replacement, and identify the inline query in the note. A query of a restoration belongs on the restoration instead."
     },
     "uncertain-strongly": {
       "de": [
@@ -341,6 +344,7 @@
         "x in y über der Zeile",
         "x, oberhalb von y wahrscheinlich z",
         "Das zweite x in y über der Zeile",
+        "Zweites x in y über der Zeile",
         "In y das erste x über der Zeile",
         "Über Zeile n geschrieben: …",
         "Zwischen Zeile n und m …",
@@ -405,7 +409,7 @@
         "x scheint Dittographie"
       ],
       "en": "dittography",
-      "judgement": "The text carries {x} (surplus, reason repeated). 'x scheint Dittographie' (180.31) states the same with a hedge; it is encoded the same way (the surplus on the occurrence the lemma quotes, 116.27) and the hedge goes in the note."
+      "judgement": "The text carries {x} (surplus, reason repeated). 'x scheint Dittographie' (180.31) states the same with a hedge; it is encoded the same way (the surplus on the occurrence the lemma quotes, 116.27) and the hedge goes in the note. Where the two occurrences are printed together only in the footnote (189.16–17), quote both in the apparatus and leave the single occurrence in the main text unchanged."
     },
     "expunged": {
       "de": [
@@ -417,6 +421,20 @@
       ],
       "en": "expunged by the scribe with dots",
       "judgement": "The scribe's own deletion: the edition prints double brackets [[ ]]; encoded ⟦x⟧ (del rend=expunction), not as an editorial surplus. 15.16 adds the cause (dittography from l. 18 by homoioteleuton) in the note. A footnote naming a deletion point ('Tilgungspunkt', 33.12) without printed double brackets is encoded the same way (⟦x⟧). When the editors only think a letter is deleted ('anscheinend getilgt', 33.22) the letter stays in the text as printed and only the apparatus entry records it. 'x, lies y, z durch Punkt oben getilgt' (92.5: ⲕⲱⲛ, lies ⲕⲱ, the ⲛ deleted by a point above) names the deletion point like 'Tilgungspunkt': the deleted letter is encoded ⟦x⟧ where the edition prints it, although neither the point nor double brackets are printed. 'x am Ende durch übergesetzten Punkt getilgt' (157.17: the last ⲡ of the line) is the same statement: ⟦x⟧ on the printed letter, no point printed. 'Das erste x in y … auspunktiert' (163.25: the first ⲡ of ⲡⲡⲙⲩ at the line end) names the expunged letter by its position: encoded ⟦x⟧ on that letter, no marks printed (33.12)."
+    },
+    "quire-start": {
+      "de": [
+        "Die Zahl x oben auf der linken Seite bedeutet den Beginn des n-ten Quaternio"
+      ],
+      "en": "the numeral marks the start of a quire",
+      "judgement": "On 193 the upper-left framed theta marks the ninth quire, not a chapter or page number. Keep the point under theta in the signature. Record the footnote's undotted quotation as lemma at loc='quire', with no replacement."
+    },
+    "text-defective": {
+      "de": [
+        "Der Text ist nicht in Ordnung"
+      ],
+      "en": "the editors consider the text defective",
+      "judgement": "The note on 191.23 identifies a line but neither quotes a defective form nor proposes a correction. Record the judgement at that line without a lemma or reading. Keep the text as printed; unlike 'sic', this does not identify a span to mark."
     },
     "sic": {
       "de": [
@@ -452,6 +470,20 @@
       ],
       "en": "one line written in the bottom margin (its text given or not)",
       "judgement": "Printed below the last line in the text block; located at loc='bottom'. 'Unter der Seite: x, was hinter Z. y folgt' (158, bottom: ϯⲥⲟ ⲁⲣⲁϥ ⲉⲧⲃⲉ ⲡⲟⲩⲧⲁⲃⲉϥ ⲙ̄ⲛ̄ [ⲧ]ⲟⲩⲙⲟⲣⲫ[ⲏ] after l. 20) gives the words written below the page and the line they belong after: the same type at loc='bottom', no lemma, x (with its brackets and strokes) as the reading, the place in the note; the line text is unchanged. 'Unter dem Text: x' (163, footnote after l. 25: ']ϭ̣ⲱⲥ̣ ⲁⲃⲁⲗ ⲙⲡⲥⲙⲁⲧ ⲙⲡⲕⲉⲕⲉ') reports a line below the text and gives its words: the same type at loc='bottom', no lemma, the given words (with their bracket and dots) as the reading (as margin-addition 113.32); a proposal where to insert it ('Vielleicht einzufügen in Zeile N hinter x') is a separate conjecture row at line N. 'Unter der Seite: x' (164, footnote after 6—8: 'ϣⲁⲉⲟⲩⲉⲛ ⲛⲛⲣⲱⲟⲩ') is the same statement in other words: loc='bottom', no lemma, the given words as the reading. 'Unter dem Text folgen N stark zerstörte, in kleinerer Schrift nachgetragene Zeilen, die sich an Zeile M anschließen: x / y / z' (165, footnote after 27: three lines continuing l. 24) gives several lines below the text: one row per given line at loc='bottom', in their order, no lemma, each line's words (with brackets, dot runs and 'leer' as vac.) as the reading; the line they continue goes in the note, the text is unchanged."
+    },
+    "top-margin-line": {
+      "de": [
+        "Über der Seite stehen in kleinerer Schrift nachgetragen zwei Zeilen. Ein Pfeil weist auf sie hin."
+      ],
+      "en": "line added in smaller script above the page",
+      "judgement": "At 201 an arrow points to two quoted lines above the manuscript page but no insertion point is given. Use one row at loc='top' per quotation in order, no lemma, retaining the initial closing brackets and all dots. Unlike 152.3, there is no numbered line to which to attach the addition. Do not put it in the running title or in the bottom margin."
+    },
+    "bottom-lines-added": {
+      "de": [
+        "Unter der Seite drei Zeilen in kleinerer Schrift nachgetragen"
+      ],
+      "en": "three lines added later in smaller script below the page; no text quoted",
+      "judgement": "At 198, bottom, the editors report the addition as a whole, without quoting the lines or naming an insertion point. One entry at loc='bottom', no lemma or reading. Do not supply gaps or numbered lines. Contrast 165, where each quoted line has its own margin-line entry."
     },
     "not-written": {
       "de": [
@@ -497,7 +529,8 @@
     "original-reading": {
       "de": [
         "Ende ursprünglich …",
-        "ursprünglich …"
+        "ursprünglich …",
+        "x in y aus z verbessert"
       ],
       "en": "the manuscript first had another form (corrected by the scribe)",
       "judgement": "First met at 94.10 ('Ende ursprünglich ⲁⲡϥ̄': the line end first read ⲁⲡϥ̄, now ⲁⲡⲉϥ). The editors report the scribe's earlier form under the printed one; they do not doubt the printed text. Text as printed; apparatus entry with the printed words as lemma and the original form as reading."
