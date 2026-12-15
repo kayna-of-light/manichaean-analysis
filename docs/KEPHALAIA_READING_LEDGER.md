@@ -202,8 +202,9 @@ re-checked).
 | 185 | 76 | 32 | read | b5abd343 | dotted ϣ ll. 19, 25; three distinct bracket cases ll. 28–31; mixed damage l. 32 |
 | 186 | 76 | 31 | read | 442e71c7 | ϩ above l. 14; faint third gap dot and thick iota foot l. 19; dotted ϣ ll. 22, 28; printed blank l. 24 |
 | 187 | 76 | 32 | read | b86a0471 | ⟨ⲛ⟩ l. 1; dotted enlarged alpha l. 11; above-line word with restored ending l. 21; printed blank, enlarged tau and ⟨ⲗⲟ⟩ l. 26; no dotted ϣ |
+| 188 | 76 → 77 | 33 | read | f9ef0bc6 | dotted ϣ ll. 3, 22; block l. 9; 27 dots l. 11; ⲏ above l. 12; unclosed bracket l. 15; enlarged dotted tau l. 19; double sigma l. 27; chapter number and title ll. 30–31 |
 
-Next unread page: **188**.
+Next unread page: **189**.
 
 ---
 
@@ -934,6 +935,10 @@ Strict method:
   - 187.21: the five dots x802–871 in the above-line footnote correspond to exactly five restored letters directly
     after the four named letters. Enclose the whole word, including its bracketed ending, in `\…/`. Keep the five
     dots in the apparatus lemma only. The scope over the restoration is inferred from this match.
+  - 188.9: one baseline dot x595 before a grey block x621 at the normal 26 px pitch → `. ▪`, one illegible
+    letter and a separate sign, not two dots or punctuation. On 188.15 close the loss after six dots x565–698
+    before the extant text, with a `bracket` note (35.31). On 188.27 keep both printed final sigmas; the
+    editors' shorter reading belongs only in the apparatus.
 ---
 
 ## 5. Environment notes
@@ -1337,15 +1342,23 @@ Strict method:
   x598/y887 on 15, distinct from the two bracketed dots at x547,573 (10×). On 27 the bar x904–962 covers ⲛⲭⲥ
   but only one pixel of ⲙ. The blank on 26 is printed `leer`.
   **Verification order:** the viewer returned a limit message instead of the last two strips and the check images.
-  I pushed 187 prematurely. After the viewer recovered I read 28–32 at 4× into a separate draft (exact match),
+  I pushed 187 prematurely and reported the recheck before all the images were visible. The first draft comparison
+  was not a visual check. After the strips actually displayed I read 28–32 at 4× into a fresh draft (exact match),
   checked the footnotes, enlarged letters, lower zones, dots, joins, aligned print and final JPEG, and repeated
   validation and reconciliation. No XML or image change. A limit message is not an inspection: stop at that line
   until the scan is visible, before drafting or committing.
+- **2026-12-15** — Read and compared 188; none skipped. Rechecked the scan strips after the viewer limit, both
+  footnotes and the chapter transition. All 179 pages validate. Reconcile: on 2, 12 and 22 the clipped final
+  digit 2 contributes x470/y366,791,1207. On 11 all 27 dots x557–1247 start at y751–753, above the detector's
+  lower zone. On 19 the enlarged tau's point x529/y1101 falls below the window (six pixels below grey 150,
+  darkest 112); five more at x560,575,590,697,708. The dot sheet also misses the inner points of ϣ on 3 and
+  22 (x1226,1306). On 21 the bar x831–850 spans 10/20 of ⲙ and 8/15 of ⲛ: both. The bars on 26 and 28 cover
+  only the first of two touching ⲙ. Printed `leer` on 6, 29 and 33. No skill, tool or vocabulary change.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 187 (2026-12-15): `signs.py` reports 14 apostrophes, 20 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+Through 188 (2026-12-15): `signs.py` reports 14 apostrophes, 21 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
 3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182 or 184–187.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
@@ -1365,13 +1378,14 @@ shows, with the occurrences that support it.
 | loop-mark | `∾` | 62.27 | once, at the right edge of a line after ⲛⲧⲉϥϭⲓⲛⲉⲓ, mid-kephalaion (19), on a heavily damaged page |
 | dicolon-dash | `§` | 64.1, 102.12, 120.20, 129.4, 183.9 | 129.4 after ⲡⲉⲧⲛⲁϣⲱⲡⲉ at the end of kephalaion 52, the colon close to the word (as 120.20) — the fourth `:—` at a kephalaion end; 120.20 after ⲁⲃⲁⲗ at the end of kephalaion 47, the colon close to the word; 183.9 and 102.12 (after ⲉⲧⲁⲕⲧⲉⲟⲩⲁϥ ⲁⲣⲁⲛ, end of kephalaion 38) at a kephalaion end; 64.1 mid-kephalaion (20), before a section opening with an enlarged ⲡ (ⲡⲁⲗⲓⲛ) |
 
-2026-12-10 additions to the occurrence lists above:
+Additions to the occurrence lists above since 2026-12-10:
 
 | Type | New occurrences | Observation |
 |---|---|---|
 | middot | 161.10, 165.11 | 161.10 ends the line after ⲧⲏⲣⲟⲩ (kephalaion 65, not a chapter end); 165.11 stands mid-line between ⲡⲟⲩⲁⲓ̈ⲛⲉ and ⲡϫⲁϫⲉ (kephalaion 66). |
 | point | 173.4 | Baseline point between ⲉⲧⲉ and ⲡⲙⲁⲛϫⲓϯⲡⲉ, mid-line in kephalaion 70. |
 | block | 153.26, 154.20 | 153.26 starts a line before ⲛⲁⲧϣⲓ; 154.20 follows ⲛⲓⲁⲣⲭⲱⲛ at a line end, mid-kephalaion. |
+| block | 188.9 | Dark left, pale right, after one dot and before ϩⲙ. The fifth at dot pitch (68.4, 75.8, 108.8, 110.14), here after a single dot. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |
 | apostrophe | 179.1 | 179.1 at the start of the line before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ — the first apostrophe before, not after, a letter; small and raised. |
