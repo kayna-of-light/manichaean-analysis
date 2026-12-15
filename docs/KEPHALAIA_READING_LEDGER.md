@@ -196,9 +196,12 @@ re-checked).
 | 179 | 73 | 31 | read | 88bfec3 | apostrophe at a line start before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ l. 1 (new position); ⲝ̀ ll. 4, 5; nomen-sacrum bar over ⲭⲥ only l. 10; ⲛⲣⲙ̄ⲙ̄ⲙⲏⲉ with three ⲙ l. 22 (as printed); no footnotes; l. 31 missing from the first draft, found on the preview (§3.34); no dotted ϣ |
 | 180 | 73 → 74 | 33 | read | 59b02aa | kephalaion 74 opens l. 27 (ⲟ̄ⲇ̄), title ll. 28–29 (numerals between the title lines → l. 28); new sign comma `‚` l. 31; "ϣⲟⲟⲡ ϩⲛ scheint Dittographie" l. 31 and "Lies ⲡⲫⲑⲟⲛⲟⲥ. Desgl. 22" ll. 16, 22 (variants); \ⲓ/ l. 15 (footnote ⲓ̈); "vgl." l. 7; ⲛ̄ϥ̄ join bars measured ll. 20–24; no dotted ϣ |
 | 181 | 74 → 75 | 33 | read | f3ed151 | the eight places of the living fire (Ⲡⲙⲁϩⲥⲛⲉⲩ … [Ⲡⲙⲁϩ]ϣⲙⲟⲩⲛ); kephalaion 75 numeral ⲟ̄ⲉ̄ printed on l. 31 beside the last words of 74 (margin note, new decision), title [ⲉⲧⲃⲉ ⲧⲉⲡⲓⲥⲧⲟⲗⲏ (?)] l. 32 wholly restored; ⟨ϩ⟩ l. 29; dotted ϣ ll. 14, 20 |
+| 182 | 75 | 34 | read | 10d32165 | printed blanks ll. 9, 20, 27; bar over ⲃ l. 17; upsilon added above l. 21; abrasion l. 29; no dotted ϣ |
 | 183 | 75 → 76 | 33 | audited | 16007c9 | pilot page; audited 2026-12-10: strokes 1, 4, 32 (→ both) |
+| 184 | 76 | 33 | read | 09788bd7 | different abbreviation bars ll. 3, 6, 17; unclosed restoration l. 10; dotted ϣ l. 14; faint rho dot l. 22 |
+| 185 | 76 | 32 | read | b5abd343 | dotted ϣ ll. 19, 25; three distinct bracket cases ll. 28–31; mixed damage l. 32 |
 
-Next unread page: **182**.
+Next unread page: **186**.
 
 ---
 
@@ -904,9 +907,28 @@ Strict method:
   - Applied, not new: the ≥ 50 % rule on the densest bar row, with exactly 50 % → both (159.14 ⲛⲛ 50/57 %, 65.29); a bar centred on the join covering
     both letters ≥ 50 % → both (183.4, 183.32 ⲛϥ 53/53 %; 17.17 ⲙⲛ 33/41 %, §3.17); ϩⲛ/ϩⲙ bars with ϩ under 50 % → ⲛ/ⲙ only (10.11, 11.16/23/28, 13.2/9,
     14.28, 15.24/32/34, 16.14/15/21); ⲯ against ϯ at 8× (159.2, 159.5: ⲯ).
+- Decided 2026-12-15 (182, 184–185):
+  - 182.8 x635/y600 is under the left arm of ⲧ, level with the foot, inside a word. It is neither a sublinear dot nor a point
+    in a word space. Do not move a baseline fragment down to make a dotted letter.
+  - 184.3, 6, 17: measure each occurrence separately even in the same abbreviation. At x722–791 the bar covers ⲩ (10/17),
+    ⲙ, ⲛ and ⲭ (19/22), not ⲥ. At x835–893 and x992–1044 it covers ⲛⲭⲥ, not ⲙ. In 184.10 close the restoration opened
+    at x987 at line end: 184.11 opens its own bracket.
+  - 184.22 x498/y1221 → dotted ⲣ. Darkest grey exactly 120, ten pixels below 150, five below 130. The separate round point
+    matches the placement at the foot of ⲣ in 184.14 (§3.48). This boundary case needs the same-page control; it does not
+    lower the threshold for isolated specks. The two following dots x512,566 belong to ⲁ and ⲛ respectively.
+  - 185.28–31: a bare `[` followed by dots and a fresh `[` on the next line with no intervening closer → `open-bracket`
+    on 28; the first nine dots of 29 are illegible. A bare `[` with a matching `]` after twelve dots on 30 → one lost
+    run on 30, notes on both lines, no additional uncounted loss on 29. The `]` on 31 has no opener → `‡` after thirteen
+    illegible dots.
+  - 185.31 "Rest nicht zu lesen" → `illegible`, not `not-read`. 185.32 "teils zerstört, teils unlesbar" →
+    `destroyed-illegible:line` (lost because destruction is named); one line, no invented division between the two conditions.
 ---
 
 ## 5. Environment notes
+
+- Windows, 2026-12-15: if user-site NumPy conflicts with Anaconda SciPy, `python -s -X utf8` worked for `measure.py`
+  and `dotsheet.py`. Use `python -X utf8` for rendering (Playwright in user site), compilation, validation and layers.
+  No package change needed. If a viewer reports an image limit, a successful crop command is not a visual check.
 
 - Python with the needed packages: `/usr/local/bin/python3.13` (plain `python` is 3.11 without lxml). Alternative
   used on 2026-11-14: `python -m pip install lxml numpy scipy pillow playwright==1.63.0` for 3.11 — 1.63.0 matches
@@ -1273,9 +1295,31 @@ Strict method:
 - **2026-12-11** — Tool change (user request): `dotsheet.py` added to `scripts/projects/kephalaia_reading/` and to the skill as workflow step 7b. It
   is the contact sheet of §3.56, reading line positions from the layer zones instead of the draft; on 011, 017 and 183 its output is identical to the
   scratch version used in the audit. No page changed; all 173 pages validate "ok".
+- **2026-12-15** — Fusion trial, single reader, 182, 184, 185 (99 lines); 183 already audited, none skipped. A viewer limit
+  interrupted the first pass on 182. After the local commit, reread the scan at 4×, checked special letters at 8× and
+  the footnote at 5×; the fresh draft matched the header and all 34 lines. Confirmed the addition on 182.21. Corrected
+  dotted ⲧ to dotted ⲡ at 185.17 (two legs, dot x866) before committing. Vocabulary `d234ac71`: added `destroyed-illegible`
+  and a wording of `illegible` (§4). No skill or tracked tool change. Windows interpreter split in §5. All three draft
+  round trips and all 176 XML pages validate; checked dot sheets, joins, aligned previews and review images. Remaining
+  reconciliation flags (positions in original scan pixels; no count padding):
+  - 182.7 x717/y558 is the lower curve of ⲥ, not a separate dot; 182.8 x635/y600 as in §4, seven gap dots x1043–1202.
+  - 184.6 x470/y549 clipped enlarged ⲉ; 16 x572/y957 area 3, fourth of seven. On 21 the nine x886,912,939,965,992,1019,
+    1046,1072,1099 and two x1220,1247 are at y1168–70, above the counting band. On 22 the rho dot (§4) is missed by both
+    checks, shifting the dot sheet; nine of fifteen at x853,880,907,933,960,986,1013,1065,1092 start at y1209–10.
+    On 28 x494,520,1032,1059,1086,1173,1235,1261 (y1457–58) and 30 x903,930,957,975,1002,1028,1055,1081,1107,1134,1161
+    (y1539–40) are likewise at mid-height.
+  - 185.4 x1229/y451 and 6 x1149,1176/y535 are above the band. Left edge x470 clips brackets on 9 (y668) and 25 (y1327)
+    and misses the first dot x467 on 19,20,21,27,29,30,31 (y1070,1111,1152,1400,1482,1523,1564). On 21 x680/y1153
+    has area 4. On 25 two x552,579 and twenty-three x660–1243 lie at y1317–18; only the letter dots x609,629 and the
+    clipped bracket are counted. On 32 x470,507,538,571,631,773 are parts of German print, not dot runs; one whole-line
+    statement. Dot-sheet omissions or shifts on 4,10,15,16,25 checked against the points on the scan at x851/872,
+    1217/1243, 584/602/1036, 612/632/649/663 and 609/629 respectively.
 ---
 
 ## 7. Signs and patterns to study
+
+Through 185 (2026-12-15): `signs.py` reports 14 apostrophes, 20 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182, 184 or 185.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
