@@ -149,6 +149,13 @@ app 13 conjecture | | [ⲡ]ⲁⲛⲉⲥ | for the beginning of the line, perhaps
 app 24 correction printed=23 | | ⟨ⲡ⟩ⲡ+ⲛ+ⲁ+ | read
 ```
 
+## Learnings
+
+On 193 the upper-left framed numeral is a quire signature, not another page number or a chapter.
+Use `quire 211 | ⲑ_` between `pagenum` and `header` with its own measured centre; the frame is not a stroke.
+Use `app quire quire-start | ⲑ | | Ninth quire.` for the identifying footnote, keeping the quotation's
+undotted form distinct from the printed signature. Omit both rows when absent.
+
 ## The editors' German, as structure
 
 `data/kephalaia/editorial_vocabulary.json` maps every German formula the editors use to one id and records the
