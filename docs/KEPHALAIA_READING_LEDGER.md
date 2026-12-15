@@ -216,8 +216,9 @@ re-checked).
 | 199 | 82 | 33 | read | f07682cf | abrasion and wide spacing l. 12; sixteen lost dots l. 14; unnumbered correction supplies ⟨ⲉ⟩ l. 16; oblique stroke on ϩ l. 26; lone opening bracket l. 33 |
 | 200 | 82 → 83 | 33 | read | 42eee238 | correction supplies ⟨ⲉ⟩ l. 4; 83 opens l. 9, title ll. 10–12 with flank numerals l. 11; abrasion l. 19; two inline queries l. 21; points joined to ⲃ and ⲓ l. 33 |
 | 201 | 83 | 31 | read | 0536b144 | two quoted upper-margin additions without an insertion point; ⟨ⲙ⟩ before barred ⲛ l. 24; high bar over restored ⲥⲏⲣ l. 29; five consecutive points l. 31 |
+| 202 | 83 | 33 | read | 9baf2efb | replacement l. 5 and queried reading l. 6 in apparatus only; split ϫ l. 10; stain beside fifth lost dot l. 27; joined ⲓ point l. 30; word not understood l. 33 |
 
-Next unread page: **202**.
+Next unread page: **203**.
 
 ---
 
@@ -463,6 +464,10 @@ Strict method:
    each level separately. At y900, x797–814 covers 8/15 of ⲛ and 7/13 of ϥ. At y891–893, x819–859
    covers only 2/13 of ϥ but all of ⲑ and 14/16 of ⲃ. The short run at x847–854 is the top of ⲃ.
    Check that the two groups survive compilation, not just that all four letters look barred.
+62. **A white seam through one letter (202.10, 2026-12-15).** Before ⲉ, x927–947 has two
+   ink groups. At 12× the same narrow vertical break interrupts both the crossing and the
+   flat base of ϫ. Compare the intact ϫ in the same line and at 202.1: one letter, not two
+   signs or a gap. Check the whole outline when a column count gives an extra group.
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1046,6 +1051,11 @@ Strict method:
     152.3 (an explicit insertion point) and 165 (quotations below the page).
   - 201.24: the correction adds only ⟨ⲙ⟩ before ⲛ̄; retain the printed word division (125.21).
     In the footnote the bar x652–671 covers 10/21 of ⲙ and 8/15 of ⲛ; mark ⲛ alone.
+  - 202.5–6: keep printed ϫⲏϥ and ⲛ̄ⲧⲁⲣⲟⲩⲱ. The first note replaces ϥ with ⲕ
+    (`correction`, both forms quoted, as 106.2); the second queries ⲛ̄ⲧⲁⲣⲟⲩⲟⲩⲱϩ
+    (`conjecture`, no lemma, as 39.24). No inline supply even though the proposal only
+    adds letters. On 33 the judgement follows the word **inline**: as at 168.30,
+    `«ⲙ-ⲙⲟⲩⲓ*ⲉⲩⲉ»` and `app.sic`, no reading. It does not qualify similar words on 23–28.
 ---
 
 ## 5. Environment notes
@@ -1587,12 +1597,26 @@ Strict method:
   the six bare dots x532,558 and x614,641,667,693 around ⲉ start at y570–571, above
   cutoff y573. On 3 the contact sheet misses the ⲏ point (x602, centre y413, cutoff
   y415) and shifts ϥ into its tile; both points confirmed separately at 10×.
+- **2026-12-15** — Read and compared 202 (83), none skipped. No skill, tool or vocabulary
+  change. All 193 readings validate. 274 lost and 96 illegible places in 61 runs; 40
+  letter points, 46 strokes. Six body ⲃ unbarred, 15 undotted ϣ and nine ϯ. On 4 the bar
+  reaches exactly half of ⲛ; on 29 only ⲛ qualifies. On 31 the high bar x807–835 spans
+  ⲛⲥ, the lower x839–850 marks ⲣ. Recounted the final run on one enlargement: seven,
+  not eight (x1090,1117,1145,1170,1197,1223,1250). Reconcile: 3 (16/15) and 13 (4/3)
+  faint dots x964/y399 and x1171/y810, areas 4 and 5. On 15 (27/0) all dots start y892
+  before cutoff 893; on 16 (15/1) fourteen start y933–934 before cutoff 936, only the ⲉ
+  point counts. On 22 (21/22) margin digit x470/y1179; 27 (12/13) x1267/y1389 is a
+  stain (minimum grey 124) beside the fifth lost dot x1273/y1387, not another place.
+  On 30 (16/15) a round point joins ⲓ at x676/y1517–1518, the closest call with the
+  single baseline dot on 9. On 33 (0/1) x700/y1635 is part of the editorial a. Independently
+  checked the four points on 12 and seven on 27 at 9×: contact cutoffs y778 and y1396
+  miss all except the ϩ point on 12 (§3.58).
 ---
 
 ## 7. Signs and patterns to study
 
-Through 201 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–201.
+Through 202 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–202.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
