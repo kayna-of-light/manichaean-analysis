@@ -203,8 +203,9 @@ re-checked).
 | 186 | 76 | 31 | read | 442e71c7 | ϩ above l. 14; faint third gap dot and thick iota foot l. 19; dotted ϣ ll. 22, 28; printed blank l. 24 |
 | 187 | 76 | 32 | read | b86a0471 | ⟨ⲛ⟩ l. 1; dotted enlarged alpha l. 11; above-line word with restored ending l. 21; printed blank, enlarged tau and ⟨ⲗⲟ⟩ l. 26; no dotted ϣ |
 | 188 | 76 → 77 | 33 | read | f9ef0bc6 | dotted ϣ ll. 3, 22; block l. 9; 27 dots l. 11; ⲏ above l. 12; unclosed bracket l. 15; enlarged dotted tau l. 19; double sigma l. 27; chapter number and title ll. 30–31 |
+| 189 | 77 | 31 | read | 8227ec06 | printed blanks ll. 1–5; second tau above l. 16; repeated tau only in the footnote ll. 16–17; bars across brackets ll. 17, 20; no dotted ϣ |
 
-Next unread page: **189**.
+Next unread page: **190**.
 
 ---
 
@@ -939,6 +940,13 @@ Strict method:
     letter and a separate sign, not two dots or punctuation. On 188.15 close the loss after six dots x565–698
     before the extant text, with a `bracket` note (35.31). On 188.27 keep both printed final sigmas; the
     editors' shorter reading belongs only in the apparatus.
+  - 189.16: "Zweites x in y über der Zeile" identifies the second tau (129.27). Mark that tau above the line;
+    keep the oblique over ϩ and diaeresis on ⲓ in the text, neither in the lemma. The next note quotes
+    ⲕ̣[ⲱ]ⲧ̣ at the end of 16 and ⲧⲉ at the start of 17, calling tau a dittography. The printed line ends
+    at the closing bracket after omega. Keep both occurrences in the `app.dittography` lemma on 17 only:
+    do not supply the dotted tau on 16 or mark the sole printed tau of the pair as surplus on 17 (contrast 178.4–5).
+  - 189.19: a round mark x1082/y1050 over the right tip of tau inside a word has neither a stroke's length or
+    slope nor the interword position of a high point (144.28). Record in a print note, not as a sign.
 ---
 
 ## 5. Environment notes
@@ -1354,12 +1362,19 @@ Strict method:
   darkest 112); five more at x560,575,590,697,708. The dot sheet also misses the inner points of ϣ on 3 and
   22 (x1226,1306). On 21 the bar x831–850 spans 10/20 of ⲙ and 8/15 of ⲛ: both. The bars on 26 and 28 cover
   only the first of two touching ⲙ. Printed `leer` on 6, 29 and 33. No skill, tool or vocabulary change.
+- **2026-12-15** — Read and compared 189; none skipped. Vocabulary `aed1caed`: second-letter wording and
+  footnote-only repetition (§4); no tool or skill change. All 180 pages validate. The 57 body points and the
+  running-title mu point x874/y277 are separate. Reconcile clips low rho points on 4 x534/y460 and 19
+  x1160/y1082 (5 and 4 pixels in the window, 8 and 10 in full). Margin digits add x470/y776,1199,1447
+  on 12,22,28; the actual points are x591,933,891. Gap pitch accounts for the extra spaces on 20 (5 + 4
+  illegible) and 31 (7 lost + 4 illegible). Bars x1153–1205 and x1190–1247 on 17 and 20 cover ⲥⲏ[ⲣ],
+  not the preceding pi. On 22 x935–953 covers 7/15 and 9/15: only the second nu is barred.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 188 (2026-12-15): `signs.py` reports 14 apostrophes, 21 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182 or 184–187.
+Through 189 (2026-12-15): `signs.py` reports 14 apostrophes, 21 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182, 184–187 or 189.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
