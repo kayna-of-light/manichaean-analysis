@@ -411,7 +411,7 @@ def read_atoms(root, name: str = "reading") -> list[Atom]:
             atoms.append(Atom("note", el.text or "", attrs={"type": "transcriber"}, role=c["role"], line=c["line"]))
             return
         if tag == "fw":
-            c["role"] = "page-number" if el.get("type") == "pageNum" else "running-head"
+            c["role"] = {"pageNum": "page-number", "signature": "quire-number", "header": "running-head"}[el.get("type")]
             c["line"] = None
         elif tag == "seg":
             c["role"] = el.get("type")

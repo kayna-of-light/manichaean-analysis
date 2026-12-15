@@ -59,7 +59,9 @@ def page_html(lay: dict) -> str:
     Image.open(IMAGES / f"{stem}.jpg").convert("L").crop((X0, Y0, X1, Y1)).save(crop, quality=92)
     scan_w = int((X1 - X0) * K)
     esc = html.escape
-    rows = [f'<div class="row side" style="top:{ypx(215):.0f}px;padding-left:34px">page number '
+    quire = (f'quire <span class="frame">{esc(lay["quire_number"]["leiden"])}</span> &nbsp;·&nbsp; '
+             if "quire_number" in lay else "")
+    rows = [f'<div class="row side" style="top:{ypx(215):.0f}px;padding-left:34px">{quire}page number '
             f'<span class="frame">{esc(lay["page_number"]["leiden"])}</span> &nbsp;·&nbsp; running title '
             f'{esc(lay["running_head"]["leiden"])}</div>']
     margins = {}
@@ -83,7 +85,7 @@ def page_html(lay: dict) -> str:
              f'{len(lay["strokes"])} strokes')
     notes = [f"<b>l. {c['line']}</b> " + esc(APPARATUS[c["type"]] % c["text"]) for c in lay["corrections"]]
     for a in lay["apparatus"]:
-        where = {"header": "title", "bottom": "below"}.get(a["loc"], f"l. {a['loc']}")
+        where = {"header": "title", "bottom": "below", "quire": "quire"}.get(a["loc"], f"l. {a['loc']}")
         where += f" (printed {a['printed_loc']})" if a["printed_loc"] else ""
         body = " · ".join(filter(None, [esc(a["lem"]), " ¦ ".join(esc(x) for x in a["readings"]), esc(a["note"])]))
         notes.append(f"<b>{where}</b> <i>{esc(a['en'])}</i> {body}")

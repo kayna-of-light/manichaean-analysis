@@ -42,8 +42,11 @@ def page_layers(path):
            "letters": [], "strokes": [], "gaps": [], "blanks": [], "signs": [], "corrections": [],
            "kephalaia": [], "margin_numbers": [], "notes": [], "editorial": [], "apparatus": []}
 
-    for role, key in (("page-number", "page_number"), ("running-head", "running_head")):
+    for role, key in (("page-number", "page_number"), ("running-head", "running_head"),
+                      ("quire-number", "quire_number")):
         part = [a for a in atoms if a.role == role]
+        if not part and role == "quire-number":
+            continue
         out[key] = {"leiden": leiden(part), "letters": "".join(a.text for a in part if a.kind == "letter"),
                     "value": next((a.num for a in part if a.num), None)}
 
