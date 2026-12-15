@@ -217,8 +217,9 @@ re-checked).
 | 200 | 82 → 83 | 33 | read | 42eee238 | correction supplies ⟨ⲉ⟩ l. 4; 83 opens l. 9, title ll. 10–12 with flank numerals l. 11; abrasion l. 19; two inline queries l. 21; points joined to ⲃ and ⲓ l. 33 |
 | 201 | 83 | 31 | read | 0536b144 | two quoted upper-margin additions without an insertion point; ⟨ⲙ⟩ before barred ⲛ l. 24; high bar over restored ⲥⲏⲣ l. 29; five consecutive points l. 31 |
 | 202 | 83 | 33 | read | 9baf2efb | replacement l. 5 and queried reading l. 6 in apparatus only; split ϫ l. 10; stain beside fifth lost dot l. 27; joined ⲓ point l. 30; word not understood l. 33 |
+| 203 | 83 | 32 | read | 79603476 | above-line ⲃ l. 5; dotted ϣ l. 10; two different forms corrected to ϩⲃⲏⲧⲉ ll. 11, 15; unmarked blank l. 16; cross-reference without a unique target l. 28 |
 
-Next unread page: **203**.
+Next unread page: **204**.
 
 ---
 
@@ -1056,6 +1057,13 @@ Strict method:
     (`conjecture`, no lemma, as 39.24). No inline supply even though the proposal only
     adds letters. On 33 the judgement follows the word **inline**: as at 168.30,
     `«ⲙ-ⲙⲟⲩⲓ*ⲉⲩⲉ»` and `app.sic`, no reading. It does not qualify similar words on 23–28.
+  - 203.5, 11, 15, 28: on 5 only ⲃ is above the line. As on 118.30 give the whole
+    word `ⲛ-ϩ\ⲃ/ⲏⲧⲉ` as lemma and ⲃ as reading. On 11 and 15 the same proposed
+    ϩⲃⲏⲧⲉ replaces two different forms (ⲧⲃⲏⲧⲉ and ⲧϩⲏⲧⲉ); neither is an omission.
+    A comparison after a correction takes the printed form as lemma (11, referring
+    to 4 and 19; as 119.13). A bare comparison with no unique target takes neither
+    lemma nor reading: 28 refers to 5 but has **both** ⲁⲧϩⲃⲏⲧⲉ and ⲧϩⲃⲏⲧⲉ. Record
+    `parallel` on 28; do not transfer the raised ⲃ to either occurrence.
 ---
 
 ## 5. Environment notes
@@ -1611,12 +1619,21 @@ Strict method:
   single baseline dot on 9. On 33 (0/1) x700/y1635 is part of the editorial a. Independently
   checked the four points on 12 and seven on 27 at 9×: contact cutoffs y778 and y1396
   miss all except the ϩ point on 12 (§3.58).
+- **2026-12-15** — Read and compared 203 (83), none skipped. All 194 readings validate;
+  no skill, tool or vocabulary change. Counted 62 lost and 36 illegible places in 21 runs,
+  36 letter points and 61 strokes. Of 29 ϣ only the first on 10 has a separate bowl point
+  (x511). Twelve ϯ; all twelve body ⲃ and four in the notes unbarred. On 14, 24 and 30
+  the enlarged initial follows "leer"; on 16 it follows a 54 px unmarked blank (x996–1050).
+  Reconcile: 2 (3/4) clips the foot of the margin digit at x470/y373; three genuine losses
+  x1236,1263,1289. On 24 the contact sheet misses ⲛ (centre y1288.5, cutoff 1289) and
+  shifts ⲁ; verified ϩ, ⲛ and ⲁ at x511,529,1158. The scope of the reference on 28 remains
+  uncertain; recorded at line level (§4).
 ---
 
 ## 7. Signs and patterns to study
 
-Through 202 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–202.
+Through 203 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–203.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
