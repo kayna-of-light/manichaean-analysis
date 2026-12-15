@@ -205,8 +205,9 @@ re-checked).
 | 188 | 76 → 77 | 33 | read | f9ef0bc6 | dotted ϣ ll. 3, 22; block l. 9; 27 dots l. 11; ⲏ above l. 12; unclosed bracket l. 15; enlarged dotted tau l. 19; double sigma l. 27; chapter number and title ll. 30–31 |
 | 189 | 77 | 31 | read | 8227ec06 | printed blanks ll. 1–5; second tau above l. 16; repeated tau only in the footnote ll. 16–17; bars across brackets ll. 17, 20; no dotted ϣ |
 | 190 | 77 → 78 | 31 | read | 77d713bd | chapter-end point l. 10; title ll. 12–13; dotted ϣ ll. 5, 15, 23; corrections ll. 17, 22; empty brackets then blank l. 18; repetition l. 26; block l. 30 |
+| 191 | 78 → 79 | 32 | read | 1e0509fc | dicolon-dash then blank l. 8; number and title ll. 9–10; block l. 13; ϯⲯ l. 16; editorial judgement l. 23; 16 lost letters l. 31; no dotted ϣ |
 
-Next unread page: **191**.
+Next unread page: **192**.
 
 ---
 
@@ -955,6 +956,9 @@ Strict method:
     On 25–26 the shared bar distinguishes the occurrence quoted in the dittography note: mark the opening
     phrase of 26 as surplus, not its unbarred counterpart on 25. On 22 keep both ⲟⲩ in the text: the shorter
     reading is explicitly a correction, not a statement of dittography.
+  - 191.23: "Der Text ist nicht in Ordnung" → `app.text-defective` at the cited line, with neither lemma
+    nor reading. The editors identify no word and offer no correction. Do not attach `sic` to the whole
+    line or to the letters beside the gap. Retain the four illegible dots and the two dotted letters.
 ---
 
 ## 5. Environment notes
@@ -1391,11 +1395,18 @@ Strict method:
   The image limit interrupted the final checks before commit. After `a208fed7`, a fresh reading of 28–31
   at 4× matched all four rows exactly. Checked the notes, special letters, 38 point tiles, joins, aligned
   print and review image. Both 189 and 190 passed draft validation; neither XML nor comparison changed.
+- **2026-12-15** — Read and compared 191; none skipped. Added `app.text-defective` (`32af194f`); all 181
+  earlier pages validated. No tool or skill change. On 2 the bar covers 47% of nu and 58% of fai; on 20
+  43% of hori and 60% of nu. Only the second letter in each pair takes the stroke. The two points x569,595
+  on 25 precede sigma at gap pitch. Printed blanks on 8, 13, 15, 19, 24, 26 and 30. Reconcile includes
+  the lower point of the colon x1057/y614 on 8 and the foot of the margin numeral x470/y1567 on 31,
+  outside the sixteen bracketed dots x579–976. The speck over the dash on 8 has only two pixels below
+  grey 150. All 16 sublinear points matched their letters.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 190 (2026-12-15): `signs.py` reports 14 apostrophes, 22 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+Through 191 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
 3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187 or 189.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
@@ -1425,8 +1436,10 @@ Additions to the occurrence lists above since 2026-12-10:
 | block | 153.26, 154.20 | 153.26 starts a line before ⲛⲁⲧϣⲓ; 154.20 follows ⲛⲓⲁⲣⲭⲱⲛ at a line end, mid-kephalaion. |
 | block | 188.9 | Dark left, pale right, after one dot and before ϩⲙ. The fifth at dot pitch (68.4, 75.8, 108.8, 110.14), here after a single dot. |
 | block | 190.30 | One dot x573 then block x599 before ⲥⲉⲥⲱϫⲉ. Same shading and pitch as 188.9. |
+| block | 191.13 | Starts the line at x568 before ⲁϥ[ⲧⲁⲩ]; darker at the upper left. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |
+| dicolon-dash | 191.8 | Immediately after the final word of kephalaion 78, followed by a printed blank. |
 | apostrophe | 179.1 | 179.1 at the start of the line before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ — the first apostrophe before, not after, a letter; small and raised. |
 | comma | 180.31 | New type: a low oblique stroke on the baseline rising to the right, right after the closing bracket of [ⲟⲩⲁⲃⲉ] and before the dittography ϣⲟⲟⲡ ϩⲛ — it marks the point where the repeated words begin; one occurrence. |
 | hatching | 157.7, 157.8, 158.5, 158.6, 158.8 | Printed cross-hatching inside words, encoded to preserve the damaged-page texture; not a punctuation sign. |
