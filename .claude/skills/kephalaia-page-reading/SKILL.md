@@ -161,6 +161,11 @@ On 197.15 the lower bar covers ⲛϥ and the higher one ⲑⲃ. Measure each ind
 the two `+` runs with `;` immediately before the next barred letter. Four consecutive `+` marks would
 give a single stroke, and a space would split the word. Plain Leiden alone cannot show this distinction.
 
+For words quoted from above the manuscript page with no insertion point (201), use one
+`app top top-margin-line | | quotation | note` per line, in order. Keep unmatched brackets and
+dot runs in the quotations. An arrow pointing to them does not by itself specify a numbered
+line. If the editors do specify one, use `margin-addition` there instead (152.3).
+
 ## The editors' German, as structure
 
 `data/kephalaia/editorial_vocabulary.json` maps every German formula the editors use to one id and records the
