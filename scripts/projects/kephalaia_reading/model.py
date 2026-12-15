@@ -30,6 +30,7 @@ NUMERALS = dict(zip("ⲁⲃⲅⲇⲉⲋⲍⲏⲑⲓⲕⲗⲙⲛⲝⲟⲡϥⲣⲥ
                      100, 200, 300, 400, 500, 600, 700, 800]))
 
 # markup: X_ dot below | X- one stroke on this letter | X+ continuous stroke (run) | X' oblique stroke
+# ; separates adjacent shared strokes without a word break (197.15)
 # X* diaeresis | ^X enlarged | [ ] lost+restored | ⟨ ⟩ omitted | { } surplus | \ / above the line
 # «X» sic | ⟦X⟧ expunged by the scribe | . counted letter (lost inside [ ], illegible outside) | vac. blank
 # % unmarked blank | > < · printed signs | § end mark :— | ‡ printed bracket with no partner
@@ -138,10 +139,17 @@ class StrokeIds:
 def parse_markup(s: str, ids: StrokeIds, role: str = "text") -> list[Atom]:
     atoms: list[Atom] = []
     stack: list[tuple] = []
+    breaks = []
     i, big, run = 0, False, None
     cont = lambda: tuple((t, a) for t, a, _ in stack)  # noqa: E731
     while i < len(s):
         ch = s[i]
+        if ch == ";":
+            if run is None:
+                raise ValueError(f"no shared stroke before ; at {i} in {s!r}")
+            breaks.append(len(atoms))
+            i, run = i + 1, None
+            continue
         if ch == "⁅":
             j = s.index("⁆", i)
             body = s[i + 1:j]
@@ -231,10 +239,14 @@ def parse_markup(s: str, ids: StrokeIds, role: str = "text") -> list[Atom]:
         raise ValueError(f"unexpected {ch!r} at {i} in {s!r}")
     if stack:
         raise ValueError(f"unclosed {stack[-1][2]!r} in {s!r}")
+    for at in breaks:
+        if not (2 <= at <= len(atoms) - 2 and atoms[at - 2].stroke == atoms[at - 1].stroke
+                and atoms[at].stroke_kind == "run" and atoms[at].stroke == atoms[at + 1].stroke):
+            raise ValueError(f"; must separate two shared strokes in {s!r}")
     return atoms
 
 
-def markup_to_plain(s: str) -> str:
+def markup_to_plain(s: str, *, run_break: str = "") -> str:
     """Leiden string straight from markup, used to prove the TEI round trip is lossless."""
     out = []
     pieces, depth = [], 0
@@ -253,6 +265,8 @@ def markup_to_plain(s: str) -> str:
     for ch in s:
         if ch in marks and out and (is_coptic(out[-1][-1]) or "\u0300" <= out[-1][-1] <= "\u036f"):
             out[-1] += marks[ch]
+        elif ch == ";":
+            out.append(run_break)
         elif ch == "^":
             continue
         elif ch == "%":
@@ -453,10 +467,13 @@ def _sign(c, opening: bool) -> str:
     return pair[0 if opening else 1].strip()
 
 
-def leiden(atoms: list[Atom], html: bool = False) -> str:
+RUN_BREAK_HTML = '<span style="margin-left:0.12em"></span>'
+
+
+def leiden(atoms: list[Atom], html: bool = False, *, run_break: str = "") -> str:
     out, cur = [], ()
     strokes = Counter(a.stroke for a in atoms if a.kind == "letter" and a.stroke is not None)
-    for a in atoms:
+    for i, a in enumerate(atoms):
         target = a.containers if a.kind in ("letter", "ws", "g") else ()
         k = 0
         while k < min(len(cur), len(target)) and cur[k] == target[k]:
@@ -464,6 +481,8 @@ def leiden(atoms: list[Atom], html: bool = False) -> str:
         out += [_sign(c, False) for c in reversed(cur[k:])] + [_sign(c, True) for c in target[k:]]
         cur = target
         if a.kind == "letter":
+            if (i and a.stroke_kind == atoms[i - 1].stroke_kind == "run" and a.stroke != atoms[i - 1].stroke):
+                out.append(RUN_BREAK_HTML if html else run_break)
             t = a.text + (UNDERDOT if a.unclear else "") + (DIAERESIS if a.diaeresis else "")
             if a.stroke is not None:
                 t += GRAVE if a.stroke_kind == "oblique" else (MACRON if strokes[a.stroke] == 1 else OVERLINE)

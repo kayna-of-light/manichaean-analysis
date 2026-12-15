@@ -76,16 +76,17 @@ def check(path: Path, drafts: Path | None) -> list[str]:
         if ("quire" in d) != bool(quire) or (quire and markup_to_plain(d["quire"][1]) != leiden(quire)):
             errs.append("quire signature differs from the draft")
         for n, _, _, markup in d["lines"]:
-            want, got = markup_to_plain(markup), leiden(by.get(n, []))
+            # Plain combining overlines alone cannot distinguish adjacent shared strokes.
+            want, got = markup_to_plain(markup, run_break=";"), leiden(by.get(n, []), run_break=";")
             if want != got:
                 errs.append(f"l.{n} round trip differs:\n   draft {want}\n   tei   {got}")
         if len(d["apps"]) != len(apps):
             errs.append(f"{len(d['apps'])} apparatus rows in the draft, {len(apps)} in the TEI")
         for a, app in zip(d["apps"], apps):
             lem = app.find(f"{{{TEI}}}lem")
-            got = [leiden(read_atoms(lem)) if lem is not None else ""] + [
-                leiden(read_atoms(x)) for x in app.findall(f"{{{TEI}}}rdg")]
-            want = [markup_to_plain(a["lem"]) if a["lem"] else ""] + [markup_to_plain(x) for x in a["rdgs"]]
+            got = [leiden(read_atoms(lem), run_break=";") if lem is not None else ""] + [
+                leiden(read_atoms(x), run_break=";") for x in app.findall(f"{{{TEI}}}rdg")]
+            want = [markup_to_plain(x, run_break=";") for x in [a["lem"], *a["rdgs"]]]
             if got != want:
                 errs.append(f"apparatus {a['loc']} round trip differs: {want} / {got}")
         notes = [(p.get("n"), p.get("ana"), p.text) for p in

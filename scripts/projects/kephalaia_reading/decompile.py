@@ -52,9 +52,8 @@ def markup(atoms) -> str:
                 elif runs[a.stroke] == 1:
                     t += "-"
                 else:
-                    if prev_stroke is not None and prev_stroke != a.stroke and runs.get(prev_stroke, 0) > 1 \
-                            and out and out[-1].endswith("+"):
-                        raise ValueError("two adjacent stroke runs cannot be expressed in draft markup")
+                    if prev_stroke != a.stroke and runs.get(prev_stroke, 0) > 1:
+                        out.append(";")
                     t += "+"
             out.append(t)
             prev_stroke = a.stroke

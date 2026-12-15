@@ -140,10 +140,13 @@ def page_layers(path):
                                        "text": "".join(l["char"] for l in letters if l["sic"]),
                                        "letters": [l["i"] for l in letters if l["sic"]]})
         e = lb[n]
+        parts = leiden(line_atoms, run_break=";").split(";")
         out["lines"].append({"page": page, "n": n, "type": kind, "kephalaion": line_keph.get(n),
                              "ekthesis": e.get("rend") == "ekthesis", "zone": zones.get(e.get("facs", "#")[1:]),
-                             "leiden": leiden(line_atoms), "diplomatic": "".join(diplo),
+                             "leiden": "".join(parts), "diplomatic": "".join(diplo),
                              "reading": " ".join("".join(reading).split()), "letters": len(letters)})
+        if len(parts) > 1:
+            out["lines"][-1]["leiden_parts"] = parts
         out["letters"] += letters
         out["words"] += words
         for k in out["kephalaia"]:

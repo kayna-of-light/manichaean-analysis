@@ -13,7 +13,7 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-from model import IMAGES, OUT, REPO
+from model import IMAGES, OUT, REPO, RUN_BREAK_HTML
 
 ASSETS = Path(__file__).parent / "assets"
 PAGES = OUT / "layers" / "pages"
@@ -75,8 +75,9 @@ def page_html(lay: dict) -> str:
                 if line["n"] in margins else "")
         ed = "".join(f'<span class="ed">{esc(e["en"])}</span>' for e in lay["editorial"]
                      if e["line"] == line["n"] and e["id"] != "vacat")
+        text = RUN_BREAK_HTML.join(esc(part) for part in line.get("leiden_parts", [line["leiden"]]))
         rows.append(f'<div class="row{cls}" style="top:{y:.0f}px"><span class="no">{line["n"]}</span>'
-                    f'<span class="tx">{esc(line["leiden"])}</span>{ed}{side}</div>'
+                    f'<span class="tx">{text}</span>{ed}{side}</div>'
                     f'<div class="guide" style="top:{y:.0f}px"></div>')
     keph = " → ".join(str(k["n"]) for k in lay["kephalaia"])
     stats = (f'{len(lay["lines"])} lines · {len(lay["letters"])} letters · '
