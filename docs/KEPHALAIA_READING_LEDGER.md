@@ -204,8 +204,9 @@ re-checked).
 | 187 | 76 | 32 | read | b86a0471 | ⟨ⲛ⟩ l. 1; dotted enlarged alpha l. 11; above-line word with restored ending l. 21; printed blank, enlarged tau and ⟨ⲗⲟ⟩ l. 26; no dotted ϣ |
 | 188 | 76 → 77 | 33 | read | f9ef0bc6 | dotted ϣ ll. 3, 22; block l. 9; 27 dots l. 11; ⲏ above l. 12; unclosed bracket l. 15; enlarged dotted tau l. 19; double sigma l. 27; chapter number and title ll. 30–31 |
 | 189 | 77 | 31 | read | 8227ec06 | printed blanks ll. 1–5; second tau above l. 16; repeated tau only in the footnote ll. 16–17; bars across brackets ll. 17, 20; no dotted ϣ |
+| 190 | 77 → 78 | 31 | read | 77d713bd | chapter-end point l. 10; title ll. 12–13; dotted ϣ ll. 5, 15, 23; corrections ll. 17, 22; empty brackets then blank l. 18; repetition l. 26; block l. 30 |
 
-Next unread page: **190**.
+Next unread page: **191**.
 
 ---
 
@@ -947,6 +948,13 @@ Strict method:
     do not supply the dotted tau on 16 or mark the sole printed tau of the pair as surplus on 17 (contrast 178.4–5).
   - 189.19: a round mark x1082/y1050 over the right tip of tau inside a word has neither a stroke's length or
     slope nor the interword position of a high point (144.28). Record in a print note, not as a sign.
+  - 190.8: close the restoration opened at x1079 at line end (as 184.10); 9 has its own opener. On 10 the
+    isolated baseline point after the word space ends the chapter (as 34.12). In contrast, the single dots
+    opening 25 and 30 stand at gap pitch before epsilon and a block respectively: one illegible letter each.
+  - 190.18: empty brackets x963–1044 and the following printed `leer` are separate: uncounted loss then blank.
+    On 25–26 the shared bar distinguishes the occurrence quoted in the dittography note: mark the opening
+    phrase of 26 as surplus, not its unbarred counterpart on 25. On 22 keep both ⲟⲩ in the text: the shorter
+    reading is explicitly a correction, not a statement of dittography.
 ---
 
 ## 5. Environment notes
@@ -1369,12 +1377,22 @@ Strict method:
   on 12,22,28; the actual points are x591,933,891. Gap pitch accounts for the extra spaces on 20 (5 + 4
   illegible) and 31 (7 lost + 4 illegible). Bars x1153–1205 and x1190–1247 on 17 and 20 cover ⲥⲏ[ⲣ],
   not the preceding pi. On 22 x935–953 covers 7/15 and 9/15: only the second nu is barred.
+- **2026-12-15** — Rechecked 189 after uncertainty about which enlargements had displayed. A fresh 4× scan
+  reading matched the numeral, running title and all 31 rows exactly. Checked the footnotes, 16–17 break,
+  letter and point sheets, joins, aligned print and review image again. No change to the page.
+- **2026-12-15** — Read and compared 190; none skipped. The two flanking numerals at y806 belong to 12.
+  On 17 the queried restoration precedes the word corrected by adding ⟨ⲙⲉ⟩. Printed `leer` on 16, 18, 21.
+  Inner points of ϣ x610,687,588 on 5,15,23. On 26 the bar x580–599 covers 11/21 of ⲙ and 8/15 of ⲛ.
+  Reconcile counts the point sign x1288/y698 on 10 alongside four lost dots and two letter points; clipped
+  numerals x470/y786,1199 on 12,22. On 23 four illegible dots x1038,1065,1092,1118 start at y1239 above
+  the cutoff. On 30 x573 and seven lost dots x1001,1027,1053,1079,1106,1132,1159 start at y1527; only
+  the last lost dot x1185/y1528 and nu point x978/y1533 register. No tool, skill or vocabulary change.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 189 (2026-12-15): `signs.py` reports 14 apostrophes, 21 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182, 184–187 or 189.
+Through 190 (2026-12-15): `signs.py` reports 14 apostrophes, 22 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187 or 189.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
@@ -1399,8 +1417,10 @@ Additions to the occurrence lists above since 2026-12-10:
 |---|---|---|
 | middot | 161.10, 165.11 | 161.10 ends the line after ⲧⲏⲣⲟⲩ (kephalaion 65, not a chapter end); 165.11 stands mid-line between ⲡⲟⲩⲁⲓ̈ⲛⲉ and ⲡϫⲁϫⲉ (kephalaion 66). |
 | point | 173.4 | Baseline point between ⲉⲧⲉ and ⲡⲙⲁⲛϫⲓϯⲡⲉ, mid-line in kephalaion 70. |
+| point | 190.10 | After ⲉ̣ⲧ̣ⲡⲱⲣ, at the end of kephalaion 77. |
 | block | 153.26, 154.20 | 153.26 starts a line before ⲛⲁⲧϣⲓ; 154.20 follows ⲛⲓⲁⲣⲭⲱⲛ at a line end, mid-kephalaion. |
 | block | 188.9 | Dark left, pale right, after one dot and before ϩⲙ. The fifth at dot pitch (68.4, 75.8, 108.8, 110.14), here after a single dot. |
+| block | 190.30 | One dot x573 then block x599 before ⲥⲉⲥⲱϫⲉ. Same shading and pitch as 188.9. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |
 | apostrophe | 179.1 | 179.1 at the start of the line before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ — the first apostrophe before, not after, a letter; small and raised. |
