@@ -207,8 +207,9 @@ re-checked).
 | 190 | 77 → 78 | 31 | read | 77d713bd | chapter-end point l. 10; title ll. 12–13; dotted ϣ ll. 5, 15, 23; corrections ll. 17, 22; empty brackets then blank l. 18; repetition l. 26; block l. 30 |
 | 191 | 78 → 79 | 32 | read | 1e0509fc | dicolon-dash then blank l. 8; number and title ll. 9–10; block l. 13; ϯⲯ l. 16; editorial judgement l. 23; 16 lost letters l. 31; no dotted ϣ |
 | 192 | 79 → 80 | 33 | read | 748be31b | dotted header ⲛ; ⲡ̄ after blank l. 3, title ll. 4–5 with two more ⲡ̄; dotted ⲓ without/with diaeresis ll. 13/31; six lost dots l. 32; no dotted ϣ |
+| 193 | 80 → 81 | 34 | read | 4321b912 | framed dotted ⲑ (quire 9); conjecture l. 3; open restoration l. 20; numeral l. 23 and title ll. 24–25, eight dotted letters on 24; no dotted ϣ |
 
-Next unread page: **193**.
+Next unread page: **194**.
 
 ---
 
@@ -960,6 +961,13 @@ Strict method:
   - 191.23: "Der Text ist nicht in Ordnung" → `app.text-defective` at the cited line, with neither lemma
     nor reading. The editors identify no word and offer no correction. Do not attach `sic` to the whole
     line or to the letters beside the gap. Retain the four illegible dots and the two dotted letters.
+  - 193, above the header: the framed numeral at upper left, identified by the editors as the start of
+    quire 9, is a manuscript signature (`quire 211 | ⲑ_` → framed `fw type="signature"` with its own
+    zone and `num value="9"`). It is not a second page number or a chapter. The frame is not a stroke.
+    Keep the detached point x505/y221 (seven pixels below grey 150, darkest 119). The editors quote
+    undotted theta: `app.quire-start` at `quire`, quotation as lemma, no replacement.
+  - 193.24: `dotsheet.py` covers text lines, not titles. Check dotted title letters independently at
+    high magnification (§3.56): here eight points x927,945,964,981,996,1012,1026,1039, one per letter.
 ---
 
 ## 5. Environment notes
@@ -1411,12 +1419,22 @@ Strict method:
   under fai x932 and two illegible dots x1275,1301 on 22. The extra dot-sheet candidate x1256/y1120
   is beyond the last epsilon of 20 and 14 px below its foot, grey 133: interlinear blemish (§3.43).
   Checked all 23 text points and the separate header point x846/y273. No skill, tool or vocabulary change.
+- **2026-12-15** — Read and compared 193; none skipped. Quire signature (§4): vocabulary `919b460b`,
+  optional row in the compiler, model, decompiler, validation, layers and both renders `5cf7bc55`,
+  reading skill `7d714d39`. All 184 pages validate. Checked the signature round trip including its
+  point, value and centre, and rejection of an absent, misreferenced or undotted signature against
+  the draft. No earlier page changed. On 3 keep the proposed reading in the apparatus. Dotted psi on
+  7; two four-dot losses around iota on 16; five bare dots and twelve lost on 18. Close the unclosed
+  restoration on 20 at line end as on 190.8. Printed blanks on 11, 14, 22 only. Chapter 81 on 23;
+  title numerals at y1275. Checked 23 text points, eight on the title and the separate kappa and
+  theta points above. The only reconcile difference is the foot of the line number 2 at x470/y347;
+  mu x1084/y355, one bare dot x1118 and six bracketed x1154–1286 are distinct.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 192 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192.
+Through 193 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–193.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
