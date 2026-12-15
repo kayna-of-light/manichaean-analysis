@@ -200,8 +200,9 @@ re-checked).
 | 183 | 75 → 76 | 33 | audited | 16007c9 | pilot page; audited 2026-12-10: strokes 1, 4, 32 (→ both) |
 | 184 | 76 | 33 | read | 09788bd7 | different abbreviation bars ll. 3, 6, 17; unclosed restoration l. 10; dotted ϣ l. 14; faint rho dot l. 22 |
 | 185 | 76 | 32 | read | b5abd343 | dotted ϣ ll. 19, 25; three distinct bracket cases ll. 28–31; mixed damage l. 32 |
+| 186 | 76 | 31 | read | 442e71c7 | ϩ above l. 14; faint third gap dot and thick iota foot l. 19; dotted ϣ ll. 22, 28; printed blank l. 24 |
 
-Next unread page: **186**.
+Next unread page: **187**.
 
 ---
 
@@ -922,6 +923,10 @@ Strict method:
     illegible dots.
   - 185.31 "Rest nicht zu lesen" → `illegible`, not `not-read`. 185.32 "teils zerstört, teils unlesbar" →
     `destroyed-illegible:line` (lost because destruction is named); one line, no invented division between the two conditions.
+  - 186.19: count the visible diagonal remnant x951/y1066 as the third of ten illegible dots. Four pixels below grey
+    150, darkest 101, at the height and pitch of the dots x923 and x975. Spacing alone would not suffice. The iota
+    x1183 has a thick foot but no pale neck (darkest 68 on y1067) and ends at y+10 like the plain iota in 186.22;
+    unlike 171.28, no distinct dot below the normal end of the stem. Compare the detached dot at y+14 in 186.6.
 ---
 
 ## 5. Environment notes
@@ -1314,6 +1319,10 @@ Strict method:
     clipped bracket are counted. On 32 x470,507,538,571,631,773 are parts of German print, not dot runs; one whole-line
     statement. Dot-sheet omissions or shifts on 4,10,15,16,25 checked against the points on the scan at x851/872,
     1217/1243, 584/602/1036, 612/632/649/663 and 609/629 respectively.
+- **2026-12-15** — Continued on `reading/2026-12-15-2` after #34. Page 186 validated and compared, none skipped.
+  Reconcile: 19 misses the third dot x951/y1066 (area 1 below 130; §4); 21 counts the clipped numeral 2 at x470/y1146
+  beside five real points at x515,533,546,561,580. Dot-sheet exceptions verified at 10×: 6 x512,523,1027 and
+  26 x1127,1140,1160. The only `leer` is on 24. No skill, tool or vocabulary change.
 ---
 
 ## 7. Signs and patterns to study
