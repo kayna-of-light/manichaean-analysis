@@ -208,8 +208,9 @@ re-checked).
 | 191 | 78 → 79 | 32 | read | 1e0509fc | dicolon-dash then blank l. 8; number and title ll. 9–10; block l. 13; ϯⲯ l. 16; editorial judgement l. 23; 16 lost letters l. 31; no dotted ϣ |
 | 192 | 79 → 80 | 33 | read | 748be31b | dotted header ⲛ; ⲡ̄ after blank l. 3, title ll. 4–5 with two more ⲡ̄; dotted ⲓ without/with diaeresis ll. 13/31; six lost dots l. 32; no dotted ϣ |
 | 193 | 80 → 81 | 34 | read | 4321b912 | framed dotted ⲑ (quire 9); conjecture l. 3; open restoration l. 20; numeral l. 23 and title ll. 24–25, eight dotted letters on 24; no dotted ϣ |
+| 194 | 81 | 32 | read | ffea57b4 | five points in restoration l. 12; second closing bracket l. 13; dotted ϣ ll. 13, 19; ten lost dots l. 15, ten illegible at end of l. 25; printed blank l. 31; enlarged dotted ⲧ l. 32 |
 
-Next unread page: **194**.
+Next unread page: **195**.
 
 ---
 
@@ -439,6 +440,10 @@ Strict method:
    letters (`h.py info`-style column list on the word's band). §3.54 holds: a letter count is taken for every word whose spelling is "normalised"
    by habit (ⲱⲟⲩ/ⲱⲩ, ϯⲧ/ϯ), not only where the sheet looks odd. Footnote Coptic is read at 5× like the text: two footnote conjectures were
    wrong (10.5 ⲧϣⲛⲏ for ⲧϣⲏⲛ; 14.12 ⲁⲧⲛⲡⲁⲛⲧ̣ⲓ̣ⲇ̣ⲓ̣ⲕ̣ⲟ̣ⲥ̣, no stroke and two more dots).
+58. **A whole row of missing contact tiles (2026-12-15, 194.13).** The dot sheet found no points: its baseline at y806
+   put the minimum point centre at y809, below all five. If a whole row is pink, check the baseline against
+   the scan and pair the points independently (§3.56). Here a 10× zoom confirms ϣ, ⲁ, ⲙ, ⲛ and ⲕ at x642,662,683,760,1258.
+   Also look below the window for an enlarged initial (194.32, ⲧ at x557/y1597).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1429,12 +1434,22 @@ Strict method:
   title numerals at y1275. Checked 23 text points, eight on the title and the separate kappa and
   theta points above. The only reconcile difference is the foot of the line number 2 at x470/y347;
   mu x1084/y355, one bare dot x1118 and six bracketed x1154–1286 are distinct.
+- **2026-12-15** — Read and compared 194, continuing chapter 81; none skipped. All 185 pages validate.
+  No tool, vocabulary or skill change. On 4 the return of ϩ at y433 is below the x-height (y419–432):
+  bar x1079–1099 covers 46/64%, ⲛ alone. On 12 and 16 exactly half of ⲙ is covered, on 19 only 48%.
+  Second closing bracket on 13 as on 68.6. Dotted ϣ on 13 and 19. Counted 25 lost and 150 illegible
+  positions in 44 runs. On 19 x912 and 1010 are outside the brackets, x948 and 974 inside. Only 31
+  has a printed blank. Reconcile: five points in the restoration on 12 (x678,694,727,742,755);
+  margin digits on 13 (476/797), 15 (475/880), 20,21,24,26,28,29 (x470 at y1087,1128,1252,1334,1416,1457;
+  also 478/1456 on 29). On 23 x734,761,787 at y1210 are too high. On 25 the eight and three dots
+  and six of the final ten start at y1292–1293 (x584,610,637,663,690,716,742,768; 956,982,1009;
+  1149,1176,1203,1256,1361,1388); the four at y1294 count. Low ⲧ point on 32 (§3.58).
 ---
 
 ## 7. Signs and patterns to study
 
-Through 193 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–193.
+Through 194 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–194.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
