@@ -218,8 +218,9 @@ re-checked).
 | 201 | 83 | 31 | read | 0536b144 | two quoted upper-margin additions without an insertion point; ⟨ⲙ⟩ before barred ⲛ l. 24; high bar over restored ⲥⲏⲣ l. 29; five consecutive points l. 31 |
 | 202 | 83 | 33 | read | 9baf2efb | replacement l. 5 and queried reading l. 6 in apparatus only; split ϫ l. 10; stain beside fifth lost dot l. 27; joined ⲓ point l. 30; word not understood l. 33 |
 | 203 | 83 | 32 | read | 79603476 | above-line ⲃ l. 5; dotted ϣ l. 10; two different forms corrected to ϩⲃⲏⲧⲉ ll. 11, 15; unmarked blank l. 16; cross-reference without a unique target l. 28 |
+| 204 | 83 → 84 | 33 | read | 1548ea52 | added-later ϩ ll. 6, 15; added-above ⲥ l. 7; parallel l. 9; dot under ⲡ l. 20 verified below dotsheet cutoff |
 
-Next unread page: **204**.
+Next unread page: **205**.
 
 ---
 
@@ -469,6 +470,11 @@ Strict method:
    ink groups. At 12× the same narrow vertical break interrupts both the crossing and the
    flat base of ϫ. Compare the intact ϫ in the same line and at 202.1: one letter, not two
    signs or a gap. Check the whole outline when a column count gives an extra group.
+63. **A small dot below the dot-sheet cutoff (204.20, 2026-12-15).** `dotsheet.py` excludes
+   components below 9 px; it misses the 8-pixel dot under ⲡ at x901/y1118 and pairs the next
+   detected dot at x918 under ⲟ with ⲡ. Decided: on a count mismatch, check dots at 8× and assign
+   them by letter columns before accepting contact-sheet labels; here the points are under ⲛ
+   (x603), ⲡ (x901) and ⲟ (x918).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1628,6 +1634,17 @@ Strict method:
   x1236,1263,1289. On 24 the contact sheet misses ⲛ (centre y1288.5, cutoff 1289) and
   shifts ⲁ; verified ϩ, ⲛ and ⲁ at x511,529,1158. The scope of the reference on 28 remains
   uncertain; recorded at line level (§4).
+- **2026-12-15** — Read p. 204 (kephalaia 83 → 84), none skipped. 33 lines, 1,037 letters,
+  26 unclear, 59 restored, 9 gaps and 74 strokes. Footnotes 6 (added-later ϩ), 7 (added-above
+  ⲥ), 9 (parallel) and 15 (added-later ϩ) confirmed from the page; the l. 6 text retains its
+  oblique ϩ, while the footnote lemma is plain ϩ. Dot sheet misses l. 20's dot under ⲡ at
+  x901/y1118 (area 8, cutoff 9); an 8× zoom confirms it between ⲛ at x603 and ⲟ at x918 (§3.63).
+  Reconcile flags: l. 22 x470 (line number); l. 23 x470/478 (line number); l. 24 and 26 x470
+  (line numbers); l. 25 x470/477 (line number) and x608/644, 1237/1272 (marginal kephalaion
+  numerals); l. 27 x470 (line number). Space-check excesses are the line-number/title layout,
+  bracketed restorations (5, 10), dot-run intervals (20, 22–23, 32–33), marginal numerals
+  (25–26) and the large ekthesis initial (27). All 195 TEI pages validate. No skill, tool or
+  vocabulary change.
 ---
 
 ## 7. Signs and patterns to study
