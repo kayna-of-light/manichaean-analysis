@@ -214,8 +214,9 @@ re-checked).
 | 197 | 81 → 82 | 35 | read | 0c08ea80 | restored 82 l. 1, title ll. 2–3; adjacent shared bars l. 15; earlier ⲁ l. 18; dotted ϣ ll. 22, 32; queried restoration l. 33; abrasion l. 34; twelve lost dots l. 35 |
 | 198 | 82 | 30 | read | 8c700f31 | rejected reading l. 5; dotted ϣ ll. 11, 19; lone bracket l. 14; restored blank inside the bracket crossing ll. 17–18; three unquoted lines reported below the page |
 | 199 | 82 | 33 | read | f07682cf | abrasion and wide spacing l. 12; sixteen lost dots l. 14; unnumbered correction supplies ⟨ⲉ⟩ l. 16; oblique stroke on ϩ l. 26; lone opening bracket l. 33 |
+| 200 | 82 → 83 | 33 | read | 42eee238 | correction supplies ⟨ⲉ⟩ l. 4; 83 opens l. 9, title ll. 10–12 with flank numerals l. 11; abrasion l. 19; two inline queries l. 21; points joined to ⲃ and ⲓ l. 33 |
 
-Next unread page: **200**.
+Next unread page: **201**.
 
 ---
 
@@ -1029,6 +1030,14 @@ Strict method:
     Write ⲡⲕⲉⲟⲩ⟨ⲉ⟩, `correction` with no quoted lemma, and explain the attribution.
   - 199.33: a bare `[` at the page break before a fresh pair on 200.1 stays `open-bracket`
     on 199.33. Do not borrow the two dots or the closer from the next page.
+  - 200.9–13: both repeats of barred 83 are level with the middle row of the three-line
+    title. Attach them to 11 (34.15), not to the first row. The only new milestone is on 9.
+    The restored enlarged ⲡ on 13 projects into the margin; mark ekthesis.
+  - 200.21: `ⲇ(?) ⲛⲕⲩⲣⲧ(?)` has two independent queries, neither on restored material
+    nor explained by a footnote. As at 95.32 leave the letters intact. Use one `app.uncertain`
+    per query, each lemma the immediately preceding word, no replacement, and say where the
+    inline `(?)` stands. Do not extend the doubt to the preceding restoration (contrast 89.12),
+    supply sublinear points or encode the queries as manuscript signs.
 ---
 
 ## 5. Environment notes
@@ -1546,12 +1555,24 @@ Strict method:
   seven below 150. On 20 the speck before the two lost dots is grey 194 at darkest.
   The attribution on 16 and the isolated dot before the last pair on 21 (x1175, read as
   one illegible place) remain the closest calls.
+- **2026-12-15** — Read and compared 200 (82 → 83), none skipped. Added the inline query
+  formula to `app.uncertain` (`64ac656a`); no tool or skill change. All 191 readings validate,
+  and both queries survive inverse recompilation and appear separately in the comparison.
+  Counted 39 lost and 34 illegible places, one uncounted abrasion, 32 letter points and
+  39 strokes. Only 8 has `leer`; on 19 the 220 px step after the abrasion is `%` (199.12).
+  On 11 the bar covers 6/14 of ϩ at body height and 15/21 of ⲙ, so only ⲙ; on 29 it
+  covers 7/14 and 14/20, so both. The title point at x886 is under the next ⲙ.
+  All fourteen ϣ undotted, ten ⲃ unbarred, straight ϯ on 7 and 28, curved ⲯ on 12.
+  On 32 one lost dot, one bare dot and four lost dots before the restored words.
+  Reconcile 33 (5/3): ⲃ and ⲓ points touch via single pixels x540/y1680 and x936/y1685
+  (grey 125 and 107); the other three under ⲡ, ⲉ and ⲕ start at x919,944,959.
+  The closest call is the blurred final ⲉ on 15: the left stem and three arms persist at 10×.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 199 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–199.
+Through 200 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–200.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
