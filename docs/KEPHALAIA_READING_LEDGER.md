@@ -201,8 +201,9 @@ re-checked).
 | 184 | 76 | 33 | read | 09788bd7 | different abbreviation bars ll. 3, 6, 17; unclosed restoration l. 10; dotted ϣ l. 14; faint rho dot l. 22 |
 | 185 | 76 | 32 | read | b5abd343 | dotted ϣ ll. 19, 25; three distinct bracket cases ll. 28–31; mixed damage l. 32 |
 | 186 | 76 | 31 | read | 442e71c7 | ϩ above l. 14; faint third gap dot and thick iota foot l. 19; dotted ϣ ll. 22, 28; printed blank l. 24 |
+| 187 | 76 | 32 | read | b86a0471 | ⟨ⲛ⟩ l. 1; dotted enlarged alpha l. 11; above-line word with restored ending l. 21; printed blank, enlarged tau and ⟨ⲗⲟ⟩ l. 26; no dotted ϣ |
 
-Next unread page: **187**.
+Next unread page: **188**.
 
 ---
 
@@ -927,6 +928,12 @@ Strict method:
     150, darkest 101, at the height and pitch of the dots x923 and x975. Spacing alone would not suffice. The iota
     x1183 has a thick foot but no pale neck (darkest 68 on y1067) and ends at y+10 like the plain iota in 186.22;
     unlike 171.28, no distinct dot below the normal end of the stem. Compare the detached dot at y+14 in 186.6.
+  - 187.1: keep the printed barred nu and first rho, supplying a second nu after the first. The apparatus reading has
+    neither bar (113.37). Do not extend the correction to 12 or 23. Affirmative "x zu lesen" (187.26) is a correction
+    like "Lies x": supply only the missing ⟨ⲗⲟ⟩. Distinguish the negative statement of 185.31.
+  - 187.21: the five dots x802–871 in the above-line footnote correspond to exactly five restored letters directly
+    after the four named letters. Enclose the whole word, including its bracketed ending, in `\…/`. Keep the five
+    dots in the apparatus lemma only. The scope over the restoration is inferred from this match.
 ---
 
 ## 5. Environment notes
@@ -1323,12 +1330,18 @@ Strict method:
   Reconcile: 19 misses the third dot x951/y1066 (area 1 below 130; §4); 21 counts the clipped numeral 2 at x470/y1146
   beside five real points at x515,533,546,561,580. Dot-sheet exceptions verified at 10×: 6 x512,523,1027 and
   26 x1127,1140,1160. The only `leer` is on 24. No skill, tool or vocabulary change.
+- **2026-12-15** — Read and compared 187; none skipped. Added "x zu lesen" to `app.correction` (`d57fab78`); all
+  178 pages validate. No tool or skill change. Reconcile misses the enlarged alpha's dot x517/y733 on 11 (below
+  the window); x470/y1169,1461,1585 are clipped margin numerals on 22,29,32. On 25 x553/y1300 and x572/y1304 are
+  inside the restoration, so counted as restored, unlike x596/y1300 outside. Dot sheet misses the omega point
+  x598/y887 on 15, distinct from the two bracketed dots at x547,573 (10×). On 27 the bar x904–962 covers ⲛⲭⲥ
+  but only one pixel of ⲙ. The blank on 26 is printed `leer`.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 185 (2026-12-15): `signs.py` reports 14 apostrophes, 20 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182, 184 or 185.
+Through 187 (2026-12-15): `signs.py` reports 14 apostrophes, 20 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 3 points. No new occurrences in 182 or 184–187.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
