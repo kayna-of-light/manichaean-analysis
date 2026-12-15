@@ -209,8 +209,9 @@ re-checked).
 | 192 | 79 → 80 | 33 | read | 748be31b | dotted header ⲛ; ⲡ̄ after blank l. 3, title ll. 4–5 with two more ⲡ̄; dotted ⲓ without/with diaeresis ll. 13/31; six lost dots l. 32; no dotted ϣ |
 | 193 | 80 → 81 | 34 | read | 4321b912 | framed dotted ⲑ (quire 9); conjecture l. 3; open restoration l. 20; numeral l. 23 and title ll. 24–25, eight dotted letters on 24; no dotted ϣ |
 | 194 | 81 | 32 | read | ffea57b4 | five points in restoration l. 12; second closing bracket l. 13; dotted ϣ ll. 13, 19; ten lost dots l. 15, ten illegible at end of l. 25; printed blank l. 31; enlarged dotted ⲧ l. 32 |
+| 195 | 81 | 31 | read | 9677bb07 | sixteen lost dots with letters l. 1; blurred ⲛ l. 9; shared high strokes ll. 14, 27; fourteen lost dots then dotted ⲭ l. 31; abraded bottom fragment; no dotted ϣ |
 
-Next unread page: **195**.
+Next unread page: **196**.
 
 ---
 
@@ -444,6 +445,10 @@ Strict method:
    put the minimum point centre at y809, below all five. If a whole row is pink, check the baseline against
    the scan and pair the points independently (§3.56). Here a 10× zoom confirms ϣ, ⲁ, ⲙ, ⲛ and ⲕ at x642,662,683,760,1258.
    Also look below the window for an enlarged initial (194.32, ⲧ at x557/y1597).
+59. **Two counting errors can cancel (195.15, 2026-12-15).** Reconcile gives 10/10, but it includes the
+   foot of the margin digit at x486/y881 and misses the faint sixth dot at x1125/y884 (area 5). Check
+   the individual positions on a long run even when the totals agree (§3.2, §3.5). The fifth and seventh
+   dots at x1098 and 1151 flank a visible sixth at 10×; spacing alone would not supply it.
 ---
 
 ## 4. Encoding conventions decided so far
@@ -973,6 +978,10 @@ Strict method:
     undotted theta: `app.quire-start` at `quire`, quotation as lemma, no replacement.
   - 193.24: `dotsheet.py` covers text lines, not titles. Check dotted title letters independently at
     high magnification (§3.56): here eight points x927,945,964,981,996,1012,1026,1039, one per letter.
+  - 195, below 31: the closing bracket, five letters and abrasion belong together in the reading of
+    `app bottom margin-line`, without a lemma: `‡ⲧⲉϩⲁⲕ ⁅=abraded⁆`. Keep the loss of unknown extent
+    in the quotation, not as a gap on 31 or an extra line. Declare the editorial category even if used
+    only in the apparatus, and show its vocabulary description with the affected reading.
 ---
 
 ## 5. Environment notes
@@ -1444,12 +1453,22 @@ Strict method:
   also 478/1456 on 29). On 23 x734,761,787 at y1210 are too high. On 25 the eight and three dots
   and six of the final ten start at y1292–1293 (x584,610,637,663,690,716,742,768; 956,982,1009;
   1149,1176,1203,1256,1361,1388); the four at y1294 count. Low ⲧ point on 32 (§3.58).
+- **2026-12-15** — Read and compared 195 (81); none skipped. All 186 readings validate. The compiler
+  now declares categories used only in the apparatus (d8a2e703); the layers and review retain their
+  descriptions with the relevant quotation (6f099d67). Tested the bottom fragment through decompilation,
+  recompilation and review. No earlier page, vocabulary or skill changed. Of 20 runs, 43 positions are
+  lost and 41 illegible. All 26 letter points paired. Blurred ⲛ on 9: uprights and diagonal remnants
+  x659–673 (§3.39). High bars span ⲛⲕ on 14 and ⲣϥ on 27. Final dot on 23 at the ordinary gap pitch.
+  Reconcile: on 1 all sixteen dots start high (y308 at x892,918,945,971,998,1025; y307 at x1051,1078,
+  1105,1131,1157,1184,1210,1237,1264,1290). Numeral fragments on 3,5,9,13,19,23,29 respectively
+  at 484/388, 484/470, 486/635, 486/800, 487/1046, 489/1210, 489/1456. On 31 x614/y1540 is five
+  pixels; the separate point x904/y1548 belongs to ⲭ. Also checked the cancelling pair on 15 (§3.59).
 ---
 
 ## 7. Signs and patterns to study
 
-Through 194 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–194.
+Through 195 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–195.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
