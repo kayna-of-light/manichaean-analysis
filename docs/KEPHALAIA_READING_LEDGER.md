@@ -1377,16 +1377,20 @@ Strict method:
   on 12,22,28; the actual points are x591,933,891. Gap pitch accounts for the extra spaces on 20 (5 + 4
   illegible) and 31 (7 lost + 4 illegible). Bars x1153–1205 and x1190–1247 on 17 and 20 cover ⲥⲏ[ⲣ],
   not the preceding pi. On 22 x935–953 covers 7/15 and 9/15: only the second nu is barred.
-- **2026-12-15** — Rechecked 189 after uncertainty about which enlargements had displayed. A fresh 4× scan
-  reading matched the numeral, running title and all 31 rows exactly. Checked the footnotes, 16–17 break,
-  letter and point sheets, joins, aligned print and review image again. No change to the page.
-- **2026-12-15** — Read and compared 190; none skipped. The two flanking numerals at y806 belong to 12.
+- **2026-12-15** — The first report of a complete recheck of 189 was premature: matching drafts did not
+  establish that the enlargements had displayed. After `a208fed7`, compared the running title and all 31
+  lines with visible overlapping 4× strips, the numeral and notes at 6×, the aligned print and review.
+  Confirmed the break at 16–17 and the low rho points on 4 and 19. No change to the page.
+- **2026-12-15** — Read 190; none skipped. The two flanking numerals at y806 belong to 12.
   On 17 the queried restoration precedes the word corrected by adding ⟨ⲙⲉ⟩. Printed `leer` on 16, 18, 21.
   Inner points of ϣ x610,687,588 on 5,15,23. On 26 the bar x580–599 covers 11/21 of ⲙ and 8/15 of ⲛ.
   Reconcile counts the point sign x1288/y698 on 10 alongside four lost dots and two letter points; clipped
   numerals x470/y786,1199 on 12,22. On 23 four illegible dots x1038,1065,1092,1118 start at y1239 above
   the cutoff. On 30 x573 and seven lost dots x1001,1027,1053,1079,1106,1132,1159 start at y1527; only
   the last lost dot x1185/y1528 and nu point x978/y1533 register. No tool, skill or vocabulary change.
+  The image limit interrupted the final checks before commit. After `a208fed7`, a fresh reading of 28–31
+  at 4× matched all four rows exactly. Checked the notes, special letters, 38 point tiles, joins, aligned
+  print and review image. Both 189 and 190 passed draft validation; neither XML nor comparison changed.
 ---
 
 ## 7. Signs and patterns to study
