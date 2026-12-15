@@ -249,10 +249,11 @@
     "uncertain": {
       "de": [
         "unsicher",
-        "… nur unsichere Spuren"
+        "… nur unsichere Spuren",
+        "x(?)"
       ],
       "en": "reading uncertain",
-      "judgement": "Applies to the lemma words; their letters keep whatever sublinear dots the edition prints. '(Anfang) x nur unsichere Spuren' (90.19) says the printed letters rest on uncertain traces: same id, text as printed."
+      "judgement": "Applies to the lemma words; their letters keep whatever sublinear dots the edition prints. '(Anfang) x nur unsichere Spuren' (90.19) says the printed letters rest on uncertain traces: same id, text as printed. A printed (?) immediately after an extant word, without a separate footnote (200.21), queries that word. Give each such word its own lemma, no replacement, and identify the inline query in the note. A query of a restoration belongs on the restoration instead."
     },
     "uncertain-strongly": {
       "de": [
