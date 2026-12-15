@@ -211,8 +211,9 @@ re-checked).
 | 194 | 81 | 32 | read | ffea57b4 | five points in restoration l. 12; second closing bracket l. 13; dotted ϣ ll. 13, 19; ten lost dots l. 15, ten illegible at end of l. 25; printed blank l. 31; enlarged dotted ⲧ l. 32 |
 | 195 | 81 | 31 | read | 9677bb07 | sixteen lost dots with letters l. 1; blurred ⲛ l. 9; shared high strokes ll. 14, 27; fourteen lost dots then dotted ⲭ l. 31; abraded bottom fragment; no dotted ϣ |
 | 196 | 81 | 34 | read | fbaa2971 | sixteen lost dots then ⲝ l. 1; mixed restorations ll. 2, 19, 20; abrasion and lone bracket l. 23; ϯϯ l. 24; empty ll. 32–33, repeated 81 l. 34; no dotted ϣ |
+| 197 | 81 → 82 | 35 | read | 0c08ea80 | restored 82 l. 1, title ll. 2–3; adjacent shared bars l. 15; earlier ⲁ l. 18; dotted ϣ ll. 22, 32; queried restoration l. 33; abrasion l. 34; twelve lost dots l. 35 |
 
-Next unread page: **197**.
+Next unread page: **198**.
 
 ---
 
@@ -454,6 +455,10 @@ Strict method:
    treating a tile as a letter point. The bar of the numeral on 34 sets the detector's baseline to
    y1664; the window then clips the top of ⲁ at x997–1001, y1676–1679. At 10× the stem continues
    below the cutoff. The body of 33 is empty, as is 32; neither gets a dot, loss or vacancy (§4, 165.26).
+61. **Two shared bars need not have a bare letter between them (197.15, 2026-12-15).** Measure
+   each level separately. At y900, x797–814 covers 8/15 of ⲛ and 7/13 of ϥ. At y891–893, x819–859
+   covers only 2/13 of ϥ but all of ⲑ and 14/16 of ⲃ. The short run at x847–854 is the top of ⲃ.
+   Check that the two groups survive compilation, not just that all four letters look barred.
 ---
 
 ## 4. Encoding conventions decided so far
@@ -993,6 +998,17 @@ Strict method:
     as on 6 and 29, give ϯϯ. Contact at the tips does not turn them into a sign (cf. 39.19).
   - 196.31–34: only 31 has `leer`. Keep both empty numbered rows (165.26) before the barred
     ⲡⲁ. As on 88.34, a repeated chapter number is a `number` row without a new milestone.
+  - 197.1–3: the restored barred 82 opens the chapter on 1. The repeats at y402/401 belong to
+    the first title line, 2. On 3 the points at x863,881,1028 belong to ⲛ, ⲧ and ⲛ.
+  - 197.15 (§3.61): `ⲛ+ϥ+;ⲑ+ⲃ+` gives two adjacent supralines within one word. The semicolon
+    is a draft boundary only, not a sign or word division. The plain combining marks alone would
+    not distinguish this from a four-letter bar.
+  - 197.18: `original-reading` (94.10), with the corrected letter ⲉ as lemma, earlier ⲁ as reading
+    and the named word in the note. Leave ⲙⲙⲉⲩ as printed. The wide ϯ immediately before ⲃ is a
+    letter as on 22 and 26, not a free-standing cross. On 30 the same position has ordinary ⲧ.
+  - 197.27: `[ⲧ .]` in one pair. On 33 the query applies to the whole restoration `[ⲁϩⲧⲉ(?)]`.
+    On 34 the intensified abrasion formula is still `abraded-heavily`, loss of unknown extent
+    after the surviving letters, not a whole lost line.
 ---
 
 ## 5. Environment notes
@@ -1482,12 +1498,22 @@ Strict method:
   belongs to 34 (§3.60). Reconcile counts parts of margin digits on 9, 13 and 19 at x485/y658,
   x484/y822 and x484/y1069 respectively. The single continued milestone and empty rows survive
   recompilation; the open-bracket shorthand on 23 recompiles to identical XML.
+- **2026-12-15** — Read and compared 197 (81 → 82), none skipped; all 188 pages validate. Tools
+  `7727b536` and skill `e9575817` preserve two adjacent shared bars (§3.61); a deliberate merger
+  fails draft validation. Earlier 6,228 rows have no such boundary. Vocabulary `65d6a4da` adds
+  wording variants on 18 and 34, no new IDs. Counted 57 lost and 138 illegible places, plus the
+  abrasion. Printed vacancies only on 16 and 24. All 40 points paired, including three in the title,
+  both ϣ bowl points and ⲩ on 34 (these last three above the contact cutoffs). Reconcile on 2
+  counts the clipped margin ⲡ at x1161/y395. On 34 the ten dots at x565,592,618,644,671 / 689,715
+  / 847,874,901 start at y1695–96, above the y1698 cutoff. It counts the real ⲩ point x814/y1702
+  and type fragments x1046/y1698 and x1143/y1702. Closest calls: the terminal gap on 7 and the
+  lower bar on 15. Recompilation from the inverse gives identical XML.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 196 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–196.
+Through 197 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–197.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
