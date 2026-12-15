@@ -213,8 +213,9 @@ re-checked).
 | 196 | 81 | 34 | read | fbaa2971 | sixteen lost dots then ⲝ l. 1; mixed restorations ll. 2, 19, 20; abrasion and lone bracket l. 23; ϯϯ l. 24; empty ll. 32–33, repeated 81 l. 34; no dotted ϣ |
 | 197 | 81 → 82 | 35 | read | 0c08ea80 | restored 82 l. 1, title ll. 2–3; adjacent shared bars l. 15; earlier ⲁ l. 18; dotted ϣ ll. 22, 32; queried restoration l. 33; abrasion l. 34; twelve lost dots l. 35 |
 | 198 | 82 | 30 | read | 8c700f31 | rejected reading l. 5; dotted ϣ ll. 11, 19; lone bracket l. 14; restored blank inside the bracket crossing ll. 17–18; three unquoted lines reported below the page |
+| 199 | 82 | 33 | read | f07682cf | abrasion and wide spacing l. 12; sixteen lost dots l. 14; unnumbered correction supplies ⟨ⲉ⟩ l. 16; oblique stroke on ϩ l. 26; lone opening bracket l. 33 |
 
-Next unread page: **199**.
+Next unread page: **200**.
 
 ---
 
@@ -1019,6 +1020,15 @@ Strict method:
   - 198 bottom: one `bottom-lines-added` report, no lemma or reading. The editors mention three
     added lines in smaller writing but quote none. Only separately quoted lines warrant separate
     `margin-line` readings (165). Do not infer their contents, extent or point of insertion.
+  - 199.12: the 78 px step (x878 to x956) after the abrasion label meets the unmarked space
+    rule (67.18). Record `abraded` and `%` separately. The spacing is a fact of the print,
+    not an estimate of lost letters or an editorial vacancy. Only 4, 23 and 31 have `leer`.
+  - 199.16: the only footnote has no line number. Assign by content as at 57.11, but without
+    `printed=N` since there is no preceding number. Only the free word ⲡⲕⲉⲟⲩ matches the
+    correction by addition of a single ⲉ; 21 ends the longer word ⲉϥⲣ̄ⲡⲕⲉⲟ before a separate ⲛ.
+    Write ⲡⲕⲉⲟⲩ⟨ⲉ⟩, `correction` with no quoted lemma, and explain the attribution.
+  - 199.33: a bare `[` at the page break before a fresh pair on 200.1 stays `open-bracket`
+    on 199.33. Do not borrow the two dots or the closer from the next page.
 ---
 
 ## 5. Environment notes
@@ -1527,12 +1537,21 @@ Strict method:
   the last 47%/54%. Reconcile misses only high gap dots: on 5 x1157,1185,1211,1237 at y504
   (cutoff 506); on 13 x1127 at y839 (840); on 20 x490,517,543,570 / 864,891,917,943 at
   y1128–29 (1130). The isolated final dot on 13 is the least certain: ordinary gap pitch after ⲓ.
+- **2026-12-15** — Read and compared 199 (82), none skipped. No tool, skill or vocabulary change.
+  All 190 pages validate; the inverse recompiles identically. Counted 152 lost and 50 illegible
+  places plus two uncounted losses, 47 sublinear points and 53 strokes. All eight ϣ undotted;
+  straight ϯ on 7, curved ⲯ on 27. Of eleven ⲃ only the one on 10 has a bar (x830–842 y706–707,
+  letter top y709). Shared bars on 15, 22 and 31 measure 52/60%, 56/62% and 57/60%.
+  Reconcile 13 (8/7): fifth dot at x591/y848 visible at 9×, three pixels below grey 130,
+  seven below 150. On 20 the speck before the two lost dots is grey 194 at darkest.
+  The attribution on 16 and the isolated dot before the last pair on 21 (x1175, read as
+  one illegible place) remain the closest calls.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 198 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–198.
+Through 199 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–199.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
