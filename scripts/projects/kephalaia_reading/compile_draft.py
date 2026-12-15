@@ -125,7 +125,7 @@ def compile_draft(d: dict) -> str:
         apps.append(head + inner + "</app>")
     apparatus = ("\n      <div type=\"apparatus\">\n      <listApp>\n        " + "\n        ".join(apps)
                  + "\n      </listApp>\n      </div>") if apps else ""
-    used = {"ed": sorted(set(re.findall(r'ana="#ed\.([\w-]+)"', edition))),
+    used = {"ed": sorted(set(re.findall(r'ana="#ed\.([\w-]+)"', edition + apparatus))),
             "app": sorted({a["type"] for a in d["apps"]}), "tr": sorted({c for _, c, _ in d["notes"] if c})}
     voc = vocab()
     taxa = "".join(f'\n        <taxonomy xml:id="{k}">' + "".join(
