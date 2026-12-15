@@ -210,8 +210,9 @@ re-checked).
 | 193 | 80 → 81 | 34 | read | 4321b912 | framed dotted ⲑ (quire 9); conjecture l. 3; open restoration l. 20; numeral l. 23 and title ll. 24–25, eight dotted letters on 24; no dotted ϣ |
 | 194 | 81 | 32 | read | ffea57b4 | five points in restoration l. 12; second closing bracket l. 13; dotted ϣ ll. 13, 19; ten lost dots l. 15, ten illegible at end of l. 25; printed blank l. 31; enlarged dotted ⲧ l. 32 |
 | 195 | 81 | 31 | read | 9677bb07 | sixteen lost dots with letters l. 1; blurred ⲛ l. 9; shared high strokes ll. 14, 27; fourteen lost dots then dotted ⲭ l. 31; abraded bottom fragment; no dotted ϣ |
+| 196 | 81 | 34 | read | fbaa2971 | sixteen lost dots then ⲝ l. 1; mixed restorations ll. 2, 19, 20; abrasion and lone bracket l. 23; ϯϯ l. 24; empty ll. 32–33, repeated 81 l. 34; no dotted ϣ |
 
-Next unread page: **196**.
+Next unread page: **197**.
 
 ---
 
@@ -449,6 +450,10 @@ Strict method:
    foot of the margin digit at x486/y881 and misses the faint sixth dot at x1125/y884 (area 5). Check
    the individual positions on a long run even when the totals agree (§3.2, §3.5). The fifth and seventh
    dots at x1098 and 1151 flank a visible sixth at 10×; spacing alone would not supply it.
+60. **A false contact tile on an empty row (196.33, 2026-12-15).** Check the row boundaries before
+   treating a tile as a letter point. The bar of the numeral on 34 sets the detector's baseline to
+   y1664; the window then clips the top of ⲁ at x997–1001, y1676–1679. At 10× the stem continues
+   below the cutoff. The body of 33 is empty, as is 32; neither gets a dot, loss or vacancy (§4, 165.26).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -982,6 +987,12 @@ Strict method:
     `app bottom margin-line`, without a lemma: `‡ⲧⲉϩⲁⲕ ⁅=abraded⁆`. Keep the loss of unknown extent
     in the quotation, not as a gap on 31 or an extra line. Declare the editorial category even if used
     only in the apparatus, and show its vocabulary description with the affected reading.
+  - 196.22: the small descending tick to the upper right of ⲁ (x855–857, y1180–1181) stands clear
+    of the letter at 13×. Keep it as oblique, like the tick on 82.12, though much fainter here.
+  - 196.24: two adjacent straight crossbars (36 px together) and two stems of ordinary ϯ height,
+    as on 6 and 29, give ϯϯ. Contact at the tips does not turn them into a sign (cf. 39.19).
+  - 196.31–34: only 31 has `leer`. Keep both empty numbered rows (165.26) before the barred
+    ⲡⲁ. As on 88.34, a repeated chapter number is a `number` row without a new milestone.
 ---
 
 ## 5. Environment notes
@@ -1463,12 +1474,20 @@ Strict method:
   1105,1131,1157,1184,1210,1237,1264,1290). Numeral fragments on 3,5,9,13,19,23,29 respectively
   at 484/388, 484/470, 486/635, 486/800, 487/1046, 489/1210, 489/1456. On 31 x614/y1540 is five
   pixels; the separate point x904/y1548 belongs to ⲭ. Also checked the cancelling pair on 15 (§3.59).
+- **2026-12-15** — Read and compared 196 (81); none skipped. All 187 pages validate. No change to
+  the tools, skill or vocabulary. Counted 53 lost and 48 illegible places; three further losses of
+  unknown extent. On 19 the runs split 3/1 and 4/1, on 20 4/2 and 6/10 at the brackets. Shared bars
+  on 2, 15, 30 and 34; only the right letter on 7, 20 and 22. The faint tick on 22 is least certain.
+  Printed vacancies on 10, 17, 22, 24 and 31. All 28 sublinear points paired; the extra tile on 33
+  belongs to 34 (§3.60). Reconcile counts parts of margin digits on 9, 13 and 19 at x485/y658,
+  x484/y822 and x484/y1069 respectively. The single continued milestone and empty rows survive
+  recompilation; the open-bracket shorthand on 23 recompiles to identical XML.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 195 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–195.
+Through 196 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–196.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
