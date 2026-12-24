@@ -219,8 +219,13 @@ re-checked).
 | 202 | 83 | 33 | read | 9baf2efb | replacement l. 5 and queried reading l. 6 in apparatus only; split ϫ l. 10; stain beside fifth lost dot l. 27; joined ⲓ point l. 30; word not understood l. 33 |
 | 203 | 83 | 32 | read | 79603476 | above-line ⲃ l. 5; dotted ϣ l. 10; two different forms corrected to ϩⲃⲏⲧⲉ ll. 11, 15; unmarked blank l. 16; cross-reference without a unique target l. 28 |
 | 204 | 83 → 84 | 33 | read | 1548ea52 | added-later ϩ ll. 6, 15; added-above ⲥ l. 7; parallel l. 9; dot under ⲡ l. 20 verified below dotsheet cutoff |
+| 205 | 84 | 32 | read | f7706d5 | "ⲓ̈ über der Zeile" l. 13 with two ⲓ in the line (text as printed, 168.2); tick over ⲩ l. 2 → oblique; ϫⲉ with a blotted ⲉ l. 5; 15 dots l. 5; [ⲧ]ⲉⲩⲟ as printed l. 17; no dotted ϣ |
+| 206 | 84 | 34 | read | 1f45751 | "In ⲛⲉⲉϥ vor dem ersten ▪ ein ⲁ ausradiert" l. 1 → `erasure` (new variant `3db5bf2`); \ⲉϥ/ l. 1; ⟨ⲛ⟩ⲃⲉⲗ l. 26; ⲯ l. 17; bar over ⲃ l. 33; dotted ϣ l. 25 |
+| 207 | 84 | 33 | read | 4724ad7 | "Das zweite ⲧ in ⲧⲛⲧⲁⲛⲧ über der Zeile" l. 13 → ⲧⲛ̄\ⲧ/ⲁⲛⲧ; pale tick over ⲡ l. 6 → oblique; enlarged Ⲛ̄ after "leer" l. 31; dotted ϣ l. 1 |
+| 208 | 84 → 85 | 33 | read | 3e0680c | kephalaion 84 ends l. 10 ("leer"); 85 opens l. 11 (ⲡ̄ⲉ̄), title ll. 12–14 (margin numerals between rows 12/13 → l. 12), half-tone ϫ l. 13, 13 dots at 19 px pitch; Ⲡⲁⲗ[ⲓⲛ] ekthesis l. 15; block ▪ at the line start l. 25; hairline under ⲁ l. 18 not encoded; no dotted ϣ |
+| 209 | 85 | 31 | read | 2aebf04 | \ⲧ/ l. 1, \ϩ/ l. 15 (footnotes); [.] left of the column → ekthesis l. 25; ϩ̣̀ dot joined to the tail l. 31; tick over ⲡ l. 28; blank lower page with scan specks; no dotted ϣ |
 
-Next unread page: **205**.
+Next unread page: **210**.
 
 ---
 
@@ -1070,6 +1075,20 @@ Strict method:
     to 4 and 19; as 119.13). A bare comparison with no unique target takes neither
     lemma nor reading: 28 refers to 5 but has **both** ⲁⲧϩⲃⲏⲧⲉ and ⲧϩⲃⲏⲧⲉ. Record
     `parallel` on 28; do not transfer the raised ⲃ to either occurrence.
+- Decided 2026-12-24 (pages 205–209, `reading/2026-12-24`):
+  - "In x vor dem ersten y ein z ausradiert" (206.1, the footnote printing a grey block for y) → `app.erasure` with the printed word as lemma and the erased letter
+    as reading; text as printed (vocabulary variant `3db5bf2`, id unchanged; 51.10).
+  - A thin oblique hairline under a letter (208.18 under ⲁ of ⲟⲩⲙⲁⲓ̈ⲧ: 2 px wide, rows 1037–1042, darkest grey 89) is not a sublinear dot, which is round:
+    not encoded, position and greyness in a `print` note as a residual risk. A sublinear dot is encoded only when round (§3.28 for ϣ, here for every letter).
+  - A printed bracket holding only lost dots that stands left of the text column at a line start (209.25 "[.]", x490–514) marks ekthesis like a restored enlarged
+    initial in the bracket (75.13): the lost first letter is taken as the section's initial; the line gets `ekthesis`.
+  - A first letter of a title line printed in half-tone (208.13 ϫ of ϫⲉ, a grey fill with the crossing and base at grey < 110) → that letter (134.8), the
+    half-tone in the note.
+  - Applied, not new: "ⲓ̈ über der Zeile" where the line has two ⲓ and the footnote does not say which (205.13) → text as printed, `added-above` with lemma ⲓ (168.2);
+    "Das zweite ⲧ in …" (207.13; 129.27), "x in y über der Zeile" (209.1, 209.15; 48.20); a short tick clear above a letter, darkest ≤ 94 (205.2 ⲩ, 207.6 ⲡ,
+    209.28 ⲡ) → oblique stroke (82.12); pale points darker than 120 not reached (205.25 166, 207.5 150, 209.20/21 147, 209.28 136) → not encoded (§3.43);
+    ⲧⲉⲩⲟ printed with ⲉⲩⲟ (205.17, 206.23) kept as printed (147.31); a dot joined to the tail of ϩ (209.31; 104.10); margin numerals between two title rows →
+    upper row (208.12; 30.14); dot runs at 19 px pitch counted as printed (208.13; 63.8); a block at a line start, dark left and pale right (208.25; 118.23).
 ---
 
 ## 5. Environment notes
@@ -1171,6 +1190,10 @@ Strict method:
   restarted once (after the review image of 181, before its commit); files survived. Scratch helpers (not in the repository): 4× three-strip sheets with page-x
   ticks (shifted right on even pages), per-line glyph columns / bars with per-column coverage / low blobs, ⲃ row profiles, ASCII pixel maps, 8× crop grids and a
   word-against-ink-columns check.
+- 2026-12-24 (pp. 205–209, `reading/2026-12-24`): Linux container; `python` is 3.13; `scipy` and `playwright==1.63.0` installed with pip (`lxml`, `numpy`,
+  `pillow` present). Images 205–209 found on Drive only in the subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`), not directly in
+  `1OIO3H2-nzmgHsSnNAEXyrDRmsL7BaEwi`; downloaded to tool-results files and copied to `data/kephalaia/scans/` (1553×2258). No restart. Scratch helper (not in the
+  repository): 4× three-strip sheets with page-x ticks, per-line glyph columns / low blobs / bar coverage on the densest row, ASCII pixel maps, 8× crop grids.
 ---
 
 ## 6. Session log
@@ -1645,12 +1668,18 @@ Strict method:
   bracketed restorations (5, 10), dot-run intervals (20, 22–23, 32–33), marginal numerals
   (25–26) and the large ekthesis initial (27). All 195 TEI pages validate. No skill, tool or
   vocabulary change.
+- **2026-12-24** — Routine run: read 205–209 on `reading/2026-12-24` (kephalaion 84 → 85, 163 lines), none skipped. All five validate "ok"; all 200 TEI
+  pages re-validated after the vocabulary change (`3db5bf2`: "ein x ausradiert" → `app.erasure`, id unchanged). No skill or tool change. Reconcile: no flag on
+  205–208; 209.31 (2/1) is the ϩ dot joined to its tail inside the letter box. Space-check differences are dot runs, "leer", brackets, margin numerals and
+  enlarged-letter legs. Dotted ϣ after the 8× sheets: 206.25, 207.1; none on 205, 208, 209. Kephalaion 84 ends 208.10 ("leer", no end sign); 85 opens 208.11.
+  One more block (208.25); its note corrected after commit (`3e0680c`, note only). Decisions §4 (2026-12-24). Residual risks: single-letter obliques read from small ticks (205.2, 207.6, 209.28), the half-tone ϫ
+  (208.13), the hairline under 208.18, and which ⲓ of 205.13 the footnote means.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 203 (2026-12-15): `signs.py` reports 14 apostrophes, 23 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189 or 192–203.
+Through 209 (2026-12-24): `signs.py` reports 14 apostrophes, 24 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
+3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189, 192–207 or 209; one block on 208.25.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
@@ -1680,6 +1709,7 @@ Additions to the occurrence lists above since 2026-12-10:
 | block | 188.9 | Dark left, pale right, after one dot and before ϩⲙ. The fifth at dot pitch (68.4, 75.8, 108.8, 110.14), here after a single dot. |
 | block | 190.30 | One dot x573 then block x599 before ⲥⲉⲥⲱϫⲉ. Same shading and pitch as 188.9. |
 | block | 191.13 | Starts the line at x568 before ⲁϥ[ⲧⲁⲩ]; darker at the upper left. |
+| block | 208.25 | Starts the line at x529 before ⲉⲧⲃⲉ, after ⲟⲩⲙ̄ⲛ̄ⲧ[ⲛⲁ] ending l. 24; dark left, pale right, inside a sentence of kephalaion 85. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |
 | dicolon-dash | 191.8 | Immediately after the final word of kephalaion 78, followed by a printed blank. |
