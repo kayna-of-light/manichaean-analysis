@@ -46,9 +46,14 @@ def page_html(path: Path) -> str:
             f' · kephalaion {keph}</div>']
     if "quire_number" in lay:
         top = ymm(centre(zones["z-quire"]))
-        rows.append(f'<div class="row" style="top:{top:.2f}mm;padding-left:7mm">'
-                    f'<span class="frame">{html.escape(lay["quire_number"]["leiden"])}</span></div>')
+        q = lay["quire_number"]
+        cls = "frame" if q.get("framed", True) else ""
+        pos = "text-align:right;padding-right:7mm" if q.get("side") == "right" else "padding-left:7mm"
+        rows.append(f'<div class="row" style="top:{top:.2f}mm;{pos}">'
+                    f'<span class="{cls}">{html.escape(q["leiden"])}</span></div>')
     for role, zid, cls in (("page-number", "z-pagenum", "pno"), ("running-head", "z-header", "run")):
+        if zid not in zones:
+            continue
         part = leiden([a for a in atoms if a.role == role], html=True)
         inner = f'<span class="frame">{part}</span>' if role == "page-number" else part
         rows.append(f'<div class="row {cls}" style="top:{ymm(centre(zones[zid])):.2f}mm">{inner}</div>')

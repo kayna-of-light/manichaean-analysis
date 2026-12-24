@@ -49,6 +49,10 @@ def page_layers(path):
             continue
         out[key] = {"leiden": leiden(part), "letters": "".join(a.text for a in part if a.kind == "letter"),
                     "value": next((a.num for a in part if a.num), None)}
+        if role == "quire-number":
+            sig = root.find(f".//{{{TEI}}}fw[@type='signature']")
+            out[key]["framed"] = sig.get("rend") == "framed"
+            out[key]["side"] = "right" if zones["z-quire"][0] >= 1000 else "left"
 
     keph, line_keph = None, {}
     for a in atoms:

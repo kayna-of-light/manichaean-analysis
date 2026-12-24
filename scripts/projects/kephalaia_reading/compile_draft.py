@@ -7,7 +7,8 @@ Draft rows:
   continues 42                  kephalaion in progress at the top of the page
   pagenum 208 | ⲣ[ⲓ]ⲁ           y-centre | markup   (framed manuscript page number)
   quire 211 | ⲑ_                optional framed quire signature at upper left
-  header 250 | >· ⲙ-ⲡⲥⲁϩ ·<     y-centre | markup   (running title)
+  quire 210 right plain | ⲑ     the same at upper right (right) and/or printed without a frame (plain)
+  header 250 | >· ⲙ-ⲡⲥⲁϩ ·<     y-centre | markup   (running title; omit the row when none is printed)
   18 1008 number kephalaion=43 | ⲙ+ⲅ+     line y-centre flags | markup
   margin 19 1053 left | ⲙ+ⲅ+    marginal chapter number beside a line
   note 9 bracket | text         transcriber commentary for a line; category from the vocabulary's "tr" list
@@ -52,6 +53,8 @@ def parse_draft(path: Path) -> dict:
             d["continues"] = int(parts[1])
         elif parts[0] in ("pagenum", "quire", "header"):
             d[parts[0]] = (int(parts[1]), body)
+            if parts[0] == "quire":
+                d["quire_flags"] = set(parts[2:])
         elif parts[0] == "margin":
             d["margins"].append((int(parts[1]), int(parts[2]), parts[3], body))
         elif parts[0] == "note":
@@ -89,11 +92,14 @@ def compile_draft(d: dict) -> str:
     body.append(f'<fw type="pageNum" rend="framed" facs="#z-pagenum">{num(m)}</fw>')
     if "quire" in d:
         y, m = d["quire"]
-        zones.append(zone("z-quire", y, 440, 600, half=24))
-        body.append(f'<fw type="signature" rend="framed" facs="#z-quire">{num(m)}</fw>')
-    y, m = d["header"]
-    zones.append(zone("z-header", y, 700, 1150))
-    body.append(f'<fw type="header" facs="#z-header">{tei(m)}</fw>')
+        qf = d.get("quire_flags", set())
+        zones.append(zone("z-quire", y, *((1270, 1430) if "right" in qf else (440, 600)), half=24))
+        rend = "" if "plain" in qf else ' rend="framed"'
+        body.append(f'<fw type="signature"{rend} facs="#z-quire">{num(m)}</fw>')
+    if "header" in d:  # no running title is printed above a chapter that opens at the page top (219)
+        y, m = d["header"]
+        zones.append(zone("z-header", y, 700, 1150))
+        body.append(f'<fw type="header" facs="#z-header">{tei(m)}</fw>')
     margins = {}
     for n, y, side, m in d["margins"]:
         margins.setdefault(n, []).append((y, side, m))

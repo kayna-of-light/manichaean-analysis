@@ -157,6 +157,12 @@ On 193 the upper-left framed numeral is a quire signature, not another page numb
 Use `quire 211 | ⲑ_` between `pagenum` and `header` with its own measured centre; the frame is not a stroke.
 Use `app quire quire-start | ⲑ | | Ninth quire.` for the identifying footnote, keeping the quotation's
 undotted form distinct from the printed signature. Omit both rows when absent.
+A signature printed at the upper right and/or without a frame (216: a bare ⲑ at the upper right, the end of
+quire 9) takes the flags `right` and `plain`: `quire 230 right plain | ⲑ`; the footnote "… gibt das Ende der n.
+Quaternio an" is `app quire quire-end`. A framed one at the upper left (217: ⲓ between two rules, the start of quire 10)
+is written as on 193; its rules are the frame, not strokes.
+A page with no running title (219, a chapter opening at the page top; footnote "Die Seitenüberschrift scheint zu
+fehlen") has no `header` row; the footnote is `app header header-missing | | | note`.
 
 On 197.15 the lower bar covers ⲛϥ and the higher one ⲑⲃ. Measure each independently, then separate
 the two `+` runs with `;` immediately before the next barred letter. Four consecutive `+` marks would

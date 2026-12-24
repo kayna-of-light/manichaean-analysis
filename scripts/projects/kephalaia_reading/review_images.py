@@ -59,11 +59,13 @@ def page_html(lay: dict) -> str:
     Image.open(IMAGES / f"{stem}.jpg").convert("L").crop((X0, Y0, X1, Y1)).save(crop, quality=92)
     scan_w = int((X1 - X0) * K)
     esc = html.escape
-    quire = (f'quire <span class="frame">{esc(lay["quire_number"]["leiden"])}</span> &nbsp;·&nbsp; '
-             if "quire_number" in lay else "")
+    q = lay.get("quire_number")
+    quire = (f'quire{" (upper right)" if q.get("side") == "right" else ""} '
+             f'<span class="{"frame" if q.get("framed", True) else ""}">{esc(q["leiden"])}</span> &nbsp;·&nbsp; '
+             if q else "")
     rows = [f'<div class="row side" style="top:{ypx(215):.0f}px;padding-left:34px">{quire}page number '
             f'<span class="frame">{esc(lay["page_number"]["leiden"])}</span> &nbsp;·&nbsp; running title '
-            f'{esc(lay["running_head"]["leiden"])}</div>']
+            f'{esc(lay["running_head"]["leiden"]) or "none printed"}</div>']
     margins = {}
     for m in lay["margin_numbers"]:
         margins.setdefault(m["line"], []).append(f'{m["side"]} {esc(m["leiden"])}')

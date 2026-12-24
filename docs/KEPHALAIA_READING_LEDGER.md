@@ -229,8 +229,13 @@ re-checked).
 | 212 | 85 | 33 | read | 1bab6da | footnote numbered by a grey block "▪ ⲕⲁϩⲕϩ zu lesen!" → ⟨ϩ⟩ l. 3 by content; "Lies ⲉⲩⲟⲩⲱⲙ" → ⟨ⲙ⟩ l. 19; 21 illegible dots l. 4; bar over ⲧⲗ at the line start l. 7; abraded + 78 px blank l. 29; no dotted ϣ |
 | 213 | 85 → 86 | 31 | read | a366260 | kephalaion 85 ends with :— l. 20; 86 opens l. 21 (ⲡ̄ⲋ̄), title ll. 22–25 with margin numerals between 23/24 → l. 23; ekthesis [Ⲡⲁ]ⲗⲓⲛ l. 26; new sign dash ‐ before [ⲡ]ⲁϫⲁⲓⲥ l. 27; no dotted ϣ |
 | 214 | 86 | 32 | read | 2555332 | "Lies ⲡⲫⲑⲟⲛⲟⲥ" → ⟨ⲡ⟩ l. 4; ⲯ ll. 1, 24; pale tick ϫ̀ l. 5 (grey 103); dotted ϣ l. 3 (found from reconcile); ⲓ̣̈ dot joined l. 29; Ⲧⲟⲧⲉ in ekthesis l. 31; dotted enlarged Ⲉ̣ after "leer" l. 32 |
+| 215 | 86 | 31 | read | 476ed8c | running title without its left diple (encoded as printed); \ⲣⲉ/ l. 1, \ⲧ/ l. 20 (footnotes); dotted ϣ ll. 7, 10, 15; ⲛϥ̄ bar 43/67 → fai only l. 3; "leer" + enlarged Ⲟⲩⲛ ll. 11, 25; [Ⲉⲓⲥ] in ekthesis l. 23; 15 lost dots l. 31 |
+| 216 | 86 → 87 | 34 | read | bc02237 | unframed ⲑ at the upper right = end of quire 9 (`quire … right plain`, new id `quire-end`, `64a6cfa`); ⟨ⲛ⟩ l. 8, ⟨ⲉⲛ⟩ l. 17 ("Lies ⲛⲓⲥⲁϫⲛⲉ ⲛⲟⲩϥⲉ", word division kept); kephalaion 86 ends l. 30 with :—, 87 opens l. 31, title ll. 32–33; ϩ̣ dot joined to the tail l. 4; no dotted ϣ |
+| 217 | 87 | 32 | read | 4f9f08d | framed ⲓ at the upper left = start of quire 10 (`quire-start`); "Lies ⲡⲁϫⲉϥ" removes ⲛ l. 1 (text as printed); pale middot before ϭⲓⲣⲁⲩ l. 32 (grey 153); ⲛⲛ̄ bar 40/60 → second ⲛ only l. 25; no dotted ϣ |
+| 218 | 87 | 32 | read | 0d775eb | \ⲉ/ l. 16; ⲛ⟨ⲧ⟩ⲑⲗⲓⲯⲓⲥ l. 22; "Lies ⲛϩⲁⲉ" replaces ⲏ l. 25 (as printed); kephalaion 87 ends l. 32 with :—; ⲙⲡⲃ̄ⲣⲉ with one ⲣ l. 2 (corrected on the preview, §3.54); ⲛ̄ⲥⲉⲣ̄ⲣⲣⲟ with three ⲣ l. 26 (as printed); no dotted ϣ |
+| 219 | 87 → 88 | 34 | read | aab5efe | no running title ("Die Seitenüberschrift scheint zu fehlen", new id `header-missing`, header row optional, `1199904`); kephalaion 88 opens l. 1 (ⲡ̄ⲏ̄), title ll. 2–3, Ⲡⲁⲗⲓⲛ ⲁⲛ in ekthesis l. 4; block ▪ at the line start l. 8; middot at a line start l. 21; papyrus hole in ⲡⲁϫⲉϥ l. 5; l. 34 missing from the first draft (§3.65); no dotted ϣ |
 
-Next unread page: **215**.
+Next unread page: **220**.
 
 ---
 
@@ -490,6 +495,11 @@ Strict method:
    word on l. 15 found it (§3.25). On 214.11 ⲛⲃⲁⲗ was drafted ⲛⲛⲃⲁⲗ after ϫⲛ̄; the word check (four ink columns) caught it before the commit (§3.52).
    Decided: no change of method — every reconcile flag that falls inside a ϣ is zoomed at 8× before it is written off as a tail or a foot, and the word check
    runs before the first compile on every page, as §3.47/§3.49 require.
+65. **The last line dropped by a band list numbered one short (2026-12-24, 219.34).** 219 opens with a chapter numeral and a two-line title that
+   `bands` merges into one band; the band y-values were numbered from l. 1 without that merge in mind, the draft stopped at l. 33 and the print
+   preview showed the scan's l. 34 with no row beside it. §3.55 asks for the last margin numeral to be compared with the draft before compiling; it
+   was skipped because the bands "ran out". Decided: on every page with a merged title band, the line y-values are re-numbered against the margin
+   numerals of the last two lines (a zoom on x 470–510) before the last sheet is made.
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1118,6 +1128,29 @@ Strict method:
     title rows → upper row (213.23; 30.14); "leer" followed by an ordinary letter (212.22, 212.31, 214.27; 141.14) or by an enlarged one (211.3, 213.12,
     214.19, 214.32); a dot under an enlarged letter (214.32 Ⲉ̣; 55.19); a dot joined to the foot of ⲓ (213.29, 214.29; 171.28); two bars over ⲙⲛⲛ
     (211.30, 212.7; 54.20); ⲯ against ϯ at 8× (210.2/24, 211.24, 212.22/25, 214.1/24).
+- Decided 2026-12-24 (pages 215–219, `reading/2026-12-24`, third run):
+  - A quire signature printed without a frame and at the upper right (216: a bare ⲑ beside no text; footnote "ⲑ oben rechts gibt das Ende der 9.
+    Quaternio an") is a manuscript signature like the framed numeral of 193: `quire Y right plain | ⲑ` (`fw type="signature"` without `rend`, zone at
+    the right), the footnote `app quire quire-end` (new id), lemma the quotation, no reading. The framed ⲓ at the upper left of 217 ("… gibt den Anfang der
+    10. Quaternio an") is `quire-start` as on 193 (vocabulary variant). Tools: `compile_draft`, `decompile`, `validate`, `layers`, `render_print`,
+    `review_images` (`64a6cfa`).
+  - A page that prints no running title (219, a chapter opening at the page top; footnote "Die Seitenüberschrift scheint zu fehlen") has no `header`
+    row and no `z-header` zone; the footnote is `app header header-missing` (new id), no lemma, no reading (`1199904`).
+  - A running title printed with only one of its two diples (215: point, ⲙ̄ⲡⲥⲁϩ, point and the right diple; nothing darker than grey 200 where the left one
+    stands) is encoded as printed, without the missing diple; contrast 211, where both diples stand in traces and the full ornament is encoded.
+  - "Lies x" that adds letters to a word printed over a line end and divides it differently (216.17 ⲛⲓⲥⲁϫⲛⲟⲩ|ϥⲉ, "Lies ⲛⲓⲥⲁϫⲛⲉ ⲛⲟⲩϥⲉ") → the added letters as
+    ⟨⟩ inside the printed word where they complete the first form (ⲛⲓⲥⲁϫⲛ⟨ⲉⲛ⟩ⲟⲩ), the printed word division kept (125.21); the footnote's division in the reading.
+  - "Nach x in y ein Loch im Papyrus" (219.5) → `papyrus-hole` (vocabulary variant), lemma the word.
+  - A large round point at mid-height at the very start of a line, before the first word (219.21, darkest grey 34) → middle dot `·` (52.12), the first at a
+    line start.
+  - A letter printed with one leg missing (219.24 ⲛ: diagonal and right stem only) → that letter (105.9, §3.40).
+  - A pale point at mid-height after a word space, 6 px before the next word (217.32, grey 153, area 5) → middot written before the word without a space
+    (§3.48, 129.29); a two-pixel speck at grey 177 in a word space (217.4) is not encoded (§3.43).
+  - Applied, not new: \x/ from "x in y über der Zeile" (215.1, 215.20, 218.16); "Lies" adding the article ⟨ⲧ⟩ (218.22; 214.4) or a final letter (216.8);
+    "Lies" removing or replacing a letter (217.1, 218.25) → text as printed; dotted ϣ only with a round dot in the lower bowl (215.7/10/15); join bars below
+    50 % on one letter (215.3, 215.10, 217.25, 218.3, 218.14) → the other only; both ≥ 50 % → both (215.6/7/19, 217.2/13, 218.1/28, 219.15/26);
+    margin numerals between two title lines → upper line (219.2); :— after a word space at a kephalaion end (216.30, 218.32); "leer" + enlarged letter in
+    mid-line (215.11/25, 217.25/31, 218.10/24/27) or ordinary letter (215.5, 218.3/21); blocks at a line start (219.8; 101.9); square Ε read as ⲉ (219.32).
 ---
 
 ## 5. Environment notes
@@ -1228,6 +1261,10 @@ Strict method:
   A usage-limit pause interrupted p. 213 after l. 8; the draft and images survived and work went on from the draft. Scratch helpers (not in the repository): 4×
   three-strip sheets with page-x ticks, glyph columns / low blobs / bar coverage on the densest row, ⲃ row profiles, ASCII pixel maps, lower-zone sheets, a
   word-against-ink-columns check.
+- 2026-12-24 (pp. 215–219, `reading/2026-12-24`, third run): Linux container; `python` 3.13; `scipy` and `playwright==1.63.0` installed with pip again. Images
+  215–219 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to `data/kephalaia/scans/`
+  (1553×2258). No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs / bar coverage, ASCII
+  and numeric pixel maps, 6× tile sheets, lower-zone sheets, a word-against-ink-columns check (unreliable on 219, whose text column starts at x583).
 ---
 
 ## 6. Session log
@@ -1715,12 +1752,21 @@ Strict method:
   214.11 ⲛⲛⲃⲁⲗ corrected to ⲛⲃⲁⲗ before commit; the remaining flags are merged glyph columns (ⲙⲙ, ⲧⲧ, ⲙⲛ). Decisions §4 (2026-12-24, second run).
   Residual risks: the interline bars 210.31, 211.13, 212.7 (which line they belong to), the pale tick 214.5, the pale middot 211.2, the dash 213.27 as a sign
   rather than a blemish, and the content attribution of the block-numbered footnote of 212.
+- **2026-12-24** — Third routine run: read 215–219 on `reading/2026-12-24` (kephalaion 86 → 87 → 88, 163 lines), none skipped. All five validate "ok".
+  Tool changes: quire signatures at the upper right and without a frame (`64a6cfa`, corrected for 217 in `dd58af7`), optional running title (`1199904`);
+  vocabulary ids `quire-end` and `header-missing`, variants for `quire-start` and `papyrus-hole`; all 210 TEI pages re-validated "ok" after each change.
+  Kephalaion 86 ends at 216.30 and 87 at 218.32 with :—; 87 opens 216.31, 88 at 219.1. Dotted ϣ: 215.7, 215.10, 215.15 (all at a line start); none on 216–219.
+  Reconcile flags explained by margin-numeral feet, dots at line-centre height, a ϩ dot joined to its tail (216.4) and the colon of :— (line notes).
+  Caught before commit: 218.2 ⲙⲡⲃ̄ⲣⲉ (drafted with ⲣⲣ, §3.54), 219.34 (missing line, §3.65), 217.4 a speck first taken for a middot, 219 header (first drafted
+  without the tool support). Decisions §4 (2026-12-24, third run). Residual risks: the 219.24 broken ⲛ, the pale middot 217.32, the placement of ⟨ⲉⲛ⟩ in 216.17,
+  join bars at exactly 50 % (215.6/7/19, 217.13, 219.15), and whether 216's bare ⲑ is a signature rather than a stray numeral (the footnote says so).
 ---
 
 ## 7. Signs and patterns to study
 
-Through 214 (2026-12-24): `signs.py` reports 15 apostrophes, 24 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings,
-3 high points, 1 loop mark, 25 middots and 4 points. No new occurrences in 182, 184–187, 189, 192–207, 209, 210, 212 or 214; one block on 208.25,
+Through 219 (2026-12-24): `signs.py` reports 15 apostrophes, 25 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings,
+3 high points, 1 loop mark, 27 middots and 4 points. On 215–219: a block at a line start (219.8), middots 217.32 and 219.21 (the first at a line
+start), and :— at the ends of kephalaia 86 (216.30) and 87 (218.32). No new occurrences in 182, 184–187, 189, 192–207, 209, 210, 212 or 214; one block on 208.25,
 a middot (211.2) and an apostrophe (211.19) on 211, the end mark `:—` (213.20) and the first dash (213.27) on 213.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
@@ -1755,6 +1801,9 @@ Additions to the occurrence lists above since 2026-12-10:
 | middot | 211.2 | Pale point (grey 156) alone in the word space after ⲁⲗⲗⲁ before ⲉϥⲥⲱⲩϩ, mid-sentence in kephalaion 85. |
 | apostrophe | 211.19 | After ⲣⲉ (end of ⲁⲧⲙⲣ̄ⲣⲉ over the line end) before ⲉⲡⲉⲓⲇⲏ — the second after a word-final vowel (115.11). |
 | dicolon-dash | 213.20 | After ⲛⲧⲟⲟⲧⲕ and a word space at the end of kephalaion 85. |
+| block | 219.8 | Starts the line at x583 before ⲛϩⲛⲥⲉϫⲉ, inside a sentence of kephalaion 88; dark frame (grey 66–100), pale centre (225), 10 × 14 px. |
+| middot | 217.32, 219.21 | 217.32 a pale point (grey 153) after ⲙⲙⲁⲥ before ϭⲓⲣⲁⲩ ϭⲓⲣⲉ; 219.21 a large round point (grey 34) at the line start before ⲉⲧⲕⲛⲉⲩ, the first middot opening a line. |
+| dicolon-dash | 216.30, 218.32 | Both after a word space at the end of kephalaia 86 (ⲙ̄ⲯⲩⲭⲁⲩⲉ) and 87 (ⲙ̄ⲡⲟⲩⲁⲓ̈ⲛⲉ); the eighth and ninth :— at a kephalaion end. |
 | dash | 213.27 | New type: a short horizontal stroke at mid-height, free before the opening bracket of [ⲡ]ⲁϫⲁⲓⲥ ("my lord"), at the start of the disciple's address in the first line after the ekthesis opening of kephalaion 86; one occurrence. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |

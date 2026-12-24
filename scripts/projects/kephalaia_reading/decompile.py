@@ -98,8 +98,12 @@ def decompile(path: Path) -> str:
     rows.append(f"continues {cont.attrs['n']}")
     rows.append(f"pagenum {zone['z-pagenum']} | " + markup([a for a in atoms if a.role == "page-number"]))
     if "z-quire" in zone:
-        rows.append(f"quire {zone['z-quire']} | " + markup([a for a in atoms if a.role == "quire-number"]))
-    rows.append(f"header {zone['z-header']} | " + markup([a for a in atoms if a.role == "running-head"]))
+        qz = next(z for z in root.iter(f"{{{TEI}}}zone") if z.get(f"{{{XML}}}id") == "z-quire")
+        sig = root.find(f".//{{{TEI}}}fw[@type='signature']")
+        qf = (" right" if int(qz.get("ulx")) >= 1000 else "") + ("" if sig.get("rend") == "framed" else " plain")
+        rows.append(f"quire {zone['z-quire']}{qf} | " + markup([a for a in atoms if a.role == "quire-number"]))
+    if "z-header" in zone:
+        rows.append(f"header {zone['z-header']} | " + markup([a for a in atoms if a.role == "running-head"]))
     flags_next = []
     lines: dict[int, list] = {}
     order, lbs, margins = [], {}, []
