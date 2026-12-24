@@ -62,15 +62,15 @@ def check(path: Path, drafts: Path | None) -> list[str]:
     signatures = root.findall(f".//{{{TEI}}}fw[@type='signature']")
     if signatures or "z-quire" in zones:
         if (len(signatures) != 1 or signatures[0].get("facs") != "#z-quire"
-                or signatures[0].get("rend") != "framed" or not any(a.num for a in quire)):
-            errs.append("expected one framed quire numeral linked to z-quire")
+                or signatures[0].get("rend") not in ("framed", None) or not any(a.num for a in quire)):
+            errs.append("expected one quire numeral (framed or plain) linked to z-quire")
     if quire:
         locations.add("quire")
     for app in apps:
         if app.get("loc") not in locations:
             errs.append(f"apparatus loc {app.get('loc')} is not present on the page")
-        if app.get("ana") == "#app.quire-start" and app.get("loc") != "quire":
-            errs.append("quire-start must refer to the quire signature")
+        if app.get("ana") in ("#app.quire-start", "#app.quire-end") and app.get("loc") != "quire":
+            errs.append("quire-start/quire-end must refer to the quire signature")
         if (app.get("loc") == "top") != (app.get("ana") == "#app.top-margin-line"):
             errs.append("top-margin-line must be used only and always for the upper margin")
     if drafts:
