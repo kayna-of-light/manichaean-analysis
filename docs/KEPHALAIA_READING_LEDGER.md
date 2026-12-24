@@ -224,8 +224,13 @@ re-checked).
 | 207 | 84 | 33 | read | 4724ad7 | "Das zweite ⲧ in ⲧⲛⲧⲁⲛⲧ über der Zeile" l. 13 → ⲧⲛ̄\ⲧ/ⲁⲛⲧ; pale tick over ⲡ l. 6 → oblique; enlarged Ⲛ̄ after "leer" l. 31; dotted ϣ l. 1 |
 | 208 | 84 → 85 | 33 | read | 3e0680c | kephalaion 84 ends l. 10 ("leer"); 85 opens l. 11 (ⲡ̄ⲉ̄), title ll. 12–14 (margin numerals between rows 12/13 → l. 12), half-tone ϫ l. 13, 13 dots at 19 px pitch; Ⲡⲁⲗ[ⲓⲛ] ekthesis l. 15; block ▪ at the line start l. 25; hairline under ⲁ l. 18 not encoded; no dotted ϣ |
 | 209 | 85 | 31 | read | 2aebf04 | \ⲧ/ l. 1, \ϩ/ l. 15 (footnotes); [.] left of the column → ekthesis l. 25; ϩ̣̀ dot joined to the tail l. 31; tick over ⲡ l. 28; blank lower page with scan specks; no dotted ϣ |
+| 210 | 85 | 32 | read | 7559d8e | ⲯ ll. 2, 24 against ϯ on the same lines; "Lies ⲉⲧϩⲱⲙ" removes ϥ l. 17 (text as printed); "leer" then enlarged Ⲉ in ekthesis ll. 19–20; high bar over ⲥⲏ[ⲣ] in the interline l. 31; dotted ϣ l. 23 |
+| 211 | 85 | 32 | read | 8d1625d | running-title diples in traces only (new decision); pale middot l. 2; apostrophe after ⲣⲉ l. 19; interline bar over ⲏ l. 13; many illegible-dot runs ll. 14–31; ⲙ̅ⲛ̅ⲛ̄ two bars l. 30; no dotted ϣ |
+| 212 | 85 | 33 | read | 1bab6da | footnote numbered by a grey block "▪ ⲕⲁϩⲕϩ zu lesen!" → ⟨ϩ⟩ l. 3 by content; "Lies ⲉⲩⲟⲩⲱⲙ" → ⟨ⲙ⟩ l. 19; 21 illegible dots l. 4; bar over ⲧⲗ at the line start l. 7; abraded + 78 px blank l. 29; no dotted ϣ |
+| 213 | 85 → 86 | 31 | read | a366260 | kephalaion 85 ends with :— l. 20; 86 opens l. 21 (ⲡ̄ⲋ̄), title ll. 22–25 with margin numerals between 23/24 → l. 23; ekthesis [Ⲡⲁ]ⲗⲓⲛ l. 26; new sign dash ‐ before [ⲡ]ⲁϫⲁⲓⲥ l. 27; no dotted ϣ |
+| 214 | 86 | 32 | read | 2555332 | "Lies ⲡⲫⲑⲟⲛⲟⲥ" → ⟨ⲡ⟩ l. 4; ⲯ ll. 1, 24; pale tick ϫ̀ l. 5 (grey 103); dotted ϣ l. 3 (found from reconcile); ⲓ̣̈ dot joined l. 29; Ⲧⲟⲧⲉ in ekthesis l. 31; dotted enlarged Ⲉ̣ after "leer" l. 32 |
 
-Next unread page: **210**.
+Next unread page: **215**.
 
 ---
 
@@ -480,6 +485,11 @@ Strict method:
    detected dot at x918 under ⲟ with ⲡ. Decided: on a count mismatch, check dots at 8× and assign
    them by letter columns before accepting contact-sheet labels; here the points are under ⲛ
    (x603), ⲡ (x901) and ⲟ (x918).
+64. **A dotted ϣ and an invented letter caught only by the checks (2026-12-24, 214.3, 214.11).** The lower-zone sheet at 2.4× did not show the small round
+   dot in the lower bowl of the first ϣ of ⲉ̣ϣ̣ⲁⲓ̈ϣⲧⲁⲣⲧⲣ (x554–557, rows 404–406); a reconcile flag at x554 and an 8× zoom beside the undotted ϣ of the same
+   word on l. 15 found it (§3.25). On 214.11 ⲛⲃⲁⲗ was drafted ⲛⲛⲃⲁⲗ after ϫⲛ̄; the word check (four ink columns) caught it before the commit (§3.52).
+   Decided: no change of method — every reconcile flag that falls inside a ϣ is zoomed at 8× before it is written off as a tail or a foot, and the word check
+   runs before the first compile on every page, as §3.47/§3.49 require.
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1089,6 +1099,25 @@ Strict method:
     209.28 ⲡ) → oblique stroke (82.12); pale points darker than 120 not reached (205.25 166, 207.5 150, 209.20/21 147, 209.28 136) → not encoded (§3.43);
     ⲧⲉⲩⲟ printed with ⲉⲩⲟ (205.17, 206.23) kept as printed (147.31); a dot joined to the tail of ϩ (209.31; 104.10); margin numerals between two title rows →
     upper row (208.12; 30.14); dot runs at 19 px pitch counted as printed (208.13; 63.8); a block at a line start, dark left and pale right (208.25; 118.23).
+- Decided 2026-12-24 (pages 210–214, `reading/2026-12-24`, second run):
+  - A running title whose diples are printed only as faint traces in their usual places (211 header: point x824–826, broken strokes x1023–1037, darkest grey
+    107–163) → the full ornament `> · … · <` as on every page, the greys and positions in a `layout` note; the ornament is read, not restored.
+  - A short horizontal stroke at mid-height (x-height centre), standing free before a word or an opening bracket (213.27: x538–546, rows 1399–1400, about
+    9 × 2 px, darkest grey 71, 3 px before [ⲡ]ⲁϫⲁⲓⲥ) → new sign type `dash` (`‐`, U+2010) in `model.SIGNS`, `decompile.SIGNS`, the skill table and §7 (`3fa2d37`).
+    It is not the hyphen-minus `-` of the draft, which marks a stroke on the letter before it.
+  - A footnote whose line number is printed as a grey block ("▪ ⲕⲁϩⲕϩ zu lesen!", 212) is assigned by content to the one line whose word it fits (212.3
+    ⲛⲥⲕⲁϩⲕ̀), without `printed=N` (199.16). "x zu lesen!" with an exclamation mark is a correction like "x zu lesen" (187.26): only the missing letter is
+    supplied, `⟨ϩ⟩`, the printed oblique stays.
+  - A short tick standing clear above a letter with the shape of a stroke, darkest grey between 94 and 120 (214.5 ϫ̀: x985–989, rows 466–467, area 7, grey 103) →
+    oblique stroke (82.12, 196.22); a round point that pale is not encoded (§3.43). The greyness goes in the note as a residual risk.
+  - A thick bar 11–16 rows above the first letters of a line, below the baseline of the line above (210.31 ⲥ̄ⲏ̄[ⲣ̄], 211.13 ⲏ̄, 212.7 ⲧ̄ⲗ̄[ϭⲟ]) → a stroke on the
+    lower line by the ≥ 50 % rule, the other reading in the note (§3.45, 105.6).
+  - Applied, not new: "Lies x" removing a printed letter (210.17 ⲉⲧϥϩⲱⲙ → ⲉⲧϩⲱⲙ) → text as printed (73.29); "Lies x" adding a letter (212.19 ⟨ⲙ⟩, 214.4 ⟨ⲡ⟩ⲫⲑⲟⲛⲟⲥ;
+    51.26, 180.16); "abgerieben" then a 78 px blank (212.29; 199.12); a pale point alone in a word space at mid-height → middot (211.2, grey 156; 125.9); an
+    apostrophe after a word-final vowel (211.19 ⲣⲉʼ; 115.11); the end mark :— after a word space at a kephalaion end (213.20; 183.9); margin numerals between two
+    title rows → upper row (213.23; 30.14); "leer" followed by an ordinary letter (212.22, 212.31, 214.27; 141.14) or by an enlarged one (211.3, 213.12,
+    214.19, 214.32); a dot under an enlarged letter (214.32 Ⲉ̣; 55.19); a dot joined to the foot of ⲓ (213.29, 214.29; 171.28); two bars over ⲙⲛⲛ
+    (211.30, 212.7; 54.20); ⲯ against ϯ at 8× (210.2/24, 211.24, 212.22/25, 214.1/24).
 ---
 
 ## 5. Environment notes
@@ -1194,6 +1223,11 @@ Strict method:
   `pillow` present). Images 205–209 found on Drive only in the subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`), not directly in
   `1OIO3H2-nzmgHsSnNAEXyrDRmsL7BaEwi`; downloaded to tool-results files and copied to `data/kephalaia/scans/` (1553×2258). No restart. Scratch helper (not in the
   repository): 4× three-strip sheets with page-x ticks, per-line glyph columns / low blobs / bar coverage on the densest row, ASCII pixel maps, 8× crop grids.
+- 2026-12-24 (pp. 210–214, `reading/2026-12-24`, second run): Linux container; `python` 3.13; `scipy` and `playwright==1.63.0` installed with pip again. Images
+  210–214 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to `data/kephalaia/scans/` (1553×2258).
+  A usage-limit pause interrupted p. 213 after l. 8; the draft and images survived and work went on from the draft. Scratch helpers (not in the repository): 4×
+  three-strip sheets with page-x ticks, glyph columns / low blobs / bar coverage on the densest row, ⲃ row profiles, ASCII pixel maps, lower-zone sheets, a
+  word-against-ink-columns check.
 ---
 
 ## 6. Session log
@@ -1674,12 +1708,20 @@ Strict method:
   enlarged-letter legs. Dotted ϣ after the 8× sheets: 206.25, 207.1; none on 205, 208, 209. Kephalaion 84 ends 208.10 ("leer", no end sign); 85 opens 208.11.
   One more block (208.25); its note corrected after commit (`3e0680c`, note only). Decisions §4 (2026-12-24). Residual risks: single-letter obliques read from small ticks (205.2, 207.6, 209.28), the half-tone ϫ
   (208.13), the hairline under 208.18, and which ⲓ of 205.13 the footnote means.
+- **2026-12-24** — Second routine run: read 210–214 on `reading/2026-12-24` (kephalaion 85 → 86, 160 lines), none skipped. All five validate "ok". Tool change:
+  new sign type `dash` (`3fa2d37`: `model.py`, `decompile.py`, skill table); all 205 TEI pages re-validated "ok" afterwards. No vocabulary change. Kephalaion 85
+  ends at 213.20 with `:—`; 86 opens 213.21 (four-line title). Dotted ϣ: 210.23, 214.3 (the latter found from a reconcile flag, §3.64); none on 211–213.
+  Reconcile flags explained by margin-numeral feet, letter feet, dots at line-centre height or above/below the window, and joined dots (line notes). Word check:
+  214.11 ⲛⲛⲃⲁⲗ corrected to ⲛⲃⲁⲗ before commit; the remaining flags are merged glyph columns (ⲙⲙ, ⲧⲧ, ⲙⲛ). Decisions §4 (2026-12-24, second run).
+  Residual risks: the interline bars 210.31, 211.13, 212.7 (which line they belong to), the pale tick 214.5, the pale middot 211.2, the dash 213.27 as a sign
+  rather than a blemish, and the content attribution of the block-numbered footnote of 212.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 209 (2026-12-24): `signs.py` reports 14 apostrophes, 24 blocks, 4 colons, 1 comma, 1 cross, 5 hatchings,
-3 high points, 1 loop mark, 24 middots and 4 points. No new occurrences in 182, 184–187, 189, 192–207 or 209; one block on 208.25.
+Through 214 (2026-12-24): `signs.py` reports 15 apostrophes, 24 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings,
+3 high points, 1 loop mark, 25 middots and 4 points. No new occurrences in 182, 184–187, 189, 192–207, 209, 210, 212 or 214; one block on 208.25,
+a middot (211.2) and an apostrophe (211.19) on 211, the end mark `:—` (213.20) and the first dash (213.27) on 213.
 
 Marks the reading encodes but does not yet understand. The aim is to collect occurrences until a pattern shows; do not
 guess a meaning before then. `python signs.py` lists every occurrence (page.line, neighbouring words, line end, end of
@@ -1710,6 +1752,10 @@ Additions to the occurrence lists above since 2026-12-10:
 | block | 190.30 | One dot x573 then block x599 before ⲥⲉⲥⲱϫⲉ. Same shading and pitch as 188.9. |
 | block | 191.13 | Starts the line at x568 before ⲁϥ[ⲧⲁⲩ]; darker at the upper left. |
 | block | 208.25 | Starts the line at x529 before ⲉⲧⲃⲉ, after ⲟⲩⲙ̄ⲛ̄ⲧ[ⲛⲁ] ending l. 24; dark left, pale right, inside a sentence of kephalaion 85. |
+| middot | 211.2 | Pale point (grey 156) alone in the word space after ⲁⲗⲗⲁ before ⲉϥⲥⲱⲩϩ, mid-sentence in kephalaion 85. |
+| apostrophe | 211.19 | After ⲣⲉ (end of ⲁⲧⲙⲣ̄ⲣⲉ over the line end) before ⲉⲡⲉⲓⲇⲏ — the second after a word-final vowel (115.11). |
+| dicolon-dash | 213.20 | After ⲛⲧⲟⲟⲧⲕ and a word space at the end of kephalaion 85. |
+| dash | 213.27 | New type: a short horizontal stroke at mid-height, free before the opening bracket of [ⲡ]ⲁϫⲁⲓⲥ ("my lord"), at the start of the disciple's address in the first line after the ekthesis opening of kephalaion 86; one occurrence. |
 | apostrophe | 166.4, 169.27 | 166.4 follows word-final ⲧ before ⲁⲛⲁⲕⲧⲓⲛ; 169.27 follows ⲧ in ⲙⲉⲥⲧ before ⲁⲡⲓ. |
 | dicolon-dash | 151.4, 152.20, 155.5, 169.22 | All four stand at kephalaion ends, after the last word. |
 | dicolon-dash | 191.8 | Immediately after the final word of kephalaion 78, followed by a printed blank. |
