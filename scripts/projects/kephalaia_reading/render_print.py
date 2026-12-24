@@ -52,6 +52,8 @@ def page_html(path: Path) -> str:
         rows.append(f'<div class="row" style="top:{top:.2f}mm;{pos}">'
                     f'<span class="{cls}">{html.escape(q["leiden"])}</span></div>')
     for role, zid, cls in (("page-number", "z-pagenum", "pno"), ("running-head", "z-header", "run")):
+        if zid not in zones:
+            continue
         part = leiden([a for a in atoms if a.role == role], html=True)
         inner = f'<span class="frame">{part}</span>' if role == "page-number" else part
         rows.append(f'<div class="row {cls}" style="top:{ymm(centre(zones[zid])):.2f}mm">{inner}</div>')

@@ -65,7 +65,7 @@ def page_html(lay: dict) -> str:
              if q else "")
     rows = [f'<div class="row side" style="top:{ypx(215):.0f}px;padding-left:34px">{quire}page number '
             f'<span class="frame">{esc(lay["page_number"]["leiden"])}</span> &nbsp;·&nbsp; running title '
-            f'{esc(lay["running_head"]["leiden"])}</div>']
+            f'{esc(lay["running_head"]["leiden"]) or "none printed"}</div>']
     margins = {}
     for m in lay["margin_numbers"]:
         margins.setdefault(m["line"], []).append(f'{m["side"]} {esc(m["leiden"])}')
