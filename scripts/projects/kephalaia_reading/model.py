@@ -83,7 +83,8 @@ SIGNS = {">": "diple", "<": "diple-reversed", "·": "middot",
          "˙": "high-point",  # a small round point at the top of the x-height, right after a letter (58.29)
          "∾": "loop-mark",   # two ascending loops joined at the foot under a bar, after the last word (62.27)
          "▨": "hatching",    # a run of printed oblique hatch strokes inside a word, where the papyrus is damaged (157.7)
-         "‚": "comma"}       # a short oblique stroke on the baseline rising to the right, after a word or bracket (180.31)
+         "‚": "comma",       # a short oblique stroke on the baseline rising to the right, after a word or bracket (180.31)
+         "‐": "dash"}        # a short horizontal stroke at mid-height, standing free before a word or bracket (213.27)
 
 
 def is_coptic(ch: str) -> bool:
