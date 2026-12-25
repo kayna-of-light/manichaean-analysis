@@ -239,8 +239,13 @@ re-checked).
 | 222 | 89 | 32 | read | af819ee | running title without its left diple (215); "Vor ⲛϩⲏⲧⲥ zu ergänzen ⲙⲙⲁⲩ?" l. 7 (`conjecture`, vocabulary variant `40196cb`); ⟨ⲛ⟩ⲙ̄ⲯⲩⲭⲁⲩⲉ l. 30; bar over ⲃ l. 28; dotted ϣ l. 12 |
 | 223 | 89 → 90 | 32 | read | 0d285c2 | kephalaion 89 ends l. 16 ("leer"); 90 opens l. 17 (ϥ̄), three-line title ll. 18–20 (margin numerals level with the middle row → l. 19); «ⲛ̣» l. 10 ("wohl fehlerhaft") and {[ϣ]ⲁϥ} {ⲧⲱⲃⲉ ⲛⲉⲩ ⲛⲧⲙⲛⲧⲛⲁϥⲣⲉ} ll. 11–12 ("zum zweiten Mal wohl Dittographie", vocabulary `a23f7b8`); ⟨ⲙ⟩ⲙⲁⲓ̈ⲧ l. 20; apostrophe l. 23; eta with a broken leg l. 21; no dotted ϣ |
 | 224 | 90 | 33 | read | 1886945 | ⟨ⲧ⟩ⲡⲗⲁⲛⲏ + "ⲁ in ϫⲓⲟⲩⲁ nachgetragen" l. 6; "Lies ⲧϥ̄ϩⲁⲏ" l. 11 (text as printed); ⲟⲩⲙⲛⲧⲥ⟨ⲱ⟩ⲣⲙⲉ l. 23 (footnote turned over, §3.66); oblique tick on ⲉ (ⲉ̀ⲓⲧⲉ) l. 9, the first on epsilon; ⲙⲁⲭϩ̀ as printed l. 20; ⲝ̀ l. 33; no dotted ϣ |
+| 225 | 90 | 31 | read | c04b9ca | \ϥⲉ/ in ⲛ\ϥⲉ/ⲉⲩ l. 8, \ⲧ/ in ⲛⲥⲁⲡ\ⲧ/ⲥ̀ l. 27 (footnotes); "Lies ⲛ̄ⲥⲉ statt ⲛⲥ̀" → ⲛⲥ̀⟨ⲉ⟩ⲉⲓ l. 29; high point inside a lacuna l. 30 (new decision); "leer" + enlarged Ⲧ l. 14; ⲯ l. 14; dotted ϣ l. 26 |
+| 226 | 90 | 30 | read | 6af2138 | "Lies ⲙⲏⲣ" → ⲉ[ⲩⲙ]⟨ⲏ⟩ⲣ̄ l. 16; ⲛϩⲃⲏⲟⲩⲉ as printed ll. 14, 26; two bars over ⲛ̄ⲛ̄ϣⲏⲛ l. 17; Ϣⲱⲡⲉ in ekthesis l. 7, Ⲉⲣⲉ l. 28; no dotted ϣ |
+| 227 | 90 | 29 | read | 2841abe | no footnotes; half-tone square Ε at the line end ll. 9, 11; dot under an enlarged Ⲟ l. 19; [Ⲉⲓⲥⲧⲉ] in ekthesis l. 27; ⲛ̄ⲥⲉⲱ̣ⲥ̣ⲕ̣ l. 12 (first drafted with ϣ, word check); no dotted ϣ |
+| 228 | 90 → 91 | 31 | read | 2049e1b | kephalaion 90 ends l. 4 ("leer"); 91 opens l. 5 (ϥ̅ⲁ̅), title ll. 6–7 (margin numerals → l. 6), Ⲡⲁⲗⲓⲛ ⲁⲛ l. 8; pale middot l. 4; ϩⲁⲡⲥ̀ l. 28 (first drafted with ⲧ, word check); dotted ϣ ll. 3, 31; no footnotes |
+| 229 | 91 | 31 | read | 2e433b0 | "ⲉⲧ zu streichen" l. 7 (text as printed); interline bar over ⲥⲏⲣ at the line end l. 10; ⲙ̅ⲛ̅ⲛ̄ two bars l. 2; ⲙⲙⲏ l. 22 (first drafted ⲙⲏⲏ, word check); bar over ⲃ l. 21; no dotted ϣ |
 
-Next unread page: **225**.
+Next unread page: **230**.
 
 ---
 
@@ -509,6 +514,10 @@ Strict method:
    turned-over start of the second footnote line, so "23 Lies ⲙⲛⲧⲥⲱⲣⲙⲉ" was first read "Lies ⲧⲥⲱⲣⲙⲉ"; the print preview's footnote block showed the whole word.
    Decided: the footnote block is cropped over the full width of the page (x 380–1420) on every footnote line, and every `app` reading is compared once more with
    the footnote block of the preview before the review image (extends §3.44).
+67. **Three letters misread on clear 4× strips, caught by the word check (2026-12-25, 227.12, 228.28, 229.22).** ⲛ̄ⲥⲉⲱⲥⲕ was drafted ⲛ̄ⲥⲉϣⲱⲥⲕ, ϩⲁⲡⲥ̀ as ϩⲁⲡⲧⲥ̀ and the line-end
+   ⲙⲙⲏ as ⲙⲏⲏ; each word had one letter more or a different letter than its glyph columns, and a 6× zoom settled it before the commit. Decided: no change of method —
+   the word check of §3.47/§3.49 runs before the first compile on every page, and on a page whose text column starts left of x505 (229: x485) the first word of
+   every line is counted by hand, because the check's window cuts its first letter.
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1177,6 +1186,18 @@ Strict method:
     224.23), transposing or replacing → text as printed (220.28, 224.11); "x zu streichen" (221.15; 135.19); "x über der Zeile" for the only x of the line (221.22;
     48.20); diples in traces → full ornament (220; 211), a missing left diple → as printed (222; 215); :— written without a space at a kephalaion end (221.17; 120.20);
     a bar over ⲃ set off from its top (222.28; §3.50); join bars measured on the densest row, exactly 50 % → both (220.14, 221.9, 222.13, 222.23, 223.11, 224.23).
+- Decided 2026-12-25 (pages 225–229, `reading/2026-12-25`):
+  - A small round point standing wholly above the x-height inside a lacuna, between the first and second lost dots (225.30: x559–561, rows 1510–1512, 3 × 3 px,
+    darkest grey 91) → the high point `˙` where it stands inside the restoration, `[.˙......]` (76.9 for a sign in a lacuna, 144.28 for the shape); residual risk a speck.
+  - A small point above a letter inside a word (225.3: over the upsilon of ⲡⲛⲉⲩ, 4 px, darkest grey 74) is not a sign: `print` note only (189.19).
+  - A thick bar in the interline over an abbreviated nomen sacrum at the line end (229.10 [ⲡ]ⲥ̄ⲏ̄ⲣ̄, 12 rows under l. 9, 11 rows above l. 10) → a stroke on the lower
+    line's letters by the ≥ 50 % rule (§3.45, 210.31); the restored ⲡ outside its extent stays bare.
+  - Applied, not new: "x in y über der Zeile" and "In y ist x über der Zeile nachgetragen" → `\x/` (225.8 ϥⲉ, 225.27 ⲧ; 48.20, 90.3); "Lies x statt y" adding a letter →
+    ⟨⟩ with the printed oblique and the bar-less nu kept (225.29 ⲛⲥ̀⟨ⲉ⟩ⲉⲓ; 187.1, 181.29); "Lies ⲙⲏⲣ" → ⟨ⲏ⟩ keeping the printed bar (226.16); "x zu streichen" (229.7; 135.19);
+    spellings kept as printed (226.14/26 ⲛϩⲃⲏⲟⲩⲉ; 147.31); half-tone square Ε read as ⲉ (227.9, 227.11, 228.27; 134.8); a dot under an enlarged initial below the window
+    (227.19; 159.28); a dot of ⲣ in the bowl right of its descender (225.14) or at the foot right of it (229.8; §3.18); a pale middot before a word (228.4, grey 159; 217.32);
+    margin numerals between two title rows → the upper row (228.6; 30.14); two bars over ⲙⲛⲛ / ⲛⲛ (226.17, 229.2; 54.20); join bars at exactly 50 % → both (225.29,
+    225.31, 226.11, 226.24, 229.7, 229.24; 65.29); a bar over ⲃ set off by a sparse row (229.21; §3.50); a dotted ⲓ̈ with the dot set off by a blank row (229.26).
 ---
 
 ## 5. Environment notes
@@ -1295,6 +1316,10 @@ Strict method:
   220–224 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to `data/kephalaia/scans/` (1553×2258). The
   worker restarted once (during p. 222, after l. 6); the drafts, images and packages survived and work went on from the draft. Scratch helper (not in the repository):
   4× three-strip sheets with page-x ticks, glyph columns / low blobs / bar rows, ASCII pixel maps, 6–8× tiles, crop grids, lower-zone sheets.
+- 2026-12-25 (pp. 225–229, `reading/2026-12-25`): Linux container; `python` 3.13; `scipy` and `playwright==1.63.0` installed with pip (`lxml`, `numpy`, `pillow`
+  present). Images 225–229 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to `data/kephalaia/scans/`
+  (1553×2258). No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs / bar coverage, ASCII pixel maps,
+  6–10× tiles, lower-zone sheets, a word-against-ink-columns check.
 ---
 
 ## 6. Session log
@@ -1798,12 +1823,19 @@ Strict method:
   commit: 224.23 footnote reading cut by the crop (preview, §3.66). Decisions §4 (2026-12-24, fourth run). Residual risks: the half-tone Ε of 221.14 (could be a block),
   the broken eta of 223.21, the tick on ⲉ of 224.9, which tau of 220.2 is meant (counted as the third), the attribution of the 223.10 sic to the single dotted ⲛ̣, and the
   join bars at exactly 50 %.
+- **2026-12-25** — Routine run: read 225–229 on `reading/2026-12-25` (kephalaion 90 → 91, 152 lines), none skipped. All five validate "ok". No tool, skill or
+  vocabulary change. Kephalaion 90 ends at 228.4 ("leer", no end sign); 91 opens 228.5 (two-line title, margin numerals → 228.6, Ⲡⲁⲗⲓⲛ ⲁⲛ 228.8). Dotted ϣ: 225.26,
+  228.3, 228.31; none on 226, 227, 229. Reconcile flags explained by letter feet and tails (226.13, 226.18), dots at line-centre height (228.12, 229.15), dots of area 5
+  (228.31), a dot below the window (227.19), joined dots (227.20, 229.8) and a margin-numeral foot (227.22) (line notes). Caught before commit by the word check (§3.67):
+  227.12 ⲛ̄ⲥⲉⲱ̣ⲥ̣ⲕ̣, 228.28 ϩⲁⲡⲥ̀, 229.22 ⲙⲙⲏ. Decisions §4 (2026-12-25). Residual risks: the high point inside the lacuna of 225.30 (could be a speck), the half-tone square
+  Ε at 227.9/11 and 228.27 (could be blocks), the dot under the enlarged Ⲟ of 227.19, the oblique on kappa 227.27, the interline bar of 229.10 (which line it belongs to),
+  the pale middot 228.4, and join bars at exactly 50 %.
 ---
 
 ## 7. Signs and patterns to study
 
-Through 224 (2026-12-24): `signs.py` reports 16 apostrophes (223.23 new), 25 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings,
-3 high points, 1 loop mark, 27 middots and 4 points. On 215–219: a block at a line start (219.8), middots 217.32 and 219.21 (the first at a line
+Through 229 (2026-12-25): `signs.py` reports 16 apostrophes, 25 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings,
+4 high points (225.30 new), 1 loop mark, 28 middots (228.4 new) and 4 points. Through 224: 3 high points and 27 middots. On 215–219: a block at a line start (219.8), middots 217.32 and 219.21 (the first at a line
 start), and :— at the ends of kephalaia 86 (216.30) and 87 (218.32). No new occurrences in 182, 184–187, 189, 192–207, 209, 210, 212 or 214; one block on 208.25,
 a middot (211.2) and an apostrophe (211.19) on 211, the end mark `:—` (213.20) and the first dash (213.27) on 213.
 
@@ -1848,6 +1880,8 @@ Additions to the occurrence lists above since 2026-12-10:
 | dicolon-dash | 191.8 | Immediately after the final word of kephalaion 78, followed by a printed blank. |
 | apostrophe | 223.23 | After the final ⲧ of ⲉⲕⲁⲧⲟⲩⲛⲟⲩⲓ̈ⲉⲧ (over the line end, at the line start) before ⲁⲃⲁⲗ — the fifth after a word-final ⲧ before ⲁ (90.4, 103.4, 118.2, 127.17). |
 | dicolon-dash | 221.17 | After ⲛⲉⲩⲉⲣⲏⲩ, written without a space, at the end of kephalaion 88. |
+| high-point | 225.30 | Inside a lacuna, between the first and second lost dots before ]ⲉ̣ⲕⲥⲁⲩⲛⲉ; small (3 × 3 px), wholly above the x-height — the first sign inside a lacuna since 76.9 and 17.13. |
+| middot | 228.4 | Pale point (grey 159) before ⲉⲧⲁⲛⲓⲧ after [ϩⲃⲏ]ⲩ̣ⲉ, in the last line of kephalaion 90, which then ends in "leer" with no end sign. |
 | apostrophe | 179.1 | 179.1 at the start of the line before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ — the first apostrophe before, not after, a letter; small and raised. |
 | comma | 180.31 | New type: a low oblique stroke on the baseline rising to the right, right after the closing bracket of [ⲟⲩⲁⲃⲉ] and before the dittography ϣⲟⲟⲡ ϩⲛ — it marks the point where the repeated words begin; one occurrence. |
 | hatching | 157.7, 157.8, 158.5, 158.6, 158.8 | Printed cross-hatching inside words, encoded to preserve the damaged-page texture; not a punctuation sign. |
