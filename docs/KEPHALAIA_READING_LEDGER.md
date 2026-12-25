@@ -244,8 +244,13 @@ re-checked).
 | 227 | 90 | 29 | read | 2841abe | no footnotes; half-tone square Ε at the line end ll. 9, 11; dot under an enlarged Ⲟ l. 19; [Ⲉⲓⲥⲧⲉ] in ekthesis l. 27; ⲛ̄ⲥⲉⲱ̣ⲥ̣ⲕ̣ l. 12 (first drafted with ϣ, word check); no dotted ϣ |
 | 228 | 90 → 91 | 31 | read | 2049e1b | kephalaion 90 ends l. 4 ("leer"); 91 opens l. 5 (ϥ̅ⲁ̅), title ll. 6–7 (margin numerals → l. 6), Ⲡⲁⲗⲓⲛ ⲁⲛ l. 8; pale middot l. 4; ϩⲁⲡⲥ̀ l. 28 (first drafted with ⲧ, word check); dotted ϣ ll. 3, 31; no footnotes |
 | 229 | 91 | 31 | read | 2e433b0 | "ⲉⲧ zu streichen" l. 7 (text as printed); interline bar over ⲥⲏⲣ at the line end l. 10; ⲙ̅ⲛ̅ⲛ̄ two bars l. 2; ⲙⲙⲏ l. 22 (first drafted ⲙⲏⲏ, word check); bar over ⲃ l. 21; no dotted ϣ |
+| 230 | 91 | 30 | read | f186b9a | "ⲛⲓⲕⲁⲧⲏⲭⲟⲩⲙⲉⲛⲟⲥ einmal zu streichen" l. 10 (word printed twice over the line end; text as printed, vocabulary variant `0d1d917`); "Lies ⲙⲛ ⲛϩⲁⲉⲩⲉ" → ⟨ⲛ⟩ l. 30; ⲯ in ⲙⲯⲩⲭⲁⲩⲉ l. 18; oblique on lambda ⲡⲉϥⲧⲗ̀ϭⲟ l. 25; Ⲉⲓ[ⲥ], Ⲉⲧⲃⲉ in ekthesis ll. 6, 26; dotted ϣ l. 5 |
+| 231 | 91 | 30 | read | 551e90e | footnote "▪ in ⲡⲛ̄ϫⲁⲉⲓⲥ über der Zeile" l. 12 (138.30); "Lies ⲕⲧⲉⲟⲩⲟ ⲁⲣⲁⲛ" → ⟨ⲟ⟩ l. 13; "Lies ⲛⲛⲉⲓⲇⲱⲗⲟⲛ" → ⟨ⲛⲛ⟩ l. 18; ⲁⲛⲕⲁⲧⲏⲭⲟⲩⲙⲉⲙⲟⲥ as printed l. 7; ϯ in ekthesis l. 12 (67.11); two blurred etas l. 23; no dotted ϣ |
+| 232 | 91 | 32 | read | fa60aa7 | no footnotes; running title with four dotted letters; dot right of the rho descender, darkest 113, l. 6 (boundary rule); half-tone square Ε at the line start l. 19; ⲯ and ϯ on l. 5; no dotted ϣ |
+| 233 | 91 | 31 | read | d11c91f | "Lies ⲕⲁⲧⲁ ⲧⲟⲩⲛⲟⲩ ⲧⲟⲩⲛⲟⲩ" → ⲕⲁ⟨ⲧⲁ⟩ ⲧⲟⲩⲛⲟⲩ ⟨ⲧ⟩ⲟⲩⲛ[ⲟⲩ] l. 13; pale high point (grey 137) l. 2 (new decision); half-tone line-end Ε with merged arms l. 21 (new decision), square Ε l. 29; bar over ⲃ l. 9; ⲛⲧⲃ̄ⲧ; 16 first drafted with four dots, three (§3.68); dotted ϣ l. 10 |
+| 234 | 91 → 92 | 31 | read | e65e4c3 | unnumbered footnote "Über dem Schriftspiegel etwas übergeschrieben" → `app top top-margin-line` (vocabulary `10eab76`); \ϥ/ l. 15; "Lies ⲁⲡϣⲁⲣⲡ" → ⟨ⲡ⟩ l. 22; kephalaion 91 ends l. 23 ("leer"); 92 opens l. 24 (ϥ̅ⲃ̅), four-line title ll. 25–28, margin numerals → l. 26, Ⲡⲁⲗⲓⲛ ⲁⲛ l. 29; middot before a bracket l. 14; dotted ϣ ll. 12, 15 |
 
-Next unread page: **230**.
+Next unread page: **235**.
 
 ---
 
@@ -518,6 +523,10 @@ Strict method:
    ⲙⲙⲏ as ⲙⲏⲏ; each word had one letter more or a different letter than its glyph columns, and a 6× zoom settled it before the commit. Decided: no change of method —
    the word check of §3.47/§3.49 runs before the first compile on every page, and on a page whose text column starts left of x505 (229: x485) the first word of
    every line is counted by hand, because the check's window cuts its first letter.
+68. **A letter at the edge of a sheet strip counted as a dot (2026-12-25, 233.16).** The iota of ⲓϫⲛ̄ (x1180–1183) stood just right of the middle
+   4× strip's edge (x1100) and among three illegible dots; it was first drafted as a fourth dot. Reconcile (reading 4, image 3) and a pixel map caught it before
+   the commit. Decided: a dot run that ends within 100 px of a strip edge is counted from the `dots` x-positions, and each blob is checked for height (a dot is
+   ≤ 5 rows, a letter stem spans the x-height) before the line is written (extends §3.23).
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1198,6 +1207,29 @@ Strict method:
     (227.19; 159.28); a dot of ⲣ in the bowl right of its descender (225.14) or at the foot right of it (229.8; §3.18); a pale middot before a word (228.4, grey 159; 217.32);
     margin numerals between two title rows → the upper row (228.6; 30.14); two bars over ⲙⲛⲛ / ⲛⲛ (226.17, 229.2; 54.20); join bars at exactly 50 % → both (225.29,
     225.31, 226.11, 226.24, 229.7, 229.24; 65.29); a bar over ⲃ set off by a sparse row (229.21; §3.50); a dotted ⲓ̈ with the dot set off by a blank row (229.26).
+- Decided 2026-12-25 (pages 230–234, `reading/2026-12-25`):
+  - "x einmal zu streichen" (230.10: ⲛⲓⲕⲁⲧⲏⲭⲟⲩⲙⲉⲛⲟⲥ printed twice in succession over the line end 10/11) strikes one of two occurrences without saying which
+    and without naming a dittography → `app.correction` with x as lemma and no reading, on the line the footnote numbers; text as printed (135.19; vocabulary
+    variant `0d1d917`). Contrast "Dittographie", which marks one occurrence as `{…}`.
+  - A small round point standing wholly above the x-height in a word space is a high point `˙` whatever its greyness (233.2: x988–990, rows 345–347, darkest
+    grey 137, 8 px after ⲙ̄ⲡⲓⲥⲧⲟⲥ), as size and greyness do not decide a middle dot (77.31, 125.9); residual risk a speck in the note.
+  - A half-tone letter-sized box at a line end whose pixel rows show the stem and a dark top arm set off by a lighter band, with the middle and bottom arms
+    merged into one fill (233.21: x1098–1105, rows 1131–1146), is read as the square Ε (ⲉ) when the next line begins a word it completes (ⲉ|ⲧⲉϣⲁϥⲣ̄ⲛⲁⲃⲉ); it
+    differs from a block, which shows only a frame (§3.39, 101.9). Residual risk a block, in the note.
+  - "Lies x y z" that only adds letters to two printed words (233.13 "Lies ⲕⲁⲧⲁ ⲧⲟⲩⲛⲟⲩ ⲧⲟⲩⲛⲟⲩ" for ⲕⲁ ⲧⲟⲩⲛⲟⲩ ⲟⲩⲛ[ⲟⲩ]) → the added letters as ⟨⟩ word by word
+    where each printed word is completed (ⲕⲁ⟨ⲧⲁ⟩ … ⟨ⲧ⟩ⲟⲩⲛ[ⲟⲩ]); the printed word division is kept (125.21).
+  - An unnumbered footnote "Über dem Schriftspiegel etwas übergeschrieben" (234) reports something written above the text block, unquoted and not tied to a
+    line → `app top top-margin-line` with no lemma and no reading (vocabulary variant `10eab76`; as 198 bottom-lines-added). `validate.py` reserves loc="top"
+    for this id, so it is not `added-above` (which needs a line).
+  - A pale middle dot standing in a word space 4 px before an opening bracket (234.14 ⲡϩⲉⲡ̣ ·[ⲉⲧⲧⲁ]ϫⲟ, grey 137) → `·` written before the bracket without a
+    space (217.32).
+  - Applied, not new: "x zu streichen"-type corrections kept as printed; "Lies" adding letters → ⟨⟩ (230.30, 231.13, 231.18, 234.22); footnote ▪ for an added
+    letter → `added-above` with ▪ as reading (231.12; 138.30); "x in y über der Zeile" → \x/ (234.15); unexpected spellings kept (231.7 ⲁⲛⲕⲁⲧⲏⲭⲟⲩⲙⲉⲙⲟⲥ; 147.31);
+    ϯ at a line start in ekthesis (231.12; 67.11); blurred / half-tone letters read by their strokes (231.23 ⲏ, 232.19 and 233.29 Ε; 134.8); dotted ϣ only with a
+    round dot in the bowl (230.5, 233.10, 234.12, 234.15; §3.28); dot of ⲣ right of the descender at grey 113 (232.6; 184.22 boundary); dotted ⲓ̣ set off from the
+    stem (234.16, 234.28; 229.26); bars over ⲃ set off from its top (233.9, 234.11; §3.50); margin numerals between two title rows → the upper one (234.26; 30.14);
+    two bars over ⲛ̄ⲛ̄ / ⲙⲛ̄ⲛ̄ (230.19, 231.2, 232.15, 234.3; 139.1); join bars at exactly 50 % → both (230.9, 230.16, 232.25, 234.3); "leer" + ordinary or enlarged
+    letter (230.11, 230.20, 234.20); oblique on lambda (230.25; 70.19).
 ---
 
 ## 5. Environment notes
@@ -1320,6 +1352,10 @@ Strict method:
   present). Images 225–229 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to `data/kephalaia/scans/`
   (1553×2258). No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs / bar coverage, ASCII pixel maps,
   6–10× tiles, lower-zone sheets, a word-against-ink-columns check.
+- 2026-12-25 (pp. 230–234, `reading/2026-12-25`, second run): Linux container; `python` 3.13; `scipy` and `playwright==1.63.0` installed with pip. Images
+  230–234 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to `data/kephalaia/scans/` (1553×2258).
+  No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs / bar coverage, row runs, ASCII pixel maps,
+  8× tiles, lower- and upper-zone sheets, a word-against-ink-columns check.
 ---
 
 ## 6. Session log
@@ -1830,9 +1866,19 @@ Strict method:
   227.12 ⲛ̄ⲥⲉⲱ̣ⲥ̣ⲕ̣, 228.28 ϩⲁⲡⲥ̀, 229.22 ⲙⲙⲏ. Decisions §4 (2026-12-25). Residual risks: the high point inside the lacuna of 225.30 (could be a speck), the half-tone square
   Ε at 227.9/11 and 228.27 (could be blocks), the dot under the enlarged Ⲟ of 227.19, the oblique on kappa 227.27, the interline bar of 229.10 (which line it belongs to),
   the pale middot 228.4, and join bars at exactly 50 %.
+- **2026-12-25** — Second routine run: read 230–234 on `reading/2026-12-25` (kephalaion 91 → 92, 154 lines), none skipped. All five validate "ok". Vocabulary:
+  "x einmal zu streichen" → `correction` (`0d1d917`) and "Über dem Schriftspiegel etwas übergeschrieben" → `top-margin-line` (`10eab76`); ids unchanged; all 225 TEI
+  pages re-validated "ok" after each change. No tool or skill change. Kephalaion 91 ends at 234.23 ("leer", no end sign); 92 opens 234.24 (four-line title). Dotted ϣ:
+  230.5, 233.10, 234.12, 234.15; none on 231, 232. Reconcile flags explained by a hori tail end (230.30, 233.19), dots at line-centre height (231.25), dots of area < 6
+  (232.3, 232.6, 234.31), feet of mu (232.13), joined or in-bowl dots (233.8, 234.12) (line notes). Caught before commit: 233.16 four dots drafted for three (§3.68).
+  Decisions §4 (2026-12-25, second run). Residual risks: the pale high point 233.2 and middot 234.14 (could be specks), the half-tone line-end Ε of 233.21 (could be a
+  block), which occurrence 230.10's footnote strikes, the placement of ⟨ⲧⲁ⟩/⟨ⲧ⟩ in 233.13, the ▪ of the 231.12 footnote, and join bars at exactly 50 %.
 ---
 
 ## 7. Signs and patterns to study
+
+Through 234 (2026-12-25, second run): `signs.py` reports 16 apostrophes, 25 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings, 5 high points (233.2 new),
+1 loop mark, 29 middots (234.14 new) and 4 points. No new signs on 230–232.
 
 Through 229 (2026-12-25): `signs.py` reports 16 apostrophes, 25 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings,
 4 high points (225.30 new), 1 loop mark, 28 middots (228.4 new) and 4 points. Through 224: 3 high points and 27 middots. On 215–219: a block at a line start (219.8), middots 217.32 and 219.21 (the first at a line
@@ -1885,6 +1931,8 @@ Additions to the occurrence lists above since 2026-12-10:
 | apostrophe | 179.1 | 179.1 at the start of the line before ⲁⲥⲣ̄ⲫⲑⲟⲛⲉ — the first apostrophe before, not after, a letter; small and raised. |
 | comma | 180.31 | New type: a low oblique stroke on the baseline rising to the right, right after the closing bracket of [ⲟⲩⲁⲃⲉ] and before the dittography ϣⲟⲟⲡ ϩⲛ — it marks the point where the repeated words begin; one occurrence. |
 | hatching | 157.7, 157.8, 158.5, 158.6, 158.8 | Printed cross-hatching inside words, encoded to preserve the damaged-page texture; not a punctuation sign. |
+| high-point | 233.2 | Pale (grey 137), wholly above the x-height in the word space after ⲙ̄ⲡⲓⲥⲧⲟⲥ before ⲡⲕⲁⲧ[ⲏⲭⲟⲩ] ("the faithful catechumen"), mid-sentence in kephalaion 91. |
+| middot | 234.14 | Pale point (grey 137) after ⲡϩⲉⲡ̣ before the bracket of [ⲉⲧⲧⲁ]ϫⲟ, mid-sentence in kephalaion 91; 4 px before the bracket. |
 
 Kephalaia 9, 10 and 11 end on 042.23, 043.21 and 044.18 with no printed end sign (two of the three end lines are
 damaged), so far the colon/point at a chapter end is the exception, not the rule (30.11, 34.12, 36.26 against 042–044).
