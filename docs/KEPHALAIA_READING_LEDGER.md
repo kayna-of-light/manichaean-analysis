@@ -249,8 +249,13 @@ re-checked).
 | 232 | 91 | 32 | read | fa60aa7 | no footnotes; running title with four dotted letters; dot right of the rho descender, darkest 113, l. 6 (boundary rule); half-tone square Ε at the line start l. 19; ⲯ and ϯ on l. 5; no dotted ϣ |
 | 233 | 91 | 31 | read | d11c91f | "Lies ⲕⲁⲧⲁ ⲧⲟⲩⲛⲟⲩ ⲧⲟⲩⲛⲟⲩ" → ⲕⲁ⟨ⲧⲁ⟩ ⲧⲟⲩⲛⲟⲩ ⟨ⲧ⟩ⲟⲩⲛ[ⲟⲩ] l. 13; pale high point (grey 137) l. 2 (new decision); half-tone line-end Ε with merged arms l. 21 (new decision), square Ε l. 29; bar over ⲃ l. 9; ⲛⲧⲃ̄ⲧ; 16 first drafted with four dots, three (§3.68); dotted ϣ l. 10 |
 | 234 | 91 → 92 | 31 | read | e65e4c3 | unnumbered footnote "Über dem Schriftspiegel etwas übergeschrieben" → `app top top-margin-line` (vocabulary `10eab76`); \ϥ/ l. 15; "Lies ⲁⲡϣⲁⲣⲡ" → ⟨ⲡ⟩ l. 22; kephalaion 91 ends l. 23 ("leer"); 92 opens l. 24 (ϥ̅ⲃ̅), four-line title ll. 25–28, margin numerals → l. 26, Ⲡⲁⲗⲓⲛ ⲁⲛ l. 29; middot before a bracket l. 14; dotted ϣ ll. 12, 15 |
+| 235 | 92 | 31 | read | e555d0a | "Lies ⲥϩⲛⲏⲩⲧ?" l. 1 (queried → `conjecture`, text as printed); square/merged-arm Ε read as ⲉ ll. 19 (line end), 26, 29, 30; enlarged Ⲧ of Ⲧⲟⲧⲉ in ekthesis after "leer" l. 18; ⲙⲁⲛ̣̄ⲙ̣̄ⲧⲁⲛ two bars l. 13; round spot inside a word not a sign l. 28 (225.3); dotted ϣ l. 13 |
+| 236 | 92 → 93 | 32 | read | dadd5de | kephalaion 92 ends l. 6 ("leer"); 93 opens l. 7 (ϥ̅ⲅ̅), three-line title ll. 8–10, margin numerals level with the middle row → l. 9 (223.19), Ⲡⲁⲗⲓⲛ ⲁⲛ l. 11; ⲯ ll. 14, 20; ⲁⲣⲁⲓ̣̈ l. 18; Ⲛ̄ⲧⲁⲣⲉ and Ⲉⲣⲉ open sections ll. 21, 27; no footnotes; no dotted ϣ |
+| 237 | 93 | 31 | read | 3623198 | "Lies ⲁⲛⲧⲓⲇⲓⲕⲟⲥ" → ⲙⲡⲓⲁⲛⲧⲓ⟨ⲇⲓ⟩ⲕⲟⲥ l. 8; "Lies ⲡⲓⲥⲉⲓ̈ⲛⲉ" for printed ⲡⲓⲥⲉⲓ̈ ⲇⲉ l. 15 (text as printed, new decision); enlarged Ⲙ in ekthesis l. 10, Ⲧϩⲉ mid-line l. 27; bar over ⲃ l. 6; ⲯ l. 28; ϩⲱϥ l. 27 (word check); dotted ϣ l. 1 |
+| 238 | 93 | 31 | read | b88a3bd | heavily damaged: "abgerieben" ll. 10, 13, 14, 20, 21, 29 (indented statement + blank ll. 20/21, new decision); restored enlarged [Ⲡ] in ekthesis l. 7; one bar over ⲛ̣̅ⲥ̅ (tau bare) l. 3; pale raised mark in a dot run not encoded l. 6 (grey 127); l. 20 dot run 7 → 6 before commit (reconcile, §3.23); no footnotes; dotted ϣ l. 4 |
+| 239 | 93 → 94 | 30 | read | 4453c61 | kephalaion 93 ends l. 2 ("leer"); 94 opens l. 3 (ϥ̅ⲇ̅, bar first missed, §3.69), title ll. 4–5, margin numerals → l. 4, [Ⲡ]ⲁⲗⲓⲛ ⲁⲛ l. 6; "Lies ⲧⲙ̄ⲛⲧ̄ⲛⲁϣⲧⲙ̄ⲙⲉ" → ⟨ⲛ⟩ l. 24 (three separate bars as printed); high interline bars ⲛ̅ϩ̅ ll. 2, 15 (§3.45); bar over ⲃ l. 13; ⲝ̀ l. 13; no dotted ϣ |
 
-Next unread page: **235**.
+Next unread page: **240**.
 
 ---
 
@@ -527,6 +532,10 @@ Strict method:
    4× strip's edge (x1100) and among three illegible dots; it was first drafted as a fourth dot. Reconcile (reading 4, image 3) and a pixel map caught it before
    the commit. Decided: a dot run that ends within 100 px of a strip edge is counted from the `dots` x-positions, and each blob is checked for height (a dot is
    ≤ 5 rows, a letter stem spans the x-height) before the line is written (extends §3.23).
+69. **A numeral bar outside the crop (2026-12-26, 239.3).** The centred numeral of kephalaion 94 was first drafted as ϥⲇ without a bar: its bar
+   (x872–913, rows 392–394) stands 12 rows above the letters, and the crop of the opening began at row 395. The tall-letter tile sheet showed it before
+   the commit. Decided: the zoom of a chapter opening starts at least 30 rows above the centred numeral's letters (and above the margin numerals),
+   and every numeral without a bar is checked on a pixel map of the 30 rows above it before it is written without one.
 ---
 
 ## 4. Encoding conventions decided so far
@@ -1230,6 +1239,24 @@ Strict method:
     stem (234.16, 234.28; 229.26); bars over ⲃ set off from its top (233.9, 234.11; §3.50); margin numerals between two title rows → the upper one (234.26; 30.14);
     two bars over ⲛ̄ⲛ̄ / ⲙⲛ̄ⲛ̄ (230.19, 231.2, 232.15, 234.3; 139.1); join bars at exactly 50 % → both (230.9, 230.16, 232.25, 234.3); "leer" + ordinary or enlarged
     letter (230.11, 230.20, 234.20); oblique on lambda (230.25; 70.19).
+- Decided 2026-12-26 (pages 235–239, `reading/2026-12-26`):
+  - "Lies x" whose form joins two printed words and replaces a letter (237.15 "Lies ⲡⲓⲥⲉⲓ̈ⲛⲉ" for the printed ⲡⲓⲥⲉⲓ̈ ⲇⲉ, delta → nu) → text as printed, word
+    division kept, `app.correction` with the printed words as lemma (89.5, 125.21); only footnotes that add letters change the text.
+  - An editors' statement printed indented in the line, with a blank before it and the line's text after a second blank (238.20, 238.21: "abgerieben"
+    at x659, 108 px right of the column start, then 129–130 px of blank before ⲙ̣ⲙⲉⲩ / ⲉⲧϭⲣ) → the statement at the line start (`⁅=abraded⁆ % …`): the
+    blank before the German word is part of what it describes, so only the blank after it is a `%` (199.12). The position of the word goes in the note.
+  - One straight bar over two letters with a third, bare letter after them inside the word (238.3 ⲛ̣̅ⲥ̅ⲧⲗϭⲟ, bar x760–788 covering ⲛ and ⲥ fully) → one
+    group bar on the two letters it covers, as printed; and three separate bars inside one word (239.24 ⲧⲙ̄ⲛⲧ̄ⲁϣⲧⲙ̄ⲙⲉ) → each bar on its own letter.
+  - A thin raised oblique mark inside a dot run that is paler than grey 120 (238.6: x986–990, rows 523–527, darkest 127) → not encoded (§3.43, 214.5); a
+    darker one would be an apostrophe in the run (17.13). Position and greyness in the note.
+  - Applied, not new: "Lies x?" with a query → `conjecture`, text as printed (235.1; 39.24); "Lies" adding letters inside a word → ⟨⟩ (237.8 ⟨ⲇⲓ⟩, 239.24
+    ⟨ⲛ⟩; 51.26); a square or merged-arm Ε read as ⲉ (235.19/26/29/30, 236.3/20, 237.22; 127.14, 233.21); a round spot above a letter inside a word not a sign
+    (235.28; 225.3); thick bars 12–13 rows above ⲛϩ → strokes on the lower line (239.2, 239.15; §3.45); margin numerals level with the middle of a three-line
+    title → the middle row (236.9; 223.19), between two title rows → the upper row (239.4; 30.14); bars over ⲃ set off from its top (237.6, 239.13; §3.50);
+    ⲝ̀ with a separate stroke (239.13; 133.10); oblique on lambda (237.26, 239.2; 70.19); dot of ⲫ at the foot right of the stem (236.17; 68.7); dot of ϥ at the
+    foot right of the descender (239.18; 147.32); letters alone between dots (235.12, 237.16, 238.24/25; 104.12); a dot under ⲓ̈ set off from the stem (236.18);
+    dotted ϣ only with a round dot in the bowl (235.13, 237.1, 238.4); ⲯ against ϯ at 8× (236.14/20, 237.28, 238.11, 239.2); join bars at exactly 50 % → both
+    (235.3, 235.18); "leer" with an ordinary or enlarged letter after it (235.18, 236.4/21/27, 237.10, 238.7/28, 239.16).
 ---
 
 ## 5. Environment notes
@@ -1356,6 +1383,10 @@ Strict method:
   230–234 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to `data/kephalaia/scans/` (1553×2258).
   No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs / bar coverage, row runs, ASCII pixel maps,
   8× tiles, lower- and upper-zone sheets, a word-against-ink-columns check.
+- 2026-12-26 (pp. 235–239, `reading/2026-12-26`): Linux container; `python` 3.13; `scipy` and `playwright==1.63.0` installed with pip (`lxml`, `numpy`,
+  `pillow` present). Images 235–239 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to
+  `data/kephalaia/scans/` (1553×2258). No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs /
+  bar coverage, ASCII pixel maps, 5–8× tiles, tile sheets of every descender letter (ϣ check) and every tall letter (ⲃ and numeral bars), a word-against-ink-columns check.
 ---
 
 ## 6. Session log
@@ -1873,9 +1904,18 @@ Strict method:
   (232.3, 232.6, 234.31), feet of mu (232.13), joined or in-bowl dots (233.8, 234.12) (line notes). Caught before commit: 233.16 four dots drafted for three (§3.68).
   Decisions §4 (2026-12-25, second run). Residual risks: the pale high point 233.2 and middot 234.14 (could be specks), the half-tone line-end Ε of 233.21 (could be a
   block), which occurrence 230.10's footnote strikes, the placement of ⟨ⲧⲁ⟩/⟨ⲧ⟩ in 233.13, the ▪ of the 231.12 footnote, and join bars at exactly 50 %.
+- **2026-12-26** — Routine run: read 235–239 on `reading/2026-12-26` (kephalaion 92 → 93 → 94, 155 lines), none skipped. All five validate "ok"; all 230 TEI
+  pages re-validated "ok". No tool, skill or vocabulary change. Kephalaion 92 ends at 236.6 ("leer"), 93 opens 236.7 (three-line title); 93 ends at 239.2 ("leer"),
+  94 opens 239.3. Dotted ϣ: 235.13, 237.1, 238.4; none on 236, 239. Footnotes: 235.1 (conjecture), 237.8 and 237.15 (corrections), 239.24 (correction); none on 236,
+  238. Reconcile flags explained by dots at line-centre height, margin-numeral feet, descenders of the German "abgerieben" and the foot of an enlarged alpha (line
+  notes). Caught before commit: 238.20 a dot run of six drafted as seven (reconcile, §3.23), 239.3 the bar of the centred numeral (tile sheet, §3.69), 237.27 ϩⲱϥ
+  (word check). Decisions §4 (2026-12-26). Residual risks: the high bars of 239.2/15 (could belong to the line above), the pale mark in the dot run of 238.6 (could be an
+  apostrophe), the merged-arm Ε at 235.19/26 (could be blocks), the placement of the indented "abgerieben" of 238.20/21, and join bars at exactly 50 %.
 ---
 
 ## 7. Signs and patterns to study
+
+Through 239 (2026-12-26): no new signs on 235–239; counts unchanged.
 
 Through 234 (2026-12-25, second run): `signs.py` reports 16 apostrophes, 25 blocks, 4 colons, 1 comma, 1 cross, 1 dash, 5 hatchings, 5 high points (233.2 new),
 1 loop mark, 29 middots (234.14 new) and 4 points. No new signs on 230–232.
