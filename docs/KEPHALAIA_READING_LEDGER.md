@@ -254,8 +254,12 @@ re-checked).
 | 237 | 93 | 31 | read | 3623198 | "Lies ⲁⲛⲧⲓⲇⲓⲕⲟⲥ" → ⲙⲡⲓⲁⲛⲧⲓ⟨ⲇⲓ⟩ⲕⲟⲥ l. 8; "Lies ⲡⲓⲥⲉⲓ̈ⲛⲉ" for printed ⲡⲓⲥⲉⲓ̈ ⲇⲉ l. 15 (text as printed, new decision); enlarged Ⲙ in ekthesis l. 10, Ⲧϩⲉ mid-line l. 27; bar over ⲃ l. 6; ⲯ l. 28; ϩⲱϥ l. 27 (word check); dotted ϣ l. 1 |
 | 238 | 93 | 31 | read | b88a3bd | heavily damaged: "abgerieben" ll. 10, 13, 14, 20, 21, 29 (indented statement + blank ll. 20/21, new decision); restored enlarged [Ⲡ] in ekthesis l. 7; one bar over ⲛ̣̅ⲥ̅ (tau bare) l. 3; pale raised mark in a dot run not encoded l. 6 (grey 127); l. 20 dot run 7 → 6 before commit (reconcile, §3.23); no footnotes; dotted ϣ l. 4 |
 | 239 | 93 → 94 | 30 | read | 4453c61 | kephalaion 93 ends l. 2 ("leer"); 94 opens l. 3 (ϥ̅ⲇ̅, bar first missed, §3.69), title ll. 4–5, margin numerals → l. 4, [Ⲡ]ⲁⲗⲓⲛ ⲁⲛ l. 6; "Lies ⲧⲙ̄ⲛⲧ̄ⲛⲁϣⲧⲙ̄ⲙⲉ" → ⟨ⲛ⟩ l. 24 (three separate bars as printed); high interline bars ⲛ̅ϩ̅ ll. 2, 15 (§3.45); bar over ⲃ l. 13; ⲝ̀ l. 13; no dotted ϣ |
+| 240 | 94 → 95 | 30 | read | 15b6d44 | kephalaion 94 ends l. 12 with :—; 95 opens l. 13 (ϥ̅ⲉ̅), title ll. 14–15, margin numerals → l. 14, Ⲡⲁⲗⲓⲛ ⲁⲛ l. 16; "Lies ⲧⲕⲗⲟⲟⲗⲉ" → ⟨ⲧ⟩ in the title l. 15; ⲯ in ⲛⲯⲩⲭⲓⲕⲟ̄ l. 1 with a raised line-end bar; three separate bars in ⲡⲣⲙ̄ⲛ̄ⲃⲣ̄ⲣⲉ l. 4; high interline bar ⲛ̅ⲥ̅ l. 24; enlarged Ⲧ at a line start not in ekthesis l. 25; square Ε l. 28; no dotted ϣ |
+| 241 | 95 | 30 | read | 20adbd3 | "12 Lies ⲧⲱⲙⲧ. — 17 Lies ⲁⲣⲭⲱⲛ" → ⲧⲟⲩⲛⲁⲧⲱⲙ⟨ⲧ⟩, ⲛⲁ⟨ⲣ⟩ⲭⲱⲛ; half-tone line-end ⲛ l. 16 (new decision); bare `[` l. 6; high interline bar ⲛ̅ⲥ̅ l. 20; [Ⲧ]ⲕⲗⲟⲟⲗⲉ in ekthesis l. 19; ⲟⲩⲭⲁⲗⲁⲍⲁ l. 27; dotted ϣ l. 22 |
+| 242 | 95 | 30 | read | e66eb62 | no footnotes; "abgerieben" at the line end l. 15; half-tone line-end ⲛ l. 10 (241.16); raised line-end bar over ϫ l. 8; enlarged Ⲧⲕⲗⲟⲟⲗⲉ in ekthesis l. 14 and in mid-line after "leer" l. 23; bare `[` at the ends of ll. 29, 30; many illegible-dot runs ll. 11–22; no dotted ϣ |
+| 243 | 95 | 29 | read | e91ff42 | "27 ⲁ in ⲟⲩⲁⲑⲟⲩ über der Zeile" → ⲛⲥⲉⲟⲩ\ⲁ/ⲑⲟⲩ; Ⲧⲟⲧⲉ in ekthesis l. 11 and smaller enlarged Ⲧ / Ⲡ opening sentences in mid-line ll. 11, 18 (new decision); line-end ⲛⲓ[ⲁⲣ]ⲭ̣ⲱ̄ l. 20; ⲡⲛϫⲁⲓ̈ⲥ without a bar l. 12; ⲛ̄ⲥⲉⲁⲙⲕⲟⲩ as printed l. 22; dotted ϣ ll. 5, 23 |
 
-Next unread page: **240**.
+Next unread page: **244** (blocked until the second-volume scans are supported, §2).
 
 ---
 
@@ -271,6 +275,9 @@ Next unread page: **240**.
   are unaffected. Before p. 244 is read, decide how the continuation scan is referenced in the TEI (one `<graphic>` per
   scan) and make these values follow the image size (or add a per-volume setting); re-validate all pages afterwards.
   The ledger's "must open as 1553×2258" check applies to pp. 010–244 only.
+  The routine of 2026-12-27 stopped here: p. 244 was not read (240–243 done), because reading only its first 20 lines would leave a
+  partial page and the tool change needs the decision above first. Until it is made, every routine run will find 244 as the next
+  unread page and has nothing it can read.
 
 - **Audits** with the strict method (§3): 025–048, 050–120 (status "read"). (010–017, 049, 159 and 183 were audited on 2026-12-10;
   32 corrections on 11 pages, so these pages are worth the cost; see §6.)
@@ -1257,6 +1264,25 @@ Strict method:
     foot right of the descender (239.18; 147.32); letters alone between dots (235.12, 237.16, 238.24/25; 104.12); a dot under ⲓ̈ set off from the stem (236.18);
     dotted ϣ only with a round dot in the bowl (235.13, 237.1, 238.4); ⲯ against ϯ at 8× (236.14/20, 237.28, 238.11, 239.2); join bars at exactly 50 % → both
     (235.3, 235.18); "leer" with an ordinary or enlarged letter after it (235.18, 236.4/21/27, 237.10, 238.7/28, 239.16).
+- Decided 2026-12-27 (pages 240–243, `reading/2026-12-27`):
+  - A letter at a line end printed in half-tone whose pixel rows at grey < 110 show the left stem, the diagonal and the right stem of nu (241.16 x1213–1229,
+    darkest 51; 242.10 x1210–1224, darkest 19), where the next line begins a word it starts (ⲛ|ⲥⲉⲧⲉⲕⲁⲩ, ⲛ|ⲥⲉⲛⲉϩⲥⲉ), is the letter ⲛ, as the half-tone Ε of
+    233.21 (134.8); residual risk a block, in the note. It differs from a block, which shows only a frame (§3.39).
+  - An initial that opens a sentence in mid-line and is printed larger than the line's letters but smaller than the ekthesis initial of the same page (243.11
+    Ⲧⲟⲩⲛⲟⲩⲓ̈ⲉⲧⲛ: cross-bar 41 px wide on rows 712–714, 10 rows above the x-height, against 60 px for Ⲧⲟⲧⲉ in ekthesis; 243.18 Ⲡⲛⲉⲩ, 49 px wide) is encoded as
+    enlarged (`^x`): the test is height above the x-height and width against the ordinary letter, not equality with the ekthesis initial. The blank before it is
+    measured over the full letter height (76.31): 20 px and 9 px → ordinary spaces, no `%`.
+  - Applied, not new: "x in y über der Zeile" whose lemma lacks the printed conjugation prefix (243.27 ⲟⲩⲁⲑⲟⲩ for ⲛⲥⲉⲟⲩⲁⲑⲟⲩ) → `\x/` in the printed word, the whole
+    printed word as app lemma (100.25); "Lies" adding a letter → ⟨⟩ (240.15 ⟨ⲧ⟩ⲕⲗⲟⲟⲗⲉ, 241.12 ⲧⲟⲩⲛⲁⲧⲱⲙ⟨ⲧ⟩, 241.17 ⲛⲁ⟨ⲣ⟩ⲭⲱⲛ; 51.26, 120.31); a raised line-end bar
+    running beyond the last letter (240.1 ⲛⲯⲩⲭⲓⲕⲟ̄, 242.8 ⲉⲩⲟⲩⲁϫ̄; 126.10); a bar over the line-end omega of an abbreviated final nu (243.20 ⲛⲓ[ⲁⲣ]ⲭ̣ⲱ̄; 103.3);
+    thick interline bars over ⲛⲥ at a line start (240.24, 241.20; §3.45); three separate bars in ⲡⲣⲙ̄ⲛ̄ⲃⲣ̄ⲣⲉ (240.4; 239.24); join bars at 50–60 % → both
+    (240.23, 241.27, 241.28, 242.22, 243.3, 243.18) and below 50 % → the other only (240.28, 241.17, 241.21); ⲡⲛϫⲁⲓ̈ⲥ without a bar (243.12; 125.3); dotted ϣ
+    only with a round dot in the bowl (241.22, 243.5, 243.23; §3.28); ⲯ against ϯ at 8× (240.1); letters alone between dots (241.1, 241.13, 242.11/12/16/21,
+    243.19; 104.12); bare `[` at a line end (241.6, 242.29, 242.30; 80.22); "abgerieben" at a line end (242.15); "leer" + ordinary letter (240.7, 240.22,
+    243.13) or enlarged letter (242.23, 243.16); :— after a word space at a kephalaion end (240.12; 183.9); margin numerals between two title rows → the upper
+    row (240.14; 30.14); an enlarged Ⲧ at a line start in line with the column, not ekthesis (240.25; 113.5); an omicron with a gap in its side (243.20; 105.9);
+    spellings kept as printed (243.22 ⲛ̄ⲥⲉⲁⲙⲕⲟⲩ, 242.14 ⲡⲡⲁⲡⲟⲩⲁⲓ̈ⲛⲉ; 147.31); a point above a letter inside a word (243.29; 225.3); pale spots not encoded (240.18,
+    242.6, 243.7; §3.43).
 ---
 
 ## 5. Environment notes
@@ -1387,6 +1413,10 @@ Strict method:
   `pillow` present). Images 235–239 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to
   `data/kephalaia/scans/` (1553×2258). No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs /
   bar coverage, ASCII pixel maps, 5–8× tiles, tile sheets of every descender letter (ϣ check) and every tall letter (ⲃ and numeral bars), a word-against-ink-columns check.
+- 2026-12-27 (pp. 240–243, `reading/2026-12-27`): Linux container; `python` 3.13; `scipy` and `playwright==1.63.0` installed with pip (`lxml`, `numpy`,
+  `pillow` present). Images 240–243 again only in the Drive subfolder (parent `1gR4tbVKzi5yCtx1FY6ZSSbSa3ooF1mht`); copied from the tool-results files to
+  `data/kephalaia/scans/` (1553×2258). No restart. Scratch helpers (not in the repository): 4× three-strip sheets with page-x ticks, glyph columns / low blobs /
+  bar coverage, ASCII pixel maps, 5–8× tile grids, lower-zone sheets, a word-against-ink-columns check.
 ---
 
 ## 6. Session log
@@ -1911,6 +1941,13 @@ Strict method:
   notes). Caught before commit: 238.20 a dot run of six drafted as seven (reconcile, §3.23), 239.3 the bar of the centred numeral (tile sheet, §3.69), 237.27 ϩⲱϥ
   (word check). Decisions §4 (2026-12-26). Residual risks: the high bars of 239.2/15 (could belong to the line above), the pale mark in the dot run of 238.6 (could be an
   apostrophe), the merged-arm Ε at 235.19/26 (could be blocks), the placement of the indented "abgerieben" of 238.20/21, and join bars at exactly 50 %.
+- **2026-12-27** — Routine run: read 240–243 on `reading/2026-12-27` (kephalaion 94 → 95, 119 lines); **244 skipped**: its lines 21 ff. are on the
+  second-volume scan `keph_p244_cont.jpg` (1700×2200), which the tools cannot handle yet (§2); a partial page was not committed. All four validate "ok"; all
+  234 TEI pages re-validated "ok". No tool, skill or vocabulary change. Kephalaion 94 ends at 240.12 with :—; 95 opens 240.13 (two-line title). Dotted ϣ: 241.22,
+  243.5, 243.23; none on 240, 242. Footnotes: 240.15, 241.12, 241.17 (corrections), 243.27 (added-above); none on 242. Reconcile flags explained by dots at the band
+  centre (241.12, 241.23, 242.16, 242.29, 243.15, 243.19, 243.24, 243.28), a dot one row above the window (242.11), a dot below it (243.11) and the colon of :—
+  (240.12) (line notes). Decisions §4 (2026-12-27). Residual risks: the half-tone line-end nus of 241.16 and 242.10 (could be blocks), the interline bars ⲛ̅ⲥ̅ of
+  240.24 and 241.20 (could cover nu only), the size test for the mid-line initials of 243.11 and 243.18, and join bars at exactly 50 %.
 ---
 
 ## 7. Signs and patterns to study
